@@ -1,16 +1,3 @@
-[MidnightBSD Documentation](https://midnightbsd.atlassian.net/wiki/spaces/MD/overview?homepageId=491522)
-[Networking](https://midnightbsd.atlassian.net/wiki/spaces/MD/pages/491632/Networking)
-
-
-
-
-
-Share
-
-Tor Relays on MidnightBSD
-
-Created by [Lucas Holt](https://midnightbsd.atlassian.net/wiki/people/557058:6eec66a3-cd40-4d6d-94e6-bc6e70b38ddc?ref=confluence&src=profilecard)
-Jun 05, 20201 min read
 Based on documentation from the Tor BSD Diversity Project https://torbsd.github.io/fbsd-relays.html
 
 Install 
