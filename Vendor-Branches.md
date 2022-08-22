@@ -1,0 +1,28 @@
+Initial import of MidnightBSD into git had some issues with vendor branches. All vendor-crypto and some vendor branches didn't come in quite right. 
+
+Many got imported as vendor/<name>/dist
+
+This page keeps track of what is in a vendor branch, what's been switched back to vendor branches in git, etc. 
+
+For instructions on managing vendor branches in git, look at the git page
+
+
+software | vendor branch | current version | migrated | first os release in use | needs updating
+-- | -- | -- | -- | -- | --
+openssl | vendor/openssl | 1.1.1l | Y | 3.0 current | Y
+openssh | vendor/openssh | 8.8p1 | Y | 2.2 stable | Y
+openbsm | vendor/openbsm/dist | 1.2 alpha5 | Y | 3.0 current | N
+mport | vendor/mport | 20211217 | Y | 3.0 current | N
+expat | vendor/expat/dist | 2.4.7 | Y | 3.0 current | N
+ncurses | vendor/ncurses/dist | 5.9 | Y | 3.0 current | Y
+subversion | vendor/subversion | 1.14.1 | Y | 3.0 current | N
+sqlite3 | vendor/sqlite3/dist | 3.38.2 | Y | 3.0 current, 2.2 stable | N
+llvm | vendor/llvm/dist | 13.0.0 in current | Y | 3.0 current | Y
+
+
+
+
+
+
+
+
