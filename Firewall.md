@@ -6,8 +6,11 @@ Open Firewall / Custom Rules for IPFW
 If you'd rather create your own ruleset, do something like this in /etc/rc.conf
 
 `firewall_type="OPEN"`
+
 `firewall_enable="YES"`
+
 `firewall_logging="YES"`
+
 `firewall_script="/etc/firewall.rules"`
 
 The /etc/firewall.rules script should be a shell script that loads your rules
