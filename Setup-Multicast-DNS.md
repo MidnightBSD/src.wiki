@@ -15,94 +15,58 @@ file contents:
 
 
 `#`
-
 `# Example services file parsed by mDNSResponderPosix.`
 `#`
-
 `# Lines beginning with '#' are comments/ignored.`
-
 `# Blank lines indicate the end of a service record specification.`
-
 `# The first character of the service name can be a '#' if you escape it with`
-
 `# backslash to distinguish if from a comment line.`
-
 `# ie, "\#serviceName" will be registered as "#serviceName".`
-
 `# Note that any line beginning with white space is considered a blank line.`
-
 `#`
-
 `# The record format is:`
-
 `#`
-
 `# <service name>`
-
 `# <type>.<protocol> <optional domain>`
-
 `# <port number>`
-
 `# <zero or more strings for the text record, one string per line>`
-
 `#`
-
 `# <One or more blank lines between records>`
-
 `#`
-
 `# Examples shown below.`
-
 `#`
 
 `#serviceName1`
-
 `#_afpovertcp._tcp.`
-
 `#548`
-
 `#name=val1`
 
 `SSH`
-
 `_ssh._tcp.`
-
 `22`
 
 `#FTP`
-
 `#_ftp._tcp.`
-
 `#21`
 
 `#HTTP`
-
 `#_http._tcp.`
-
 `#80`
 
 `samba`
-
 `_smb._tcp`
-
 `445`
 
 
 `adisk`
-
 `_adisk._tcp`
-
 `0`
-
 `dk1=adVN=TimeMachine`
-
 `adVF=0x82`
 
 
 `deviceinfo`
-
 `_device-info._tcp`
-
 `0`
 
 `model=Xserve`
