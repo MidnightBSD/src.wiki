@@ -9,7 +9,7 @@ For instructions on managing vendor branches in git, look at the git page
 
 software | vendor branch | current version | migrated | first os release in use | needs updating
 -- | -- | -- | -- | -- | --
-openssl | vendor/openssl | 1.1.1l | Y | 3.0 current | Y
+openssl | vendor/openssl | 1.1.1p | Y | 3.0 current | Y
 openssh | vendor/openssh | 8.8p1 | Y | 2.2 stable | Y
 openbsm | vendor/openbsm/dist | 1.2 alpha5 | Y | 3.0 current | N
 mport | vendor/mport | 20211217 | Y | 3.0 current | N
