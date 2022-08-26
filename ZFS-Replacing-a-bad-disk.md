@@ -25,7 +25,9 @@ You should see the new drive. If you placed it in the same sata port, it is like
 `gpart show`
 
 Now if you run zpool status again you should see one drive marked as offline with a long number identifier rather than a label or device name (ada0)
-zpool replace mypoolname longnumberfromzpoolstatus gpt/mydisklabel
+
+`zpool replace mypoolname longnumberfromzpoolstatus gpt/mydisklabel`
+
 If you didn't use the label flag above, replace that last part with ada0
 
 This will start the resilvering process which can take several hours.  You can run zpool status to check the status of this process.
