@@ -18,7 +18,7 @@ ncurses | vendor/ncurses/dist | 5.9 | Y | 3.0 current | Y
 subversion | vendor/subversion | 1.14.1 | Y | 3.0 current | N
 sqlite3 | vendor/sqlite3/dist | 3.38.2 | Y | 3.0 current, 2.2 stable | N
 llvm | vendor/llvm/dist | 13.0.0 in current | Y | 3.0 current | Y
-
+unbound | vendor/unbound/dist | 1.6.7 | N | | Y
 
 
 
