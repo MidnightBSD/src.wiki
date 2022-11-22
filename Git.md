@@ -65,14 +65,20 @@ git rebase --continue
 
 Renaming Remote Branches
 
-`# rename locally`
+rename locally
+
 `git checkout old-branch`
+
 `git branch -m new-name`
-`# verify name`
+
+verify name
+
 `git branch -a`
  
-`#rename remote (assumes previous steps for local)`
-`git push origin --delete old-namegit push origin -u new-name`
+rename remote (assumes previous steps for local)
+
+`git push origin --delete old-name 
+ git push origin -u new-name`
 
 
 # Delete remote branches
