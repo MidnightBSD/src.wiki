@@ -147,18 +147,20 @@ merge it
  
 `git commit -m "Vendor import of foo 1.0"`
 
-Tag
+### Tag
 
 `git tag -a vendor/foo/1.0`
 
 `git push --follow-tags origin vendor/foo`
 
-Merge into master 
+### Merge into master 
+
 `cd ../src`
 
 `git subtree merge -P contrib/foo vendor/foo`
  
-Exit the worktree
+### Exit the worktree
+
 `git worktree remove foo`
 
 
