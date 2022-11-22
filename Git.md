@@ -97,41 +97,57 @@ src committers need to make vendor branches to track third party code.
 The first option starts with creating a completely new directory and git repo outside of the src directory.
 
 `cd /some/where`
+
 `mkdir foo`
+
 `cd foo`
+
 `git init`
+
 `git checkout -b vendor/foo`
 
 The second option instead is to just run
 
 git checkout --orphan vendor/foo
 
-Next commit the code
+### commit the code
 
 `cp -r ~/foo/* .`
+
 `git add *`
+
 `git commit -m "Import foo 1.0"`
 
-Import it into src repo
+### Import it into src repo
 
 `cd /usr/src`
+
 `git remote add foo /some/where/foo`
+
 `git fetch foo vendor/foo`
 
-Tag and push
+### Tag and push
 
 `git worktree add ../foo vendor/foo`
+
 `cd ../foo`
+
 `git tag --annotate vendor/foo/1.0`
+
 `git show`
+
 `git push --follow-tags origin vendor/foo`
 
-merge it
+### merge it
 
 `cd ../src`
+
 `git subtree add -P contrib/foo vendor/foo`
+
 `git show`
+
 `git commit --amend`
+
 `git push origin`
 
 ## Update existing vendor branch
