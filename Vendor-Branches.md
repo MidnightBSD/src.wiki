@@ -12,7 +12,7 @@ software | vendor branch | current version | migrated | first os release in use 
 openssl | vendor/openssl | 1.1.1p | Y | 3.0 current | Y
 openssh | vendor/openssh | 8.8p1 | Y | 2.2 stable | Y
 openbsm | vendor/openbsm/dist | 1.2 alpha5 | Y | 3.0 current | N
-mport | vendor/mport | 20211217 | Y | 3.0 current | N
+mport | vendor/mport | 20221111 | Y | 3.0 current | N
 expat | vendor/expat/dist | 2.5.0 | Y | 3.0 current | N
 ncurses | vendor/ncurses/dist | 5.9 | Y | 3.0 current | Y
 subversion | vendor/subversion | 1.14.1 | Y | 3.0 current | N
