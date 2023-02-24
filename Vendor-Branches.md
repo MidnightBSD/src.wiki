@@ -20,7 +20,7 @@ sqlite3 | vendor/sqlite3/dist | 3.40.1 | Y | 3.1 current, 3.0 current | N
 less | vendor/less/dist | 551 | Y | 3.1 current, 3.0 stalble | Y
 llvm | vendor/llvm/dist | 13.0.0 in current | Y | 3.0 current | Y
 unbound | vendor/unbound/dist | 1.6.7 | N | | Y
-file | vendor/file/dist | 2.32 | N | | Y
+file | vendor/file/dist | 2.43 | Y | 3.1 current | N
 
 
 
