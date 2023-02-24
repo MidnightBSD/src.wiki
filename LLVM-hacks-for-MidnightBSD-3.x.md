@@ -8,3 +8,6 @@ meson:
 
 Binary ver
 @${RM} ${WRKSRC}/binary.ver
+
+
+See https://bugs.freebsd.org/bugzilla/show_bug.cgi?id=220103
