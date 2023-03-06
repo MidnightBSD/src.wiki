@@ -6,6 +6,14 @@ The switch from binutils has caused some issues with various ports.  Here are a 
 ### meson:
 -Db_lundef=false
 
+### cmake:
+(when no-undefined is set) 
+
+    if (CMAKE_SYSTEM_NAME MATCHES "MidnightBSD")`
+        string(REPLACE "-Wl,--no-undefined" "" CMAKE_SHARED_LINKER_FLAGS "${CMAKE_SHARED_LINKER_FLAGS}")`
+    endif ()`
+
+
 ### Binary ver
     @${RM} ${WRKSRC}/binary.ver
 
