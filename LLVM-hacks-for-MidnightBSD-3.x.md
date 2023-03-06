@@ -51,3 +51,9 @@ See https://bugs.freebsd.org/bugzilla/show_bug.cgi?id=220103
     -local:
     -  *;
      };
+
+
+## Other Migration bugs
+Work around the lack of definition of union semun per POSIX.
+
+When feasible, do this by adding -D_WANT_SEMUN to CFLAGS or CXXFLAGS
