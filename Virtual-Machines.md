@@ -1,8 +1,6 @@
-# Virtual Machines
+# Running MidnightBSD as a guest
 
-## Running MidnightBSD as a guest
-
-### VMWare
+## VMWare
 
 MidnightBSD is known to work with VMWare ESXI 7.x and 8.x, VMWare Fusion, and VMWare Workstation products.
 
