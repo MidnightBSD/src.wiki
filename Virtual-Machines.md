@@ -47,4 +47,6 @@ Example MidnightBSD i386 client config for vm-bhyve:
     uuid="a uuid here"
     network0_mac="a value here"
 
-
+vm-bhyve is the recommended management software, although other solutions like cbsd should work.  (untested though) 
+https://github.com/churchers/vm-bhyve  
+vm-bhyve is in mports on MidnightBSD and FreeBSD ports
