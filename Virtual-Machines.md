@@ -1,0 +1,52 @@
+# Virtual Machines
+
+## Running MidnightBSD as a guest
+
+### VMWare
+
+MidnightBSD is known to work with VMWare ESXI 7.x and 8.x, VMWare Fusion, and VMWare Workstation products.
+
+This has been tested with MidnightBSD 2.0, 2.1, 2.2, and 3.0.  We recommend you use the following settings:
+
+Disk space: at least 30GB.  For desktops, 100GB is recommended.  
+You can run on much less, but it limits installing packages, etc. 
+
+RAM Recommended: 3GB on i386, 4GB+ on amd64.  Again, you can run on much less, but desktop use and package installs go a lot smoother with more. 
+RAM Minimum: 1G? 
+
+For MidnightBSD 2.x, use the "FreeBSD 11" setting for the appropriate architecture. 
+For MidnightBSD 3.x, use the "FreeBSD 12" setting for the appropriate architecture. 
+Older versions can use the "FreeBSD 10" setting.
+
+## VirtualBox
+
+VirtualBox is touchy with MidnightBSD. It can work, but you might need to tinker with settings to get the best experience.  MidnightBSD 2.2.x and 3.x will run on VirtualBox 6.1.  
+
+Example settings: (freebsd 64bit)
+RAM: 1024MB
+Chipset: ICH9
+EFI: enabled
+Acceleration: VT-x/AMDV, Nested Paging
+Audio: ICH AC97
+IDE controller: sata (16GB or more)
+Network: Intel PRO/1000MT desktop (NAT)
+USB: OCHI
+Video: VMSVGA 16GB (legacy) or 32MB (EFI)
+
+## bhyve
+
+MidnightBSD will boot in bhyve on MidnightBSD hosts or FreeBSD 12.x/13.x hosts.  It is extremely touchy about disk configuration though since FreeBSD doesn't know about MidnightBSD GPT partitions.  We recommend MBR/UFS2 disks.
+
+Example MidnightBSD i386 client config for vm-bhyve:
+
+loader="bhyveload"
+cpu=3
+memory=4096M
+network0_type="virtio-net"
+network0_switch="public"
+disk0_type="virtio-blk"
+disk0_name="disk0.img"
+uuid="a uuid here"
+network0_mac="a value here"
+
+
