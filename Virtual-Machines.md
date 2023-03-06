@@ -39,14 +39,14 @@ MidnightBSD will boot in bhyve on MidnightBSD hosts or FreeBSD 12.x/13.x hosts. 
 
 Example MidnightBSD i386 client config for vm-bhyve:
 
-loader="bhyveload"
-cpu=3
-memory=4096M
-network0_type="virtio-net"
-network0_switch="public"
-disk0_type="virtio-blk"
-disk0_name="disk0.img"
-uuid="a uuid here"
-network0_mac="a value here"
+    loader="bhyveload"
+    cpu=3
+    memory=4096M
+    network0_type="virtio-net"
+    network0_switch="public"
+    disk0_type="virtio-blk"
+    disk0_name="disk0.img"
+    uuid="a uuid here"
+    network0_mac="a value here"
 
 
