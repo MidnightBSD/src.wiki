@@ -5,7 +5,7 @@ Other products may work just fine, but we don't have data on them.
 Disk Recommendations
 For ZFS or RAID configurations, we currently recommend Seagate IronWolf drives. If you choose to go with WD Red, be sure it's one of the CMR models. 
 
-For conventional boot hard drives, Seagate, WD or Toshiba drives are fine. 
+For conventional boot hard drives, Seagate, WD, or Toshiba drives are fine. 
 
 * SSD
 * Samsung
@@ -13,16 +13,25 @@ For conventional boot hard drives, Seagate, WD or Toshiba drives are fine.
 * Sandisk
 * Toshiba
 * ADATA
-All of these work for desktop workloads well. For servers, it's better to get Samsung or Intel enterprise drives. If you must use consumer SSDs, go with Intel Optane or Samsung drives if possible for these workloads. 
 
-* Optane 900P
-* Samsung EVO 750
+All of these work for desktop workloads well. For servers, it's better to get Samsung or Intel enterprise drives. If you must use consumer SSDs, use Intel Optane or Samsung drives if possible for these workloads. 
+
+* Optane 900P / 905P
+* Samsung 970 PRO
+* Samsung 870 EVO
+* Samsung 750 EVO
 * Samsung 860 Pro
 * Samsung 860 EVO
 * Samsung 860 QVO
 * SAMSUNG 830 
 * ADATA SX6000NP m.2 nvme (must be running midnightbsd 1.1 or higher)
 * Toshiba THNSNJ128GCSU
+* Seagate Firecuda SSDs
+* Seagate IronWolf 125
+* Sandisk
+* WD Black 770
+* INTEL SSDSC2KG480G8
+
 ## Video Cards (desktop)
 * NVIDIA 10 series  (1080ti, 1080, 1070, 1060, 1050)   You can use the binary driver on amd64 platforms with these.  This may change in future releases though. 
 * NVIDIA 9 series 970, 960
