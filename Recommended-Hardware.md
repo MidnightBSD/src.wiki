@@ -30,6 +30,7 @@ All of these work for desktop workloads well. For servers, it's better to get Sa
 * AMD 6450 HD (accelerated in X)
 * AMD R9 Fury Nitro (not accelerated, VESA/FB only)
 * AMD Ryzen 2200g APU (not accelerated, VESA/FB only)
+
 ## Wired NIC
 In general, we recommend Intel networking gear.
 
@@ -37,6 +38,8 @@ In general, we recommend Intel networking gear.
 * `Intel X550 nbase-T`
 * `Intel 1000/Pro series `
 * `Realtek 8211/8168/8411`
+*  Broadcom NetExtreme II
+
 ## WiFi
 Most 802.11ac devices and newer are not supported currently.
 
@@ -49,7 +52,8 @@ Most 802.11ac devices and newer are not supported currently.
 * AMD 700 series (AM3)
 * Intel 100 series chipsets (skylake era) such as the H170, Z170 
 * [Intel 8 Series chipsets](https://en.wikipedia.org/wiki/Intel_8_Series_chipsets), [Intel 9 Series chipsets](https://en.wikipedia.org/wiki/Intel_9_Series_chipsets), and [Intel C220 series chipsets](https://en.wikipedia.org/wiki/Intel_Xeon_chipsets#Haswell-based_Xeon_chipsets).
-* Intel Z490 (10th gen compatible)
+* Intel Z490 (10th gen compatible) / Z590 (11th gen compatible)
+
 ## Motherboards
 * GIGABYTE GA-B75M-D3H LGA 1155 Intel B75 
 * ASUS Prime X370 Pro
@@ -59,6 +63,8 @@ Most 802.11ac devices and newer are not supported currently.
 * ASUS AMD AM4 ROG Strix X570-E Gaming ATX Motherboard (wifi not supported)
 * ASRock z490 steel legend
 * ASRock x570 steel legend wifi ax
+* Asus PRIME Z590-P
+
 ## Sound Cards and Audio devices
 * Most onboard audio with Realtek chipsets
 * Sound Blaster Audigy
@@ -70,9 +76,13 @@ NOTE: creative labs audio generally does not work.  Any SoundBlaster after the o
 ## Keyboards
 * Razer BlackWidow Ultimate Stealth 2014 Edition Elite Mechanical Gaming Keyboard.
 * Logitech Keyboard K120
-* Corsair K63, K68, K70 Lux (will not work with old MidnightBSD releases older than 1.0)  In general corsair keyboards need special patches with the USB stack to work. If you get a newer model that doesn't work, please provide USB ids and we can get them added.
+* Corsair K63, K68, K70 Lux (will not work with old MidnightBSD releases older than 1.0)  In general, corsair keyboards need special patches with the USB stack to work. If you get a newer model that doesn't work, please provide USB ids and we can get them added.  WARNING: updated firmware for these models will break compatibility entirely! Do not update with icue!
+* Steel Series Apex 3 / Apex 5
+* Any standards-compliant keyboard.
+
 ## Webcam
 * Logitech HD Pro Webcam C920
+
 ## Laptops
 * Lenovo Thinkpad A485 - works with a loader.conf workaround. Video is not accelerated, audio works but sound mixer is unreliable.  Display dimming is not working.  Onboard WiFi does not work. Onboard NIC does work. 
 * ASUS Laptop X200MA-US01T Intel Celeron N2815 
