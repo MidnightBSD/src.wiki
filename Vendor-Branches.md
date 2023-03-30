@@ -1,6 +1,6 @@
 Initial import of MidnightBSD into git had some issues with vendor branches. All vendor-crypto and some vendor branches didn't come in quite right. 
 
-Many got imported as vendor/<name>/dist
+Many got imported as vendor/name/dist
 
 This page keeps track of what is in a vendor branch, what's been switched back to vendor branches in git, etc. 
 
