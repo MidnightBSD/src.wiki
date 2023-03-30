@@ -7,7 +7,7 @@ This page keeps track of what is in a vendor branch, what's been switched back t
 For instructions on managing vendor branches in git, look at the git page
 
 
-software | vendor branch | current version | migrated | first os release in use | needs updating
+software | vendor branch | current version | migrated | first os release in use | needs updating | comments
 -- | -- | -- | -- | -- | --
 openssl | vendor/openssl | 1.1.1s | Y | 3.0 current | Y
 openssh | vendor/openssh | 8.8p1 | Y | 2.2 stable | Y
@@ -17,12 +17,12 @@ expat | vendor/expat/dist | 2.5.0 | Y | 3.0 current | N
 ncurses | vendor/ncurses/dist | 5.9 | Y | 3.0 current | Y
 subversion | vendor/subversion | 1.14.1 | Y | 3.0 current | N
 sqlite3 | vendor/sqlite3/dist | 3.40.1 | Y | 3.1 current, 3.0 current | N
-less | vendor/less/dist | 551 | Y | 3.1 current, 3.0 stalble | Y
-llvm | vendor/llvm/dist | 13.0.0 in current | Y | 3.0 current | Y
+less | vendor/less/dist | 551 | Y | 3.1, 3.0 | Y
+llvm | vendor/llvm/dist | 13.0.0 in current | Y | 3.0 | Y
 unbound | vendor/unbound/dist | 1.6.7 | N | | Y
-file | vendor/file/dist | 2.43 | Y | 3.1 current | N
+file | vendor/file/dist | 2.43 | Y | 3.1 | N
 tzdata | vendor/tzdata/dist | 2023c | Y | 3.0 | Y
-tzcode | vendor/tzcode/dist | | N | | Y
+tzcode | vendor/tzcode/dist | 2010n | Y | 3.1 | Y | this is based on freebsd vendor branch up through 12.x, not tzcode upstream. 
 
 
 
