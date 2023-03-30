@@ -23,6 +23,7 @@ unbound | vendor/unbound/dist | 1.6.7 | N | | Y
 file | vendor/file/dist | 2.43 | Y | 3.1 | N
 tzdata | vendor/tzdata/dist | 2023c | Y | 3.0 | Y
 tzcode | vendor/tzcode/dist | 2010n | Y | 3.1 | Y | this is based on freebsd vendor branch up through 12.x, not tzcode upstream. 
+xz | vendor/xz/dist | 5.29 | Y | 3.1 | Y |
 
 
 
