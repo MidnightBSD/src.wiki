@@ -18,7 +18,7 @@ ncurses | vendor/ncurses/dist | 5.9 | Y | 3.0 current | Y
 subversion | vendor/subversion | 1.14.1 | Y | 3.0 current | N
 sqlite3 | vendor/sqlite3/dist | 3.40.1 | Y | 3.1 current, 3.0 current | N
 less | vendor/less/dist | 551 | Y | 3.1, 3.0 | Y
-libxo | vendor/Juniper/libxo | 0.9.0 | N | | N
+libxo | vendor/Juniper/libxo | 0.9.0 | N | | Y
 llvm | vendor/llvm/dist | 13.0.0 in current | Y | 3.0 | Y
 unbound | vendor/unbound/dist | 1.6.7 | N | | Y
 file | vendor/file/dist | 2.43 | Y | 3.1 | N
