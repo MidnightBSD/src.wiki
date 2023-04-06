@@ -5,6 +5,18 @@ zfs set readonly=off zroot
 How do I mount all filesystems?
 zfs mount -a
 
+# Recovering EFI boot partition
+If your boot loader gets corrupted, you can boot off of MidnightBSD install media for your release and do the following from the live cd functionality.
+
+(replace nvd0 with your disk.  EFI should be on the first partition)
+
+(more destructive, can wipe custom configurations here)
+gpart bootcode -p /boot/boot1.efifat -i 1 nvd0
+
+In some cases, you can simply copy the loader.efi (after mounting it)
+mount_msdosfs /dev/nvd0p1 /mnt
+cp /boot/loader.efi /mnt/efi/boot/BOOTx64.efi
+
 # NFS
 ## Setup NFS shares
 
