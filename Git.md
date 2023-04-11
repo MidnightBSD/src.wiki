@@ -160,32 +160,38 @@ git commit -m "Import foo 1.0"
 `git push origin`
 
 ## Update existing vendor branch
-
-`git worktree add ../foo vendor/foo`
+```shell
+git worktree add ../foo vendor/foo
  
-`cd ../foo`
-`rsync -va --del --exclude=".git" ~/git/foo .`
-`git add -A`
-`git status`
+cd ../foo
+rsync -va --del --exclude=".git" ~/git/foo .
+git add -A
+git status
  
-`git diff --staged`
+git diff --staged
  
-`git commit -m "Vendor import of foo 1.0"`
+git commit -m "Vendor import of foo 1.0"
+```
 
 ### Tag
 
-`git tag -a vendor/foo/1.0`
+```shell
+git tag -a vendor/foo/1.0
 
-`git push --follow-tags origin vendor/foo`
+git push --follow-tags origin vendor/foo
+```
 
 ### Merge into master 
 
-`cd ../src`
-
-`git subtree merge -P contrib/foo vendor/foo`
+```shell
+cd ../src
+git subtree merge -P contrib/foo vendor/foo
+```
  
 ### Exit the worktree
 
-`git worktree remove foo`
+```shell
+git worktree remove foo
+```
 
 
