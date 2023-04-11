@@ -3,31 +3,44 @@ MidnightBSD moved to git in early 2020 for all development.
 # Checkout MidnightBSD
 ## Read Only use
 
-`git clone https://github.com/MidnightBSD/src.git`
+```shell
+git clone https://github.com/MidnightBSD/src.git
+```
+
 (also works with svn or svnlite with github)
 
 ## Developer
-`git clone git@github.com:MidnightBSD/src.git`
+```shell
+git clone git@github.com:MidnightBSD/src.git
+```
 
 # Checkout mports
 
-`git clone https://github.com/MidnightBSD/mports.git`
+```shell
+git clone https://github.com/MidnightBSD/mports.git
+```
 
 ## Developer
-`git clone git@github.com:MidnightBSD/mports.git`
+```shell
+git clone git@github.com:MidnightBSD/mports.git
+```
 
 # Setup Author
 There are at least two methods here. The first is to use git config and the second is environment variables. 
 
 ## Using git config
-`git config --global user.name "John Doe"`
- 
-`git config --global user.email "john@doe.org"`
+```shell
+git config --global user.name "John Doe"
+git config --global user.email "john@doe.org"
+```
 
 If you only want it for the current repo, don't use the `--global`
 
 If you screw up a commit and need to fix it before setting this 
-`git commit --amend --author="John Doe <john@doe.org>"`
+
+```shell
+git commit --amend --author="John Doe <john@doe.org>"
+```
 
 
 ### Environment Variable
