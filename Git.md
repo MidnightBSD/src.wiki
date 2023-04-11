@@ -68,9 +68,10 @@ Renaming Remote Branches
 
 rename locally
 
-`git checkout old-branch`
-
-`git branch -m new-name`
+```shell
+git checkout old-branch
+git branch -m new-name
+```
 
 verify name
 
@@ -93,17 +94,22 @@ If you start seeing ESC[ type escape sequences with git commands, you likely nee
 
 One solution is
 
-`git config --global core.pager "less -R"`
+```shell
+git config --global core.pager "less -R"
+```
 
 Patch for a specific commit
-`git format-patch -1 <sha>`
+
+```shell
+git format-patch -1 <sha>
+```
 
 
 # Vendor Branches
-src committers need to make vendor branches to track third party code.
+src committers need to make vendor branches to track third-party code.
 
 ## Creating a new vendor branch
-The first option starts with creating a completely new directory and git repo outside of the src directory.
+The first option starts with creating a new directory and git repo outside the src directory.
 
 ```shell
 cd /some/where
@@ -115,61 +121,55 @@ git checkout -b vendor/foo
 
 The second option instead is to just run
 
-`git checkout --orphan vendor/foo`
+```shell
+git checkout --orphan vendor/foo
+```
 
-### commit the code
+### Commit the code
 
 ```shell
 cp -r ~/foo/* .
-
 git add *
-
 git commit -m "Import foo 1.0"
 ```
 
 ### Import it into src repo
 
-`cd /usr/src`
-
-`git remote add foo /some/where/foo`
-
-`git fetch foo vendor/foo`
+```shell
+cd /usr/src
+git remote add foo /some/where/foo
+git fetch foo vendor/foo
+```
 
 ### Tag and push
+```shell
 
-`git worktree add ../foo vendor/foo`
-
-`cd ../foo`
-
-`git tag --annotate vendor/foo/1.0`
-
-`git show`
-
-`git push --follow-tags origin vendor/foo`
+git worktree add ../foo vendor/foo
+cd ../foo
+git tag --annotate vendor/foo/1.0
+git show
+git push --follow-tags origin vendor/foo
+```
 
 ### merge it
 
-`cd ../src`
-
-`git subtree add -P contrib/foo vendor/foo`
-
-`git show`
-
-`git commit --amend`
-
-`git push origin`
+```shell
+cd ../src
+git subtree add -P contrib/foo vendor/foo
+git show
+git commit --amend
+git push origin
+```
 
 ## Update existing vendor branch
+
 ```shell
 git worktree add ../foo vendor/foo
- 
 cd ../foo
 rsync -va --del --exclude=".git" ~/git/foo .
 git add -A
 git status
- 
 git diff --staged
- 
 git commit -m "Vendor import of foo 1.0"
 ```
 
