@@ -9,22 +9,22 @@ For instructions on managing vendor branches in git, look at the git page
 
 software | vendor branch | current version | migrated | first os release in use | needs updating | comments
 -- | -- | -- | -- | -- | -- | --
+expat | vendor/expat/dist | 2.5.0 | Y | 3.0 current | N
+file | vendor/file/dist | 2.43 | Y | 3.1 | N
+mport | vendor/mport | 20221111 | Y | 3.0 current | N
+less | vendor/less/dist | 551 | Y | 3.1, 3.0 | Y
+libxo | vendor/Juniper/libxo | 0.9.0 | N | | Y
+llvm | vendor/llvm/dist | 13.0.0 in current | Y | 3.0 | Y
+ncurses | vendor/ncurses/dist | 5.9 | Y | 3.0 current | Y
 openssl | vendor/openssl | 1.1.1t | Y | 3.0 | Y
 openssh | vendor/openssh | 8.8p1 | Y | 2.2 stable | Y
 openbsm | vendor/openbsm/dist | 1.2 alpha5 | Y | 3.0 current | N
 perl | vendor/perl/dist | 5.36.0 | ? | ? | Y | 
-mport | vendor/mport | 20221111 | Y | 3.0 current | N
-expat | vendor/expat/dist | 2.5.0 | Y | 3.0 current | N
-ncurses | vendor/ncurses/dist | 5.9 | Y | 3.0 current | Y
 subversion | vendor/subversion | 1.14.1 | Y | 3.0 current | N
 sqlite3 | vendor/sqlite3/dist | 3.40.1 | Y | 3.1 current, 3.0 current | N
-less | vendor/less/dist | 551 | Y | 3.1, 3.0 | Y
-libxo | vendor/Juniper/libxo | 0.9.0 | N | | Y
-llvm | vendor/llvm/dist | 13.0.0 in current | Y | 3.0 | Y
-unbound | vendor/unbound/dist | 1.6.7 | N | | Y
-file | vendor/file/dist | 2.43 | Y | 3.1 | N
 tzdata | vendor/tzdata/dist | 2023c | Y | 3.0 | Y
 tzcode | vendor/tzcode/dist | 2010n | Y | 3.1 | Y | this is based on freebsd vendor branch up through 12.x, not tzcode upstream. 
+unbound | vendor/unbound/dist | 1.6.7 | N | | Y
 xz | vendor/xz/dist | 5.29 | Y | 3.1 | Y |
 
 
