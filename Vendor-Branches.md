@@ -11,10 +11,10 @@ software | vendor branch | current version | migrated | first os release in use 
 -- | -- | -- | -- | -- | -- | --
 expat | vendor/expat/dist | 2.5.0 | Y | 3.0 current | N
 file | vendor/file/dist | 2.43 | Y | 3.1 | N
-mport | vendor/mport | 20221111 | Y | 3.0 current | N
 less | vendor/less/dist | 551 | Y | 3.1, 3.0 | Y
 libxo | vendor/Juniper/libxo | 0.9.0 | N | | Y
 llvm | vendor/llvm/dist | 13.0.0 in current | Y | 3.0 | Y
+mport | vendor/mport | 20221111 | Y | 3.0 current | N
 ncurses | vendor/ncurses/dist | 5.9 | Y | 3.0 current | Y
 openssl | vendor/openssl | 1.1.1t | Y | 3.0 | Y
 openssh | vendor/openssh | 8.8p1 | Y | 2.2 stable | Y
