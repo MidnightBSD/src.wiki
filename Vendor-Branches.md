@@ -20,6 +20,7 @@ openssl | vendor/openssl | 1.1.1t | Y | 3.0 | Y
 openssh | vendor/openssh | 8.8p1 | Y | 2.2 stable | Y
 openbsm | vendor/openbsm/dist | 1.2 alpha5 | Y | 3.0 current | N
 perl | vendor/perl/dist | 5.36.0 | ? | ? | Y | 
+sendmail| vendor/sendmail/dist | | N | | |
 subversion | vendor/subversion | 1.14.1 | Y | 3.0 current | N
 sqlite3 | vendor/sqlite3/dist | 3.40.1 | Y | 3.1 current, 3.0 current | N
 tzdata | vendor/tzdata/dist | 2023c | Y | 3.0 | Y
