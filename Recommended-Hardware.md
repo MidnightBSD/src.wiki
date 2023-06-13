@@ -5,7 +5,7 @@ Other products may work just fine, but we don't have data on them.
 Disk Recommendations
 For ZFS or RAID configurations, we currently recommend Seagate IronWolf drives. If you choose to go with WD Red, be sure it's one of the CMR models. 
 
-For conventional boot hard drives, Seagate, WD, or Toshiba drives are fine. 
+For conventional boot hard drives, Seagate, or Toshiba drives are fine. 
 
 * SSD
 * Samsung
@@ -29,8 +29,9 @@ All of these work for desktop workloads well. For servers, it's better to get Sa
 * Seagate Firecuda SSDs
 * Seagate IronWolf 125
 * Sandisk
-* WD Black 770
 * INTEL SSDSC2KG480G8
+
+Avoid WD Black SSDs. A number of users have reported issues after about two months.  This is also an issue on FreeBSD with an open bug https://bugs.freebsd.org/bugzilla/show_bug.cgi?id=262969  The 770 is known to have this issue. 
 
 ## Video Cards (desktop)
 * NVIDIA 10 series  (1080ti, 1080, 1070, 1060, 1050)   You can use the binary driver on amd64 platforms with these.  This may change in future releases though. 
