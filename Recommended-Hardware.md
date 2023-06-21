@@ -31,7 +31,7 @@ All of these work for desktop workloads well. For servers, it's better to get Sa
 * Sandisk
 * INTEL SSDSC2KG480G8
 
-Avoid WD Black SSDs. A number of users have reported issues after about two months.  This is also an issue on FreeBSD with an open bug https://bugs.freebsd.org/bugzilla/show_bug.cgi?id=262969  The 770 is known to have this issue. 
+Avoid WD Black SSDs without a cache, such as the SN770 / SN770se. A number of users have reported issues with burst reads.  This is also an issue on FreeBSD with an open bug https://bugs.freebsd.org/bugzilla/show_bug.cgi?id=262969. Also, see https://github.com/openzfs/zfs/discussions/14793
 
 ## Video Cards (desktop)
 * NVIDIA 10 series  (1080ti, 1080, 1070, 1060, 1050)   You can use the binary driver on amd64 platforms with these.  This may change in future releases though. 
