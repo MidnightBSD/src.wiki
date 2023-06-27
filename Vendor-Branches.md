@@ -18,7 +18,7 @@ llvm | vendor/llvm/dist | 13.0.0 in current | Y | 3.0 | Y
 mDNSResponder | vendor/apple/mDNSResponder | 1096.40.7 | Y | 3.1 current | Y
 mport | vendor/mport | 20221111 | Y | 3.0 current | N
 ncurses | vendor/ncurses/dist | 5.9 | Y | 3.0 current | Y
-openssl | vendor/openssl | 1.1.1t | Y | 3.0 | Y
+openssl | vendor/openssl | 1.1.1u | Y | 3.0 | Y | 1.1.1t in 3.0
 openssh | vendor/openssh | 9.1p1 | Y | 2.2 stable | Y | 3.0 on 8.8p1, current on 9.1p1
 openbsm | vendor/openbsm/dist | 1.2 alpha5 | Y | 3.0 current | N
 perl | vendor/perl/dist | 5.36.0 | ? | ? | Y | 
