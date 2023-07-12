@@ -16,13 +16,12 @@ camcontrol devlist
 
 You should see the new drive. If you placed it in the same sata port, it is likely the same name. For our example, ada0
 
-`gpart create -s gpt ada0`
-
-`gpart show`
-
-`gpart add -a 4k -t mnbsd-zfs -l mydisklabel ada0`
-
-`gpart show`
+```sh
+gpart create -s gpt ada0
+gpart show
+gpart add -a 4k -t mnbsd-zfs -l mydisklabel ada0
+gpart show
+```
 
 Now if you run zpool status again you should see one drive marked as offline with a long number identifier rather than a label or device name (ada0)
 
