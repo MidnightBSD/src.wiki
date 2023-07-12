@@ -60,3 +60,7 @@ Setting a larger recordsize can be quite beneficial for large files such as vide
 ```sh
 zfs set recordsize=1M tank/media/video
 ```
+
+## Deduplication
+
+It's usually a bad idea to use deduplication unless you have a lot of RAM or a very small file system.  The minimum is usually around 5GB of RAM per 1TB of disk.  
