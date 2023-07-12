@@ -20,9 +20,11 @@ cp /boot/loader.efi /mnt/efi/boot/BOOTx64.efi
 # NFS
 ## Setup NFS shares
 
-`zfs set sharenfs="-maproot=0 -network 192.168.0.0/24" zroot/my/path `
+```sh
+zfs set sharenfs="-maproot=0 -network 192.168.0.0/24" zroot/my/path
 
-`service mountd restart`
+service mountd restart
+```
 
 ## Verify configuration
 `zfs get sharenfs zroot/my/path`
@@ -33,8 +35,21 @@ Note that any entries from sharenfs commands get placed in /etc/zfs/exports
 
 note the new lines INSIDE the quotes
 
-`zfs set sharenfs="-maproot=root -network 10.0.0.0/24 `
+```sh
+zfs set sharenfs="-maproot=root -network 10.0.0.0/24 
+> /path/to/mountpoint -maproot=root -network 192.168.0.0/24 
+> /path/to/mountpoint -maproot=root -network 172.16.0.0/24" pool0/space
+```
 
-`> /path/to/mountpoint -maproot=root -network 192.168.0.0/24 `
+## Tuning for PostgreSQL
+many guides recommend 8K or 16K for recordsize with postgresql. There are some benchmarks showing better results with 16K, but most favor 8k as that aligns with default block sizes in PG. 
 
-`> /path/to/mountpoint -maproot=root -network 172.16.0.0/24" pool0/space`
+```sh
+zfs set recordsize=8K tank/usr/local/pgsql
+
+zfs set primarycache=metadata  tank/usr/local/pgsql
+
+zfs set logbias=throughput  tank/usr/local/pgsql
+
+zfs set redundant_metadata=most  tank/usr/local/pgsql
+```
