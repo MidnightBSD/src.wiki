@@ -41,6 +41,7 @@ zfs set sharenfs="-maproot=root -network 10.0.0.0/24
 > /path/to/mountpoint -maproot=root -network 172.16.0.0/24" pool0/space
 ```
 
+# Tuning
 ## Tuning for PostgreSQL
 many guides recommend 8K or 16K for recordsize with postgresql. There are some benchmarks showing better results with 16K, but most favor 8k as that aligns with default block sizes in PG. 
 
