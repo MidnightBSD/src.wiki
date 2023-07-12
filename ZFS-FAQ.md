@@ -53,3 +53,10 @@ zfs set logbias=throughput  tank/usr/local/pgsql
 
 zfs set redundant_metadata=most  tank/usr/local/pgsql
 ```
+
+## Tuning for large files
+
+Setting a larger recordsize can be quite beneficial for large files such as videos.  
+```sh
+zfs set recordsize=1M tank/media/video
+```
