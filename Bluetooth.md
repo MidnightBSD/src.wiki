@@ -2,7 +2,7 @@
 
 A quick how-to on Bluetooth devices.  (taken from https://freebsdfoundation.org/freebsd-project/resourcesold/audio-on-freebsd/)
 
-## 2.1 Loading Bluetooth Support
+## Loading Bluetooth Support
 Before attaching a Bluetooth device, determine which Bluetooth driver it uses. A wide variety of Bluetooth USB dongles are supported by ng_ubt(4). Broadcom BCM2033-based Bluetooth devices are supported by the ubtbcmfw(4) and ng_ubt(4) drivers. Serial and UART-based Bluetooth devices are supported by ng_h4(4) and hcseriald(8). For example, if the device uses the ng_ubt(4) driver:
 
 # kldload ng_ubt
@@ -20,7 +20,7 @@ To start and stop Bluetooth, use the driver’s startup script:
 ```
 service bluetooth start ubt0
 ```
-## 2.2 Finding Other Bluetooth Devices
+## Finding Other Bluetooth Devices
 MidnightBSD uses hccontrol(8) to find and identify Bluetooth devices within RF proximity.
 
 One of the most common tasks is the discovery of Bluetooth devices within RF proximity. This operation is called inquiry. Inquiry and other HCI-related operations are made using hccontrol(8). To display a list of devices that are in range use:
