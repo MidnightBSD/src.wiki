@@ -4,8 +4,9 @@ A quick how-to on Bluetooth devices.  (taken from https://freebsdfoundation.org/
 
 ## Loading Bluetooth Support
 Before attaching a Bluetooth device, determine which Bluetooth driver it uses. A wide variety of Bluetooth USB dongles are supported by ng_ubt(4). Broadcom BCM2033-based Bluetooth devices are supported by the ubtbcmfw(4) and ng_ubt(4) drivers. Serial and UART-based Bluetooth devices are supported by ng_h4(4) and hcseriald(8). For example, if the device uses the ng_ubt(4) driver:
-
-# kldload ng_ubt
+```
+kldload ng_ubt
+```
 If the Bluetooth device is attached to the system during system startup, the system can be configured to load the module at boot by adding the driver to /boot/loader.conf:
 
 ng_ubt_load="YES"
