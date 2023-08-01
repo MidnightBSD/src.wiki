@@ -13,6 +13,20 @@ You can change the default device by running the following command:
 Replace n with the device you want to use from the dmesg output.  (0,1,2,3,4, etc) 
 You can then add hw.snd.default_unit=n to /etc/sysctl.conf to make it persist across reboots.
 
+Finally, you can check the configuration
+```
+cat /dev/sndstat
+Installed devices:
+pcm0: <NVIDIA (0x0081) (HDMI/DP 8ch)> (play)
+pcm1: <NVIDIA (0x0081) (HDMI/DP 8ch)> (play)
+pcm2: <Realtek ALC897 (Rear Analog 5.1/2.0)> (play/rec) default
+pcm3: <Realtek ALC897 (Front Analog)> (play/rec)
+pcm4: <Realtek ALC897 (Rear Digital)> (play)
+pcm5: <Intel (0x2816) (HDMI/DP 8ch)> (play)
+No devices installed from userspace.
+
+```
+
 ## Switching between headphones and regular speakers
 
 (this example from the FreeBSD audio guide https://freebsdfoundation.org/freebsd-project/resourcesold/audio-on-freebsd/)
