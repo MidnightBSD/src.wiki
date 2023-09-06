@@ -5,7 +5,23 @@ This procedure should work on MidnightBSD 1.1 stable or 1.2 release or higher.
 Note: the mirror in Japan uses TLS so you should have ca_root_nss installed for certificates to work correctly.  
 
 ## View the current setting
+
+```
 mport config get mirror_region
+```
+
+in mport 2.4.5 or later
+```
+mport config list
+```
+
+## Select mport mirror automatically
+
+in mport 2.4.5 or later
+
+```
+mport mirror select
+```
 
 ## Examples for each region
 mport config set mirror_region jp 
@@ -16,6 +32,14 @@ mport config set mirror_region us
 
 ## What mirrors are available? 
 You can check the current mirror list within the index file downloaded either automatically by mport or by using mport index. 
+
+In mport 2.4.5 or later:
+
+```
+mport mirror list
+```
+
+Manually in old versions:
 
 It's a SQLite 3 database file. 
 
