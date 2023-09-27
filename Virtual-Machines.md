@@ -35,6 +35,8 @@ Video: VMSVGA 16GB (legacy) or 32MB (EFI)
 
 MidnightBSD will boot in bhyve on MidnightBSD hosts or FreeBSD 12.x/13.x hosts.  It is extremely touchy about disk configuration, though since FreeBSD doesn't know about MidnightBSD GPT partitions.  We recommend MBR/UFS2 disks.
 
+Learn more about bhyve at https://bhyve.org/
+
 ### CPU Requirements
 
 bhyve requires a CPU that supports Intel® Extended Page Tables (EPT), AMD® Rapid Virtualization Indexing (RVI), or Nested Page Tables (NPT). Linux® guests or FreeBSD guests with multiple vCPUs require VMX unrestricted mode support (UG).
