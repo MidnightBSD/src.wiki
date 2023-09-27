@@ -85,3 +85,15 @@ Restart the guest as needed
 ```sh
 sh /usr/share/examples/bhyve/vmrun.sh -c 4 -m 1024M -t tap0 -d guest.img midnightguest
 ```
+
+View running guests
+
+```sh
+ls -al /dev/vmm
+```
+
+Kill Guest
+
+```sh
+bhyvectl --destroy --vm=midnightguest
+```
