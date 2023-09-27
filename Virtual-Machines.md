@@ -33,7 +33,13 @@ Video: VMSVGA 16GB (legacy) or 32MB (EFI)
 
 ## bhyve
 
-MidnightBSD will boot in bhyve on MidnightBSD hosts or FreeBSD 12.x/13.x hosts.  It is extremely touchy about disk configuration though since FreeBSD doesn't know about MidnightBSD GPT partitions.  We recommend MBR/UFS2 disks.
+MidnightBSD will boot in bhyve on MidnightBSD hosts or FreeBSD 12.x/13.x hosts.  It is extremely touchy about disk configuration, though since FreeBSD doesn't know about MidnightBSD GPT partitions.  We recommend MBR/UFS2 disks.
+
+### CPU Requirements
+
+bhyve requires a CPU that supports Intel® Extended Page Tables (EPT), AMD® Rapid Virtualization Indexing (RVI), or Nested Page Tables (NPT). Linux® guests or FreeBSD guests with multiple vCPUs require VMX unrestricted mode support (UG).
+
+### vm-bhyve
 
 Example MidnightBSD i386 client config for vm-bhyve:
 
@@ -51,4 +57,31 @@ vm-bhyve is the recommended management software, although other solutions like c
 https://github.com/churchers/vm-bhyve  
 vm-bhyve is in mports on MidnightBSD and FreeBSD ports.
 
-bhyve requires a CPU that supports Intel® Extended Page Tables (EPT), AMD® Rapid Virtualization Indexing (RVI), or Nested Page Tables (NPT). Linux® guests or FreeBSD guests with multiple vCPUs require VMX unrestricted mode support (UG).
+### Manual Configuration
+
+Change nic below (ix0) with your nic
+
+```sh
+kldload vmm
+
+ifconfig tap0 create
+sysctl net.link.tap.up_on_open=1
+ifconfig bridge0 create
+ifconfig bridge0 addm ix0 addm tap0
+ifconfig bridge0 up
+
+```
+
+Create a guest
+
+```sh
+truncate -s 32G guest.img
+fetch https://midnightbsd.org/ftp/MidnightBSD/releases/amd64/ISO-IMAGES/3.1.0/MidnightBSD-3.1.0--amd64-disc1.iso
+sh /usr/share/examples/bhyve/vmrun.sh -c 1 -m 1024M -t tap0 -d guest.img -i -I MidnightBSD-3.1.0--amd64-disc1.iso midnightguest
+```
+
+Restart the guest as needed
+
+```sh
+sh /usr/share/examples/bhyve/vmrun.sh -c 4 -m 1024M -t tap0 -d guest.img midnightguest
+```
