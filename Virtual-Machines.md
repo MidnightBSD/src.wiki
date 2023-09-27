@@ -59,6 +59,15 @@ vm-bhyve is the recommended management software, although other solutions like c
 https://github.com/churchers/vm-bhyve  
 vm-bhyve is in mports on MidnightBSD and FreeBSD ports.
 
+
+### Guest Operating Systems
+
+MidnightBSD 2.x and 3.x have been widely tested on bhyve with success.  1.2.x is also known to work but can be touchy. 
+
+FreeBSD 11.x and 12.x have been booted with success. Newer versions also likely work.
+
+On FreeBSD hosts, many additional operating systems have been tested, including Linux, OpenBSD, etc.  They may work on MidnightBSD, although they have not been tested by the author. FreeBSD has a guide on setting up Linux on their virtualization docs https://docs.freebsd.org/en/books/handbook/virtualization/#virtualization-host-bhyve
+
 ### Manual Configuration
 
 Change nic below (ix0) with your nic
