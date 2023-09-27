@@ -97,3 +97,17 @@ Kill Guest
 ```sh
 bhyvectl --destroy --vm=midnightguest
 ```
+
+To persist across reboots
+
+Edit /etc/sysctl.conf and add this
+```
+net.link.tap.up_on_open=1
+```
+
+Add the following to /etc/rc.conf
+```
+cloned_interfaces="bridge0 tap0"
+ifconfig_bridge0="addm ix0 addm tap0"
+kld_list="nmdm vmm"
+```
