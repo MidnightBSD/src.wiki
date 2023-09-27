@@ -49,4 +49,6 @@ Example MidnightBSD i386 client config for vm-bhyve:
 
 vm-bhyve is the recommended management software, although other solutions like cbsd should work.  (untested though) 
 https://github.com/churchers/vm-bhyve  
-vm-bhyve is in mports on MidnightBSD and FreeBSD ports
+vm-bhyve is in mports on MidnightBSD and FreeBSD ports.
+
+bhyve requires a CPU that supports Intel® Extended Page Tables (EPT), AMD® Rapid Virtualization Indexing (RVI), or Nested Page Tables (NPT). Linux® guests or FreeBSD guests with multiple vCPUs require VMX unrestricted mode support (UG).
