@@ -66,7 +66,7 @@ zfs set recordsize=1M tank/media/video
 
 It's usually a bad idea to use deduplication unless you have a lot of RAM or a very small file system.  The minimum is usually around 5GB of RAM per 1TB of disk.  
 
-## ZFS send / receive
+# ZFS send / receive
 
 To receive data as a non root user, myuser: 
 
