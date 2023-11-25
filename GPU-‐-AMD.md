@@ -1,10 +1,10 @@
 # AMD / Radeon Graphics
 
-| Manufacturer | Video card family               | Status                  | Min. MidnightBSD version | Comments |
-|-----------|-----------|-----------|-----------|-----------|
-| AMD   | Radeon 7000             | RV100                       | Works               | Any  | Post 2.x use "radeonkms" kernel module via drm-kmod port |
-| AMD   | Radeon 7500             | RV200                       | Works               | Any  | Post 2.x use "radeonkms" kernel module via drm-kmod port |
-| AMD   | Radeon 9000             | RV250                       |Works               | Any  | Post 2.x use "radeonkms" kernel module via drm-kmod port |
+| Manufacturer | Marketing Name | Video card family               | Status                  | Min. MidnightBSD version | Comments |
+|--------------|----------------|-----------|-----------|-----------|--------------|
+| AMD   | Radeon 7000             | RV100 | Works               | Any  | Post 2.x use "radeonkms" kernel module via drm-kmod port |
+| AMD   | Radeon 7500             | RV200 | Works               | Any  | Post 2.x use "radeonkms" kernel module via drm-kmod port |
+| AMD   | Radeon 9000             | RV250 |Works               | Any  | Post 2.x use "radeonkms" kernel module via drm-kmod port |
 | AMD   | Radeon 9200             | RV280                       |Works               | Any  | Post 2.x use "radeonkms" kernel module via drm-kmod port |
 | AMD   | Radeon 9250             | RV280                       |Works               | Any  | Post 2.x use "radeonkms" kernel module via drm-kmod port |
 | AMD   | Radeon 9550             | RV350                       |Works               | Any  | Post 2.x use "radeonkms" kernel module via drm-kmod port |
