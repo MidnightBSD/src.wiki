@@ -5,6 +5,18 @@ This is not a complete list.
 
 | series | card | recommended driver | status |
 |--------|------|--------------------|--------|
+| 30     | 3090ti | 470 - 545          | status | 
+| 30     | 3090 | 470 - 545          | status | 
+| 30     | 3080 | 470 - 545          | status | 
+| 30     | 3070 | 470 - 545          | status | 
+| 30     | 3060 | 470 - 545          | status | 
+| 20     | 2080ti | 470 - 545          | status | 
+| 20     | 2080 super | 470 - 545          | status | 
+| 20     | 2080 | 470 - 545          | status | 
+| 20     | 2070 super | 470 - 545          | status | 
+| 20     | 2070 | 470 - 545          | status | 
+| 20     | 2060 super | 470 - 545          | status | 
+| 20     | 2060 | 470 - 545          | status | 
 | 16     | 1660 super | 470 - 545          | status | 
 | 16     | 1660 ti | 470 - 545          | status | 
 | 16     | 1650 super | 470 - 545          | status | 
