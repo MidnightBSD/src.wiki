@@ -1,3 +1,24 @@
-NVIDIA 10 series (1080ti, 1080, 1070, 1060, 1050) You can use the binary driver on amd64 platforms with these. This may change in future releases though.
-NVIDIA 9 series 970, 960
-NVIDIA GeForce GT 710
+# Nvidia GPUs
+You can use the binary driver on amd64 platforms with these. This may change in future releases though.
+
+This is not a complete list.
+
+| series | card | recommended driver | status |
+|--------|------|--------------------|--------|
+| 16     | 1660 super | 470 - 545          | status | 
+| 16     | 1660 ti | 470 - 545          | status | 
+| 16     | 1650 super | 470 - 545          | status | 
+| 16     | 1650 | 470 - 545          | status | 
+| 16     | 1630 | 525 - 545          | status | 
+| 10     | 1080ti | nvidia-driver | works |
+| 10     | 1080 | nvidia-driver | works | 
+| 10     | 1070 | nvidia-driver | works |
+| 10     | 1060 | nvidia-driver | works |
+| 10     | 1050 | nvidia-driver | works |
+| 10     | 1030 | nvidia-driver | works |
+| 900    | 980ti  | 470 - 545| works |
+| 900    | 980  | 470 - 545| works |
+| 900    | 970  | 470 - 545| works |
+| 900    | 960  | 470 - 545 | works | 
+| 700    | GT 710 | 470 or 390  | works | 
+| 600    | 690  | 470 or 390 | works | 
