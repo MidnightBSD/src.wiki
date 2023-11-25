@@ -1,6 +1,6 @@
 # AMD / Radeon Graphics
 
-| Manufacturer | Marketing Name | Video card family               | Status                  | Min. MidnightBSD version | Comments |
+| Manufacturer | Marketing Name | Chip               | Status                  | Min. MidnightBSD | Comments |
 |--------------|----------------|-----------|-----------|-----------|--------------|
 | AMD   | Radeon 7000             | RV100 | Works               | Any  | Post 2.x use "radeonkms" kernel module via drm-kmod port |
 | AMD   | Radeon 7500             | RV200 | Works               | Any  | Post 2.x use "radeonkms" kernel module via drm-kmod port |
