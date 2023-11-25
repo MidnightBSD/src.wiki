@@ -10,6 +10,7 @@ This is not a complete list.
 | 30     | 3080 | 470 - 545          | works | 
 | 30     | 3070 | 470 - 545          | works | 
 | 30     | 3060 | 470 - 545          | works | 
+| 30     | 3050 | 470 - 545          | works | 
 | 20     | 2080ti | 470 - 545          | works | 
 | 20     | 2080 super | 470 - 545          | works | 
 | 20     | 2080 | 470 - 545          | works | 
