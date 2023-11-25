@@ -33,5 +33,5 @@ This is not a complete list.
 | 900    | 980  | 470 - 545| works |
 | 900    | 970  | 470 - 545| works |
 | 900    | 960  | 470 - 545 | works | 
-| 700    | GT 710 | 470 or 390  | works | 
-| 600    | 690  | 470 or 390 | works | 
+| 700    | GT 710 | nvidia-driver390 (470 or 390)  | works | 
+| 600    | 690  | nvidia-driver390 (470 or 390) | works | 
