@@ -34,12 +34,10 @@ All of these work for desktop workloads well. For servers, it's better to get Sa
 Avoid WD Black SSDs without a cache, such as the SN770 / SN770se. A number of users have reported issues with burst reads.  This is also an issue on FreeBSD with an open bug https://bugs.freebsd.org/bugzilla/show_bug.cgi?id=262969. Also, see https://github.com/openzfs/zfs/discussions/14793
 
 ## Video Cards (desktop)
-* NVIDIA 10 series  (1080ti, 1080, 1070, 1060, 1050)   You can use the binary driver on amd64 platforms with these.  This may change in future releases though. 
-* NVIDIA 9 series 970, 960
-* NVIDIA GeForce GT 710
-* AMD 6450 HD (accelerated in X)
-* AMD R9 Fury Nitro (not accelerated, VESA/FB only)
-* AMD Ryzen 2200g APU (not accelerated, VESA/FB only)
+
+See [nvidia GPUs](https://github.com/MidnightBSD/src/wiki/GPU-%E2%80%90-Nvidia)
+
+See [AMD GPUs](https://github.com/MidnightBSD/src/wiki/GPU-%E2%80%90-AMD)
 
 ## Wired NIC
 In general, we recommend Intel networking gear.
