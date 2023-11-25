@@ -1,5 +1,8 @@
 # AMD / Radeon Graphics
 
+AMD graphics cards require installing the graphics/gpu-firmware-kmod in mports as well the drm kmod port for your OS release and the appropriate xorg driver.  (amdgpu is for newer chips from the last decade or so) 
+
+
 | Manufacturer | Marketing Name | Chip               | Status                  | Min. MidnightBSD | Comments |
 |--------------|----------------|-----------|-----------|-----------|--------------|
 | AMD   | Radeon 7000             | RV100 | Works               | Any  | Post 2.x use "radeonkms" kernel module via drm-kmod port |
