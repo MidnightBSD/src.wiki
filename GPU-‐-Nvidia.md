@@ -18,11 +18,11 @@ This is not a complete list.
 | 20     | 2070 | 470 - 545          | works | 
 | 20     | 2060 super | 470 - 545          | works | 
 | 20     | 2060 | 470 - 545          | works | 
-| 16     | 1660 super | 470 - 545          | works | 
-| 16     | 1660 ti | 470 - 545          | works | 
-| 16     | 1650 super | 470 - 545          | works | 
-| 16     | 1650 | 470 - 545          | works | 
-| 16     | 1630 | 525 - 545          | works | 
+| 16     | 1660 super | nvidia-driver 470 - 545          | works | 
+| 16     | 1660 ti | nvidia-driver 470 - 545          | works | 
+| 16     | 1650 super | nvidia-driver 470 - 545          | works | 
+| 16     | 1650 | nvidia-driver 470 - 545          | works | 
+| 16     | 1630 | nvidia-driver 525 - 545          | works | 
 | 10     | 1080ti | nvidia-driver | works |
 | 10     | 1080 | nvidia-driver | works | 
 | 10     | 1070 | nvidia-driver | works |
