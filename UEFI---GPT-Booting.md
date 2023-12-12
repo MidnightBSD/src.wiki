@@ -4,7 +4,7 @@ MidnightBSD 2.x has support for booting off GPT partitions in a UEFI system.  Th
 
 The installer does not copy the bootloader to your system EFI partition.  You need to do this manually.  You can boot MidnightBSD with CSM enabled in the BIOS without doing this step. 
 
-Windows / MidnightBSD dual boot with 2 SSDs
+# Windows / MidnightBSD dual boot with 2 SSDs
 For example, say you have an AMD Ryzen 3950x with a 6900XT.   You want to dual-boot MidnightBSD and Windows 11 on the system using 2 SSDs.  
 
 Install Windows 11 first. 
@@ -15,13 +15,17 @@ Boot into MidnightBSD.
 
 
 ## We mount the EFI partition on /boot/efi similarly to Linux.
+```
 mkdir /boot/efi
 echo '/dev/ada0p1 /boot/efi msdosfs rw,noatime 0 0' >> /etc/fstab
 mount /boot/efi
+```
 
 ## Install the MidnightBSD UEFI loader.
+```
 mkdir /boot/efi/EFI/midnightbsd
 cp /boot/boot1.efi /boot/efi/EFI/midnightbsd/bootx64.efi
+```
 
 You must also register this with efibootmgr or using another tool in windows. 
 
@@ -48,9 +52,9 @@ efibootmgr -a 15
 # Change the boot order to leave Debian and GRUB in charge.
 efibootmgr -o 14,15
 
-# More resources on REFInd
+# More resources on rEFInd
 
-General Youtube videos about installing it.  (doesn't focus on BSD though) 
+General YouTube videos about installing it.  (doesn't focus on BSD, though) 
 
 https://www.youtube.com/watch?v=xRZab8yrSOQ&t=238s
 
