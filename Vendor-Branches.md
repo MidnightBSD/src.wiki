@@ -17,7 +17,7 @@ libevent| vendor/libevent | 2.1.12 | Y | 3.2-current | N |
 libxo | vendor/Juniper/libxo | 0.9.0 | N | | Y
 llvm | vendor/llvm/dist | 13.0.0 in current | Y | 3.0 | Y
 mDNSResponder | vendor/apple/mDNSResponder | 1096.40.7 | Y | 3.1 current | Y
-mport | vendor/mport | 20221111 | Y | 3.0 current | N
+mport | vendor/mport | 2.4.9 | Y | 3.0 current | N
 ncurses | vendor/ncurses/dist | 5.9 | Y | 3.0 current | Y
 nvi |vendor/nvi | 2.2.1 | Y | 3.2 current |N|
 openssl | vendor/openssl | 1.1.1u | Y | 3.0 | Y | 1.1.1t in 3.0
