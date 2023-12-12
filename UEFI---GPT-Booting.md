@@ -46,3 +46,11 @@ efibootmgr -a 15
 
 # Change the boot order to leave Debian and GRUB in charge.
 efibootmgr -o 14,15
+
+# More resources on REFInd
+
+General Youtube videos about installing it.  (doesn't focus on BSD though) 
+
+https://www.youtube.com/watch?v=xRZab8yrSOQ&t=238s
+
+https://www.youtube.com/watch?v=WCK9WS7_KmE
