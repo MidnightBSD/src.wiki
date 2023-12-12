@@ -1,11 +1,11 @@
 Complications with MidnightBSD booting on modern hardware.
 
-MidnightBSD 2.x has support for booting off GPT partitions in a UEFI system.  There are some caveats though. 
+MidnightBSD 2.x has support for booting off GPT partitions in a UEFI system.  There are some caveats, though. 
 
-The installer does not copy the boot loader to your system EFI partition.  You need to do this manually.  You can boot MidnightBSD with CSM enabled in the BIOS without doing this step. 
+The installer does not copy the bootloader to your system EFI partition.  You need to do this manually.  You can boot MidnightBSD with CSM enabled in the BIOS without doing this step. 
 
 Windows / MidnightBSD dual boot with 2 SSDs
-For example, say you have an AMD Ryzen 3950x with a 6900XT.   You want to dual boot MidnightBSD and Windows 11 on the system using 2 SSDs.  
+For example, say you have an AMD Ryzen 3950x with a 6900XT.   You want to dual-boot MidnightBSD and Windows 11 on the system using 2 SSDs.  
 
 Install Windows 11 first. 
 
@@ -13,12 +13,13 @@ Install MidnightBSD with GPT.
 
 Boot into MidnightBSD. 
 
-# We mount the EFI partition on /boot/efi similarly to Linux.
+
+## We mount the EFI partition on /boot/efi similarly to Linux.
 mkdir /boot/efi
 echo '/dev/ada0p1 /boot/efi msdosfs rw,noatime 0 0' >> /etc/fstab
 mount /boot/efi
 
-# Install the MidnightBSD UEFI loader.
+## Install the MidnightBSD UEFI loader.
 mkdir /boot/efi/EFI/midnightbsd
 cp /boot/boot1.efi /boot/efi/EFI/midnightbsd/bootx64.efi
 
@@ -30,7 +31,7 @@ Create a new menu entry for MidnightBSD that points to EFI/midnightbsd/bootx64.e
 
 Install rEFInd by using the EasyUEFI tool.  Upload it to EFI/refind.  Create a menu entry pointed at the rEFInd x64 boot file. Set that as the FIRST entry in the boot manager editor screen in EasyUEFI. 
 
-Now rEFINnd will find MidnightBSD and Windows and let you choose between them. 
+Now rEFInd will find MidnightBSD and Windows and let you choose between them. 
 
 This also allows you to disable CSM on some motherboards in UEFI.  By doing this, you can enable rebar/SAM to get full speed out of your AMD, nvidia or Intel graphics adapter in Windows.
 
