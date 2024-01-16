@@ -66,7 +66,7 @@ zfs set recordsize=1M tank/media/video
 
 For Virtual machines, it's important to write data reliably to prevent damage during power off or panics.  (e.g. with bhyve VMs) Set the sync property on the file system in question.  
 
-zfs set sync=always tank/filesystem
+`zfs set sync=always tank/filesystem`
 
 A zil slog will not help much with this configuration.  Further, it's important to make sure that there is a lot of free space in your pool to improve write performance.  You're better off with a much larger, slow disk than a fast small one for writing large files like VMs. 
 
