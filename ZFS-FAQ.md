@@ -72,6 +72,8 @@ A zil slog will not help much with this configuration.  Further, it's important 
 
 See https://www.truenas.com/community/threads/the-path-to-success-for-block-storage.81165/
 
+Additionally, using primarycache=metadata property can help with performance, but only if the zfs blocksize matches what the VM is using.  Otherwise, there can be a performance penalty due to alignment issues and writes.
+
 ## When to use SLOG
 
 Good for frequent small file writes. 
