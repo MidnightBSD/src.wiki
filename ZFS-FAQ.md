@@ -62,6 +62,24 @@ Setting a larger recordsize can be quite beneficial for large files such as vide
 zfs set recordsize=1M tank/media/video
 ```
 
+## Tuning for Virtual Machine storage
+
+For Virtual machines, it's important to write data reliably to prevent damage during power off or panics.  (e.g. with bhyve VMs) Set the sync property on the file system in question.  
+
+zfs set sync=always tank/filesystem
+
+A zil slog will not help much with this configuration.  Further, it's important to make sure that there is a lot of free space in your pool to improve write performance.  You're better off with a much larger, slow disk than a fast small one for writing large files like VMs. 
+
+See https://www.truenas.com/community/threads/the-path-to-success-for-block-storage.81165/
+
+## When to use SLOG
+
+Good for frequent small file writes. 
+
+Be sure to mirror it. Don't use QLC SSDs.
+
+See https://klarasystems.com/articles/what-makes-a-good-time-to-use-openzfs-slog-and-when-should-you-avoid-it/
+
 ## Deduplication
 
 It's usually a bad idea to use deduplication unless you have a lot of RAM or a very small file system.  The minimum is usually around 5GB of RAM per 1TB of disk.  
