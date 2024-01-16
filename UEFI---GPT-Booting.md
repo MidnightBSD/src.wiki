@@ -2,7 +2,9 @@ Complications with MidnightBSD booting on modern hardware.
 
 MidnightBSD 2.x has support for booting off GPT partitions in a UEFI system.  There are some caveats, though. 
 
-The installer does not copy the bootloader to your system EFI partition.  You need to do this manually.  You can boot MidnightBSD with CSM enabled in the BIOS without doing this step. 
+The installer does not copy the bootloader to your system EFI partition.  You need to do this manually.  
+
+You can boot MidnightBSD with CSM enabled in the BIOS without doing this step. When using CSM, the mnbsd-boot partition is used instead.
 
 # Windows / MidnightBSD dual boot with 2 SSDs
 For example, say you have an AMD Ryzen 3950x with a 6900XT.   You want to dual-boot MidnightBSD and Windows 11 on the system using 2 SSDs.  
