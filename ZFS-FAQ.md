@@ -41,6 +41,15 @@ zfs set sharenfs="-maproot=root -network 10.0.0.0/24
 > /path/to/mountpoint -maproot=root -network 172.16.0.0/24" pool0/space
 ```
 
+# Setup a ZFS mirror on existing zfs root 
+
+See this page
+https://dan.langille.org/2019/10/15/creating-a-mirror-from-your-zroot/
+
+Effectively, you need to replicate the partition table using gpart backup / restore, add the zfs partition to the pool, and set it up as bootable either with the mnbsd-boot partition or the efi partition (assumes gpt) as necessary.  
+
+MidnightBSD partition types are mnbsd-boot and mnbsd-zfs on GPT.  
+
 # Tuning
 ## Tuning for PostgreSQL
 many guides recommend 8K or 16K for recordsize with postgresql. There are some benchmarks showing better results with 16K, but most favor 8k as that aligns with default block sizes in PG. 
