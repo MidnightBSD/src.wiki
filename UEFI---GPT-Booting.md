@@ -29,6 +29,13 @@ mkdir /boot/efi/EFI/midnightbsd
 cp /boot/boot1.efi /boot/efi/EFI/midnightbsd/bootx64.efi
 ```
 
+NOTE: for older installs (e.g. MidnightBSD 2.x) 
+```
+mount -t msdosfs /dev/partition-name /mnt
+cp /boot/loader.efi /mnt/efi/boot/bootx64.efi
+umount /mnt
+```
+
 You must also register this with efibootmgr or using another tool in windows. 
 
 You can do this much easier in Windows 11.  Download a tool called Hasleo EasyUEFI.  
