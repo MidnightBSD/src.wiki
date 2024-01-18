@@ -24,7 +24,7 @@ nvi |vendor/nvi | 2.2.1 | Y | 3.2 current |N|
 openssl | vendor/openssl | 1.1.1u | Y | 3.0 | Y | 1.1.1t in 3.0
 openssh | vendor/openssh | 9.1p1 | Y | 2.2 stable | Y | 3.0 on 8.8p1, current on 9.1p1
 openbsm | vendor/openbsm/dist | 1.2 alpha5 | Y | 3.0 current | N
-perl | vendor/perl/dist | 5.36.0 | ? | ? | Y | 
+perl | vendor/perl/dist | 5.36.1 | Y | ? | Y | 
 sendmail| vendor/sendmail/dist | 8.17.2 | Y | 3.1 current  | N |
 subversion | vendor/subversion | 1.14.1 | Y | 3.0 current | N
 sqlite3 | vendor/sqlite3/dist | 3.44.0 | Y | 3.1 current, 3.0 current | N | 3.40.1 in stable/3.1, 3.44 in master
