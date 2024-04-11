@@ -12,7 +12,7 @@ software | vendor branch | current version | migrated | first os release in use 
 expat | vendor/expat/dist | 2.5.0 | Y | 3.0 current | N
 file | vendor/file/dist | 2.43 | Y | 3.1 | N
 less | vendor/less/dist | 551 | Y | 3.1, 3.0 | Y
-libarchive | ? |  | N | | N
+libarchive | vendor/libarchive/dist | 3.7.2 | Y | 3.2 | N
 libevent| vendor/libevent | 2.1.12 | Y | 3.2-current | N |  
 libxo | vendor/Juniper/libxo | 0.9.0 | N | | Y
 llvm | vendor/llvm/dist | 13.0.0 in current | Y | 3.0 | Y
