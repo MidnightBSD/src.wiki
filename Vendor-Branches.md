@@ -32,7 +32,7 @@ tzdata | vendor/tzdata/dist | 2023c | Y | 3.0 | Y
 tzcode | vendor/tzcode/dist | 2010n | Y | 3.1 | Y | this is based on freebsd vendor branch up through 12.x, not tzcode upstream. 
 unbound | vendor/unbound/dist | 1.16.1 | Y | 3.1 current? | Y
 xz | vendor/xz/dist | 5.46 | Y | 3.1 | Y | DO NOT update to 5.6.0/5.6.1
-zstd | vendor/zstd | 1.34 | Y | 3.2 | Y | imported to sys/contrib/zstd
+zstd | vendor/zstd | 1.5.2 | Y | 3.2 | Y | imported to sys/contrib/zstd
 
 
 
