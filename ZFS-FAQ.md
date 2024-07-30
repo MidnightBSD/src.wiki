@@ -9,7 +9,7 @@ What can cause some filesystems not to mount at startup?
 
 There are a few possibilities. 
 
-1. canmount property is set on the filesystem
+1. canmount=off property is set on the filesystem
 2. The parent directory has an empty folder in it.  e.g.  tank/foo/bar where tank/foo/ has a folder called bar in it when tank/foo is mouunted.  This would block tank/foo/bar to mount.  
 
 # Recovering EFI boot partition
