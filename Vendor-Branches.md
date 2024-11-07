@@ -9,6 +9,7 @@ For instructions on managing vendor branches in git, look at the git page
 
 software | vendor branch | current version | migrated | first os release in use | needs updating | comments
 -- | -- | -- | -- | -- | -- | --
+bearssl | vendor/bearssl | 20230220 | Y | 4 current | N | 
 expat | vendor/expat/dist | 2.6.0 | Y | 3.0 current | Y | updated to 2.6 in 3.2 current
 file | vendor/file/dist | 2.43 | Y | 3.1 | N
 less | vendor/less/dist | 551 | Y | 3.1, 3.0 | Y
