@@ -12,6 +12,7 @@ software | vendor branch | current version | migrated | first os release in use 
 atf | vendor/atf/dist | 0.22 + fixes | Y | 4 current | N |
 bc | vendor/bc | 7.0.3 | Y | 4 current | Y | 
 bearssl | vendor/bearssl | 20230220 | Y | 4 current | N | 
+bmake | vendor/NetBSD/bmake | 20200710 | Y| 4 current | Y |
 expat | vendor/expat/dist | 2.6.0 | Y | 3.0 current | Y | updated to 2.6 in 3.2 current
 file | vendor/file/dist | 2.43 | Y | 3.1 | N
 less | vendor/less/dist | 551 | Y | 3.1, 3.0 | Y
