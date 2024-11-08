@@ -13,7 +13,7 @@ atf | vendor/atf/dist | 0.22 + fixes | Y | 4 current | N |
 bc | vendor/bc | 7.0.3 | Y | 4 current | Y | 
 bearssl | vendor/bearssl | 20230220 | Y | 4 current | N | 
 bmake | vendor/NetBSD/bmake | 20220208 | Y| 4 current | Y |
-capsicum-test | vendor/google/capsicum-test | eab7a83b05becf64439b4b256b3d756b353fbbbb Y | 4 current | N |
+capsicum-test | vendor/google/capsicum-test | eab7a83b05becf64439b4b256b3d756b353fbbbb | Y | 4 current | N |
 dialog | vendor/dialog/dist | 1.3 2021 | Y| 4 current | N | also known as libdialog
 expat | vendor/expat/dist | 2.6.0 | Y | 3.0 current | Y | updated to 2.6 in 3.2 current
 file | vendor/file/dist | 2.43 | Y | 3.1 | N
