@@ -17,7 +17,8 @@ capsicum-test | vendor/google/capsicum-test | eab7a83b05becf64439b4b256b3d756b35
 dialog | vendor/dialog/dist | 1.3 2021 | Y| 4 current | N | also known as libdialog
 expat | vendor/expat/dist | 2.6.0 | Y | 3.0 current | Y | updated to 2.6 in 3.2 current
 file | vendor/file/dist | 2.43 | Y | 3.1 | N
-kyua | vendor/kyua | | N | 4 current | N
+jemalloc | vendor/jemalloc/dist | 5.2.1 | Y | 4 current | N | 
+kyua | vendor/kyua | | Y | 4 current | N
 less | vendor/less/dist | 551 | Y | 3.1, 3.0 | Y
 ldns | vendor/ldns/dist | | N | |
 libarchive | vendor/libarchive/dist | 3.7.2 | Y | 3.2 | N
