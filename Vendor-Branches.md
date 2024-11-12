@@ -27,7 +27,7 @@ libxo | vendor/Juniper/libxo | 1.6.0 | Y | | N
 llvm | vendor/llvm/dist | 13.0.0 in current | Y | 3.0 | Y
 mDNSResponder | vendor/apple/mDNSResponder | 1096.40.7 | Y | 3.1 current | Y
 mandoc | vendor/mandoc/dist | 1.14.3 | N | | Y |
-mport | vendor/mport | 2.4.9 | Y | 3.0 current | N
+mport | vendor/mport | 2.6.4 | Y | 3.0 current | N
 ncurses | vendor/ncurses/dist | 6.2 | Y | 3.0 current | Y
 nvi |vendor/nvi | 2.2.1 | Y | 3.2 current |N|
 openssl | vendor/openssl | 1.1.1u | Y | 3.0 | Y | 1.1.1t in 3.0
