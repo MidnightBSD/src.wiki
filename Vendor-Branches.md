@@ -10,7 +10,7 @@ For instructions on managing vendor branches in git, look at the git page
 software | vendor branch | current version | migrated | first os release in use | needs updating | comments
 -- | -- | -- | -- | -- | -- | --
 atf | vendor/atf/dist | 0.22 + fixes | Y | 4.0 | N |
-bc | vendor/bc | 7.0.3 | Y | 4 current | Y | 
+bc | vendor/bc | 7.0.3 | Y | 4.0 | Y | 
 bearssl | vendor/bearssl | 20230220 | Y | 4.0 | N | 
 bmake | vendor/NetBSD/bmake | 20220208 | Y| 4.0 | Y |
 capsicum-test | vendor/google/capsicum-test | eab7a83b05becf64439b4b256b3d756b353fbbbb | Y | 4.0 | N |
@@ -18,16 +18,16 @@ dialog | vendor/dialog/dist | 1.3 2021 | Y| 4.0 | N | also known as libdialog
 expat | vendor/expat/dist | 2.6.0 | Y | 3.0 | Y | updated to 2.6 in 3.2 current
 file | vendor/file/dist | 2.43 | Y | 3.1 | N
 jemalloc | vendor/jemalloc/dist | 5.2.1 | Y | 4 current | N | 
-kyua | vendor/kyua | | Y | 4 current | N
+kyua | vendor/kyua | | Y | 4.0 | N
 less | vendor/less/dist | 551 | Y | 3.1, 3.0 | Y
 ldns | vendor/ldns/dist | | N | |
 libarchive | vendor/libarchive/dist | 3.7.2 | Y | 3.2 | N
-libevent| vendor/libevent | 2.1.12 | Y | 3.2-current | N |  
+libevent| vendor/libevent | 2.1.12 | Y | 3.2 | N |  
 libxo | vendor/Juniper/libxo | 1.6.0 | Y | | N
 llvm | vendor/llvm/dist | 13.0.0 in current | Y | 3.0 | Y
 mDNSResponder | vendor/apple/mDNSResponder | 1096.40.7 | Y | 3.1 current | Y
 mandoc | vendor/mandoc/dist | 1.14.3 | N | | Y |
-mport | vendor/mport | 2.6.4 | Y | 3.0 current | N
+mport | vendor/mport | 2.6.4 | Y | 3.0 | N
 ncurses | vendor/ncurses/dist | 6.2 | Y | 3.0 | Y
 nvi |vendor/nvi | 2.2.1 | Y | 3.2 current |N|
 openssl | vendor/openssl | 1.1.1u | Y | 3.0 | Y | 1.1.1t in 3.0
