@@ -25,14 +25,15 @@ libarchive | vendor/libarchive/dist | 3.7.2 | Y | 3.2 | N
 libevent| vendor/libevent | 2.1.12 | Y | 3.2 | N |  
 libxo | vendor/Juniper/libxo | 1.6.0 | Y | | N
 llvm | vendor/llvm/dist | 13.0.0 in current | Y | 3.0 | Y
-mDNSResponder | vendor/apple/mDNSResponder | 1096.40.7 | Y | 3.1 current | Y
+lutok | vendor/lutok | 0.4 | Y | 4.0 |
+mDNSResponder | vendor/apple/mDNSResponder | 1096.40.7 | Y | 3.1 | Y
 mandoc | vendor/mandoc/dist | 1.14.3 | N | | Y |
 mport | vendor/mport | 2.6.4 | Y | 3.0 | N
 ncurses | vendor/ncurses/dist | 6.2 | Y | 3.0 | Y
 nvi |vendor/nvi | 2.2.1 | Y | 3.2 current |N|
 openssl | vendor/openssl | 1.1.1u | Y | 3.0 | Y | 1.1.1t in 3.0
 openssh | vendor/openssh | 9.7p1 | Y | 2.2 stable | Y | 3.0 on 8.8p1, 3.2 on 9.3p1, current on 9.7p1
-openbsm | vendor/openbsm/dist | 1.2 alpha5 | Y | 3.0 current | N
+openbsm | vendor/openbsm/dist | 1.2 alpha5 | Y | 3.0 | N
 perl | vendor/perl/dist | 5.36.1 | Y | ? | Y | 
 sendmail| vendor/sendmail/dist | 8.18.1 | Y | 3.1 | N |
 subversion | vendor/subversion | 1.14.1 | Y | 3.0 | N
