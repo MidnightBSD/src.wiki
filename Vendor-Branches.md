@@ -20,7 +20,7 @@ file | vendor/file/dist | 2.43 | Y | 3.1 | N | | contrib/file
 jemalloc | vendor/jemalloc/dist | 5.2.1 | Y | 4 current | N | | contrib/jemalloc
 kyua | vendor/kyua | | Y | 4.0 | N | | contrib/kyua
 less | vendor/less/dist | 551 | Y | 3.1, 3.0 | Y | | contrib/less
-ldns | vendor/ldns/dist | | N | | contrib/ldns
+ldns | vendor/ldns/dist | | N | | | | contrib/ldns
 libarchive | vendor/libarchive/dist | 3.7.2 | Y | 3.2 | N | | contrib/libarchive
 libcbor | vendor/libcbor | 0.11.0 | Y | 4.0 | N | | contrib/libcbor
 libevent| vendor/libevent | 2.1.12 | Y | 3.2 | N |  | contrib/libevent
