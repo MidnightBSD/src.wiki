@@ -38,13 +38,13 @@ perl | vendor/perl/dist | 5.36.1 | Y | ? | Y |
 sendmail| vendor/sendmail/dist | 8.18.1 | Y | 3.1 | N |
 subversion | vendor/subversion | 1.14.1 | Y | 3.0 | N
 sqlite3 | vendor/sqlite3/dist | 3.44.0 | Y | 3.1 | N | 3.40.1 in stable/3.1, 3.44 in master
+terminus-font | vendor/terminus | 4.49.1 | Y | 4.0 | |
 tzdata | vendor/tzdata/dist | 2023c | Y | 3.0 | Y
 tzcode | vendor/tzcode/dist | 2024b | Y | 3.1 | Y | this is based on freebsd vendor branch up through 12.x, not tzcode upstream prior to 4 current
 unbound | vendor/unbound/dist | 1.19.3 | Y | 3.1 | Y
 wireguard-tools | vendor/wireguard-tools | v1.0.20210914 | Y | 4.0 |
 xz | vendor/xz/dist | 5.46 | Y | 3.1 | Y | DO NOT update to 5.6.0/5.6.1
 zstd | vendor/zstd | 1.5.2 | Y | 3.2 | Y | imported to sys/contrib/zstd
-
 
 
 
