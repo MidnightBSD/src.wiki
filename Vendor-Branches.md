@@ -24,6 +24,7 @@ ldns | vendor/ldns/dist | | N | |
 libarchive | vendor/libarchive/dist | 3.7.2 | Y | 3.2 | N
 libcbor | vendor/libcbor | 0.11.0 | Y | 4.0 | N |
 libevent| vendor/libevent | 2.1.12 | Y | 3.2 | N |  
+libfido2 | vendor/libfido2 | 1.14.0 | Y | 4.0 | N
 libxo | vendor/Juniper/libxo | 1.6.0 | Y | | N
 llvm | vendor/llvm/dist | 13.0.0 in current | Y | 3.0 | Y
 lutok | vendor/lutok | 0.4 | Y | 4.0 |
