@@ -36,6 +36,7 @@ nvi |vendor/nvi | 2.2.1 | Y | 3.2 current | N | | contrib/nvi
 openssl | vendor/openssl | 1.1.1u | Y | 3.0 | Y | 1.1.1t in 3.0 | crypto/openssl
 openssh | vendor/openssh | 9.7p1 | Y | 2.2 stable | Y | 3.0 on 8.8p1, 3.2 on 9.3p1, current on 9.7p1 | crypto/openssh
 openbsm | vendor/openbsm/dist | 1.2 alpha5 | Y | 3.0 | N | | contrib/openbsm
+openzfs | vendor/openzfs | 2.1.15 | Y | 4.0 | Y | | sys/contrib/openzfs
 perl | vendor/perl/dist | 5.36.1 | Y | ? | Y | removed in 3.2 from base  | contrib/perl
 sendmail| vendor/sendmail/dist | 8.18.1 | Y | 3.1 | N | | contrib/sendmail
 subversion | vendor/subversion | 1.14.1 | Y | 3.0 | N | removed in 3.2 | contrib/subversion
