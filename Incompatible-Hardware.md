@@ -1,5 +1,11 @@
 Hardware listed on this page may not work with newer versions of MidnightBSD either. This is just the environment they were tested in. 
 
+# MidnightBSD 3.2 / 4 current
+
+MEDIATEK Corp. MT7922 802.11ax PCI Express Wireless Network Adapter. (no mediatek wifi is working right now) 
+
+AMD Ryzen 7000 series APU (no acceleration) 
+
 # MidnightBSD 3.0
 
 HP Victus 15-fa0000 laptop:  no sound, trackpad, wifi, Bluetooth, intel integrated graphics, keyboard backlight
