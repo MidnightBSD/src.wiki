@@ -6,6 +6,10 @@ MEDIATEK Corp. MT7922 802.11ax PCI Express Wireless Network Adapter. (no mediate
 
 AMD Ryzen 7000 series APU (no acceleration) 
 
+HP Victus 15-fa0000 laptop: no sound, trackpad, wifi, Bluetooth, intel integrated graphics, keyboard backlight
+
+Intel 14th gen / 13th gen / 12th gen iGPU (no acceleration)
+
 # MidnightBSD 3.0
 
 HP Victus 15-fa0000 laptop:  no sound, trackpad, wifi, Bluetooth, intel integrated graphics, keyboard backlight
