@@ -4,11 +4,11 @@ Hardware listed on this page may not work with newer versions of MidnightBSD eit
 
 MEDIATEK Corp. MT7922 802.11ax PCI Express Wireless Network Adapter. (no mediatek wifi is working right now) 
 
-AMD Ryzen 7000 series APU (no acceleration) 
+AMD Ryzen 7000 series APU (no acceleration), cpu works fine
 
 HP Victus 15-fa0000 laptop: no sound, trackpad, wifi, Bluetooth, intel integrated graphics, keyboard backlight
 
-Intel 14th gen / 13th gen / 12th gen iGPU (no acceleration)
+Intel 14th gen / 13th gen / 12th gen iGPU (no acceleration), CPU works
 
 # MidnightBSD 3.0
 
@@ -23,6 +23,8 @@ Intel Integrated graphics on 11th gen or newer CPUs is not supported.  vesa must
 AMD Ryzen APUs with vega graphics can work with the drm kmod in mports but 7000 series do not.
 
 We have not tested with Ryzen 7000 series or Intel 13th gen CPUs at all. Unknown support at this time. Integrated graphics are guaranteed not to work accelerated, but we don't know about other platform/chipset issues. 
+
+AMD b650 USB controller throws errors, but some devices seem to work.  Logs are spammed. 
 
 # MidnightBSD 2.2
 
@@ -39,6 +41,8 @@ Intel Integrated graphics on 10th gen or newer CPUs is not supported.  vesa must
 Most Corsair keyboards. While there are some model-specific hacks in the USB stack for these non-standard keyboards, newer firmware on many models like the k68 and k70 lux seems to break entirely.  Typing on the keyboards shows no output.  If you have one of these keyboards and dual boot, do not use corsair icue software as it will update the firmware. 
 
 AMD Ryzen 2000 series or newer APUs.  The CPU works, but not the GPU part.  These use vega graphics and might be supported in MidnightBSD 3.x with drm kmod for that.
+
+AMD b650 USB controller throws errors, but some devices seem to work.  Logs are spammed. 
 
 # MidnightBSD 2.0
 
