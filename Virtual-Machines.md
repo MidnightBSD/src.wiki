@@ -2,8 +2,10 @@
 
 ## Proxmox
 
+MidnightBSD 3.2+
+
 For mouse integration:
-Install utouch-kmod first then in Promoxmox go to Options, and uncheck Use Tablet for the pointer option.
+Install misc/utouch-kmod first then in Promoxmox go to Options, and uncheck Use Tablet for the pointer option.
 
 ## VMWare
 
