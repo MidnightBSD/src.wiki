@@ -1,5 +1,10 @@
 # Running MidnightBSD as a guest
 
+## Proxmox
+
+For mouse integration:
+Install utouch-kmod first then in Promoxmox go to Options, and uncheck Use Tablet for the pointer option.
+
 ## VMWare
 
 MidnightBSD is known to work with VMWare ESXI 7.x and 8.x, VMWare Fusion, and VMWare Workstation products.
