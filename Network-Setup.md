@@ -69,24 +69,22 @@ in /etc/rc.conf:
 `wlans_urtwn0="wlan0"`
 
 in /etc/wpa_supplicant.conf
-
-`network={`
-
-    `ssid="NetworkName"`
-    `psk="ThePassword"`
-`}`
-
+```
+network={
+    ssid="NetworkName"
+    psk="ThePassword"
+}
+```
 # Dual Stack
 There are a few configuration options for using IPv4 and IPv6 together. 
 
 Building on the previous example, 
 
-`ifconfig_em0="DHCP"`
-
-`ifconfig_em0_ipv6="inet6 accept_rtadv"`
-
-`rtsold_enable="YES"`
-
+```
+ifconfig_em0="DHCP"
+ifconfig_em0_ipv6="inet6 accept_rtadv"
+rtsold_enable="YES"
+```
 
 This will allow anything advertising router solicitations to work. Sometimes, IPv6 uses DHCP also.  This configuration will work with many setups including AWS and VMWare esxi. 
 
