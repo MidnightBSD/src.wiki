@@ -12,11 +12,13 @@ hostname="[stargazer.midnightbsd.org](http://stargazer.midnightbsd.org/)"
 ifconfig_ix0="70.91.226.201  netmask 255.255.255.248"
 ```
 ## IPv6
-`ipv6_enable="YES"`
-
-`ipv6_defaultrouter="2001:470:1f10:1c7::1"`
-
-`ifconfig_em1_ipv6="inet6 2001:470:1f11:1c7::2/64"`
+```
+ipv6_enable="YES"
+ipv6_defaultrouter="2001:470:1f10:1c7::1"
+ifconfig_em1_ipv6="inet6 2001:470:1f11:1c7::2/64"
+or 
+ifconfig_em1_ipv6="inet6 2001:470:1f11:1c7::2 prefixlen 64"
+```
 
 Some providers will give you a prefixlen 64 but a default router outside of the range.  You may need to use a prefixlen 56 in this scenario.  (OVH is a good example)  
 
