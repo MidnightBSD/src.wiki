@@ -6,13 +6,11 @@ For example, if you have an Intel gigabit NIC, placing the following in /etc/rc.
 
 # Static IP Address with hostname
 
-
-`defaultrouter="70.91.226.206"`
-
-`hostname="[stargazer.midnightbsd.org](http://stargazer.midnightbsd.org/)"`
-
-`ifconfig_ix0="70.91.226.201  netmask 255.255.255.248"`
-
+```
+defaultrouter="70.91.226.206"
+hostname="[stargazer.midnightbsd.org](http://stargazer.midnightbsd.org/)"
+ifconfig_ix0="70.91.226.201  netmask 255.255.255.248"
+```
 ## IPv6
 `ipv6_enable="YES"`
 
