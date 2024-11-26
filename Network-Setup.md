@@ -20,6 +20,8 @@ For example, if you have an Intel gigabit NIC, placing the following in /etc/rc.
 
 `ifconfig_em1_ipv6="inet6 2001:470:1f11:1c7::2/64"`
 
+Some providers will give you a prefixlen 64 but a default router outside of the range.  You may need to use a prefixlen 56 in this scenario.  (OVH is a good example)  
+
 # Static IP alias 
 Add a second IP address to the same server. This can be useful for web servers, or systems with jails. 
 
