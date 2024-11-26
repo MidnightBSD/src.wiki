@@ -22,6 +22,12 @@ For example, if you have an Intel gigabit NIC, placing the following in /etc/rc.
 
 Some providers will give you a prefixlen 64 but a default router outside of the range.  You may need to use a prefixlen 56 in this scenario.  (OVH is a good example)  
 
+if you need to do a static route in IPv6:
+```
+ipv6_static_routes="ovh1"
+ipv6_route_ovh1="<ip address here> -iface ix0"
+```
+
 # Static IP alias 
 Add a second IP address to the same server. This can be useful for web servers, or systems with jails. 
 
