@@ -34,8 +34,8 @@ Set time to 3:30PM
 OpenNTPD is included in the base system.
 Turn it on with  
 ``
-sysrc ntpd_enable=YES
-service ntpd start
+sysrc ntpd_enable=YES``
+``service ntpd start
 ``
 
 it will default to a random pool of servers.  Edit /etc/ntpd.conf to tweak this
