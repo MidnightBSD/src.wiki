@@ -41,9 +41,11 @@ service ntpd start
 it will default to a random pool of servers.  Edit /etc/ntpd.conf to tweak this
 
 Alternatively, you can install a more precise daemon
-``
-mport install ntp
-sysrc ntp_enable=YES
-vi /usr/local/etc/ntp.conf
-service ntp start
-``
+
+`mport install ntp`
+
+`sysrc ntp_enable=YES`
+
+`vi /usr/local/etc/ntp.conf`
+
+`service ntp start`
