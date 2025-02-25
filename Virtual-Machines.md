@@ -71,6 +71,11 @@ Section "InputDevice"
 EndSection
 ```
 
+If you create a shared folder with the host system, you can mount it like this:
+
+```
+mount_vboxvfs -w hostsharename /mnt
+```
 
 
 ## bhyve
