@@ -71,6 +71,11 @@ Section "InputDevice"
 EndSection
 ```
 
+If the driver doesn't work, you may also need to install the xf86-video-vmware package. (it seems counterintuitive by name)
+```
+mport install xf86-video-vmware
+```
+
 If you create a shared folder with the host system, you can mount it like this:
 
 ```
