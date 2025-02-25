@@ -23,6 +23,20 @@ For MidnightBSD 2.x, use the "FreeBSD 11" setting for the appropriate architectu
 For MidnightBSD 3.x, use the "FreeBSD 12" setting for the appropriate architecture. 
 Older versions can use the "FreeBSD 10" setting.
 
+Install the xorg driver if you plan to run Xorg
+```
+mport install xf86-video-vmware
+```
+
+Also install the open-vm-tools
+```
+mport install open-vm-tools
+```
+or if not using Xorg
+```
+mport install open-vm-tools-nox11
+```
+
 ## VirtualBox
 
 VirtualBox is touchy with MidnightBSD. It can work, but you might need to tinker with settings to get the best experience.  MidnightBSD 2.2.x and 3.x will run on VirtualBox 6.1. 3.2.x works on Virtualbox 7.x  
