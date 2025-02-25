@@ -43,6 +43,10 @@ In /boot/loader.conf
 ```
 ums_load=“YES”
 ```
+you should also add this in /boot/loader.conf
+```
+kern.hz=100
+```
 
 ## VirtualBox
 
