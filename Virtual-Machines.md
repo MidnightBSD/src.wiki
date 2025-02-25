@@ -25,7 +25,7 @@ Older versions can use the "FreeBSD 10" setting.
 
 ## VirtualBox
 
-VirtualBox is touchy with MidnightBSD. It can work, but you might need to tinker with settings to get the best experience.  MidnightBSD 2.2.x and 3.x will run on VirtualBox 6.1.  
+VirtualBox is touchy with MidnightBSD. It can work, but you might need to tinker with settings to get the best experience.  MidnightBSD 2.2.x and 3.x will run on VirtualBox 6.1. 3.2.x works on Virtualbox 7.x  
 
 Example settings: (freebsd 64bit)
 RAM: 1024MB
@@ -37,6 +37,41 @@ IDE controller: sata (16GB or more)
 Network: Intel PRO/1000MT desktop (NAT)
 USB: OCHI
 Video: VMSVGA 16GB (legacy) or 32MB (EFI)
+
+### Install Virtualbox OSE additions
+
+```
+mport install virtualbox-ose-additions
+```
+
+Add to /etc/rc.conf
+```
+vboxguest_enable="YES"
+vboxservice_enable="YES" 
+```
+
+Host time sync setting.  Disable if you are using ntpd in the VM.  
+```
+vboxservice_flags="--disable-timesync"
+```
+
+Xorg configuration:
+
+```
+Section "Device"
+	Identifier "Card0"
+	Driver "vboxvideo"
+	VendorName "InnoTek Systemberatung GmbH"
+	BoardName "VirtualBox Graphics Adapter"
+EndSection
+
+Section "InputDevice"
+	Identifier "Mouse0"
+	Driver "vboxmouse"
+EndSection
+```
+
+
 
 ## bhyve
 
