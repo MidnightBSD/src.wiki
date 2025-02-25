@@ -37,6 +37,13 @@ or if not using Xorg
 mport install open-vm-tools-nox11
 ```
 
+Only VMWare fusion, sometimes you need to enable ums to get the mouse to work
+
+In /boot/loader.conf
+```
+ums_load=“YES”
+```
+
 ## VirtualBox
 
 VirtualBox is touchy with MidnightBSD. It can work, but you might need to tinker with settings to get the best experience.  MidnightBSD 2.2.x and 3.x will run on VirtualBox 6.1. 3.2.x works on Virtualbox 7.x  
