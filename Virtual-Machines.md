@@ -25,7 +25,7 @@ Older versions can use the "FreeBSD 10" setting.
 
 Install the xorg driver if you plan to run Xorg
 ```
-mport install xf86-video-vmware
+mport install xf86-video-vmware  xf86-input-vmmouse
 ```
 
 Also install the open-vm-tools
