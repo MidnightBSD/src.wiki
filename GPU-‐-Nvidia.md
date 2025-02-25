@@ -3,6 +3,8 @@ You can use the binary driver on amd64 platforms with these. This may change in 
 
 This is not a complete list.
 
+50 series is not supported by the driver in mports as of Feb 2025. 
+
 | series | card | recommended driver | status |
 |--------|------|--------------------|--------|
 | 40     | 4090 | 545                | works  |
