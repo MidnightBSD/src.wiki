@@ -5,6 +5,12 @@ This is not a complete list.
 
 | series | card | recommended driver | status |
 |--------|------|--------------------|--------|
+| 40     | 4090 | 545                | works  |
+| 40     | 4080 | 545                | works  |
+| 40     | 4070ti | 545                | works  |
+| 40     | 4070 | 545                | works  |
+| 40     | 4060ti | 545                | works  |
+| 40     | 4060 | 545                | works  |
 | 30     | 3090ti | 470 - 545          | works | 
 | 30     | 3090 | 470 - 545          | works | 
 | 30     | 3080 | 470 - 545          | works | 
