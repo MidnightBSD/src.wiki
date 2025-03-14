@@ -48,7 +48,7 @@ tzcode | vendor/tzcode/dist | 2024b | Y | 3.1 | Y | this is based on freebsd ven
 unbound | vendor/unbound/dist | 1.19.3 | Y | 3.1 | Y | | contrib/unbound
 unifdef | vendor/unifdef | | Y | 4.0 | | contrib/unifdef
 wireguard-tools | vendor/wireguard-tools | v1.0.20210914 | Y | 4.0 | | contrib/wireguard-tools
-wpa | vendor/wpa/dist | 2.0 | N | 0 | Y | used in old releases, not 3.x.  needs migration + refresh
+wpa | vendor/wpa/dist | 2.0 | N | 0 | Y | used in old releases, not 3.x. wpa+hostapd | contrib/wpa
 xz | vendor/xz/dist | 5.46 | Y | 3.1 | Y | DO NOT update to 5.6.0/5.6.1 | contrib/xz
 zstd | vendor/zstd | 1.5.2 | Y | 3.2 | Y | imported to sys/contrib/zstd | sys/contrib/zstd
 
