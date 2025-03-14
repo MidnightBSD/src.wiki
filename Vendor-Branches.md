@@ -26,7 +26,7 @@ libcbor | vendor/libcbor | 0.11.0 | Y | 4.0 | N | | contrib/libcbor
 libevent| vendor/libevent | 2.1.12 | Y | 3.2 | N |  | contrib/libevent
 libfido2 | vendor/libfido2 | 1.14.0 | Y | 4.0 | N | | contrib/libfido2
 libxo | vendor/Juniper/libxo | 1.6.0 | Y | | N | | contrib/libxo
-llvm | vendor/llvm/dist | 13.0.0 in current | Y | 3.0 | Y | | contrib/llvm
+llvm | vendor/llvm/dist | 18 | Y | 3.0 | Y | 18 in current, 13 in 3.2 | contrib/llvm
 lutok | vendor/lutok | 0.4 | Y | 4.0 | N | | contrib/lutok
 mDNSResponder | vendor/apple/mDNSResponder | 1096.40.7 | Y | 3.1 | Y | | contrib/mDNSResponder
 mandoc | vendor/mandoc/dist | 1.14.3 | N | | Y | | contrib/mandoc
