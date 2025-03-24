@@ -23,5 +23,11 @@ MidnightBSD does not support ENA interfaces in versions prior to 2.x. This limit
 
 `dhclient_program="/usr/local/sbin/dual-dhclient"`
 
+## Amazon SSM Agent
+
+MidnightBSD includes the amazon-ssm-agent port.  It's currently an early 3.x release.  It has limited functionality on MidnightBSD though.  You can see nodes in the dashboards, but Amazon doesn't support security scans of packages, etc.  It does report the OS version at least.  
+
+Sometimes, you can get a console working using it to debug things.
+
 
 
