@@ -45,7 +45,7 @@ sqlite3 | vendor/sqlite3/dist | 3.44.0 | Y | 3.1 | N | 3.40.1 in stable/3.1, 3.4
 terminus-font | vendor/terminus | 4.49.1 | Y | 4.0 | N | | contrib/terminus
 tzdata | vendor/tzdata/dist | 2023c | Y | 3.0 | Y | | contrib/tzdata
 tzcode | vendor/tzcode/dist | 2024b | Y | 3.1 | Y | this is based on freebsd vendor branch up through 12.x, not tzcode upstream prior to 4 current | contrib/tzcode
-unbound | vendor/unbound/dist | 1.19.3 | Y | 3.1 | Y | | contrib/unbound
+unbound | vendor/unbound/dist | 1.22.0 | Y | 3.1 | Y | | contrib/unbound
 unifdef | vendor/unifdef | | Y | 4.0 | | contrib/unifdef
 wireguard-tools | vendor/wireguard-tools | v1.0.20210914 | Y | 4.0 | | contrib/wireguard-tools
 wpa | vendor/wpa/dist | 2.11 | N | 4.0 | Y | used in old releases, not 3.x. wpa+hostapd | contrib/wpa
