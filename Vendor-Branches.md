@@ -30,7 +30,7 @@ llvm | vendor/llvm/dist | 18 | Y | 3.0 | Y | 18 in current, 13 in 3.2 | contrib/
 lutok | vendor/lutok | 0.4 | Y | 4.0 | N | | contrib/lutok
 mDNSResponder | vendor/apple/mDNSResponder | 1096.40.7 | Y | 3.1 | Y | | contrib/mDNSResponder
 mandoc | vendor/mandoc/dist | 1.14.3 | N | | Y | | contrib/mandoc
-mport | vendor/mport | 2.6.4 | Y | 3.0 | N |  | contrib/mport
+mport | vendor/mport | 2.6.8 | Y | 3.0 | N |  | contrib/mport
 ncurses | vendor/ncurses/dist | 6.2 | Y | 3.0 | Y | | contrib/ncurses 
 nvi |vendor/nvi | 2.2.1 | Y | 3.2 current | N | | contrib/nvi
 openssl | vendor/openssl | 1.1.1u | Y | 3.0 | Y | 1.1.1t in 3.0 | crypto/openssl
