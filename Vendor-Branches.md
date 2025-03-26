@@ -19,12 +19,13 @@ expat | vendor/expat/dist | 2.6.4 | Y | 3.0 | Y | updated to 2.6 in 3.2 current 
 file | vendor/file/dist | 2.43 | Y | 3.1 | N | | contrib/file
 jemalloc | vendor/jemalloc/dist | 5.2.1 | Y | 4 current | N | | contrib/jemalloc
 kyua | vendor/kyua | | Y | 4.0 | N | | contrib/kyua
-less | vendor/less/dist | 551 | Y | 3.1, 3.0 | Y | | contrib/less
+less | vendor/less/dist | 668 | Y | 3.1, 3.0 | Y | | contrib/less
 ldns | vendor/ldns/dist | | N | | | | contrib/ldns
 libarchive | vendor/libarchive/dist | 3.7.7 | Y | 3.2 | N | | contrib/libarchive
 libcbor | vendor/libcbor | 0.11.0 | Y | 4.0 | N | | contrib/libcbor
 libevent| vendor/libevent | 2.1.12 | Y | 3.2 | N |  | contrib/libevent
 libfido2 | vendor/libfido2 | 1.14.0 | Y | 4.0 | N | | contrib/libfido2
+libpcap | ? | ? | ? | ? | ? | | contrib/libpcap
 libxo | vendor/Juniper/libxo | 1.6.0 | Y | | N | | contrib/libxo
 llvm | vendor/llvm/dist | 18 | Y | 3.0 | Y | 18 in current, 13 in 3.2 | contrib/llvm
 lutok | vendor/lutok | 0.4 | Y | 4.0 | N | | contrib/lutok
