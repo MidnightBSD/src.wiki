@@ -10,7 +10,7 @@ These are 'hacks' to get the FreeBSD target to work, not the proper way to do th
 
 clang/lib/Basic/Targets/OSTargets.h
 
-In the FreeBSD target, we do a hack to get __MidnightBSD__ and __MidnightBSD_cc_version defined
+In the FreeBSD target, we do a hack to get `__MidnightBSD__` and `__MidnightBSD_cc_version` defined
 
 ```c
                // FreeBSD Target
