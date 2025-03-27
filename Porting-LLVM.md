@@ -30,6 +30,11 @@ clang/lib/Basic/Targets/OSTargets.h
 In the FreeBSD target, we do a hack to get `__MidnightBSD__` and `__MidnightBSD_cc_version` defined
 
 ```c
+
+#ifndef MIDNIGHTBSD_CC_VERSION
+ #define MIDNIGHTBSD_CC_VERSION 0U
+ #endif
+ 
                // FreeBSD Target
 template <typename Target>
 class LLVM_LIBRARY_VISIBILITY FreeBSDTargetInfo : public OSTargetInfo<Target> {
