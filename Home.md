@@ -23,6 +23,8 @@ This site will provide a place to work on new docs for setting up specific softw
 
 ### Setup post-install
 
+[Network Setup](Network-Setup)
+
 [Sound](Sound)
 
 [NTP / System Clock / Time Zone Settings](Date-and-Time)
