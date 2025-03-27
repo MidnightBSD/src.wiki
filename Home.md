@@ -11,6 +11,8 @@ This site will provide a place to work on new docs for setting up specific softw
 
 [GPU Supported - NVIDIA](GPU-‐-Nvidia)
 
+[Incompatible hardware](Incompatible-Hardware)
+
 [Make install media on macOS](Creating-install-media-on-macOS-Big-Sur)
 
 ### Setup post-install
