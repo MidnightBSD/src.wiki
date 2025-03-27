@@ -67,12 +67,14 @@ Most 802.11ac devices and newer are not currently supported.
 * TP-Link USB Wifi Adapter for PC N150 Wireless TL-WN725N
 
 ## Motherboard Chipsets
-* AMD X370, X470, B350, B450, B550, X570
+* AMD AM5 b650
+* AMD AM4 X370, X470, B350, B450, B550, X570
 * AMD 990X, 970 (AM3)
 * AMD 700 series (AM3)
-* Intel 100 series chipsets (skylake era) such as the H170, Z170 
+* Intel 100 series chipsets (Skylake era) such as the H170, Z170 
 * [Intel 8 Series chipsets](https://en.wikipedia.org/wiki/Intel_8_Series_chipsets), [Intel 9 Series chipsets](https://en.wikipedia.org/wiki/Intel_9_Series_chipsets), and [Intel C220 series chipsets](https://en.wikipedia.org/wiki/Intel_Xeon_chipsets#Haswell-based_Xeon_chipsets).
 * Intel Z490 (10th gen compatible) / Z590 (11th gen compatible)
+* Intel Z690 / Z790  (12-14 gen)
 
 ## Motherboards
 * GIGABYTE GA-B75M-D3H LGA 1155 Intel B75 
@@ -92,7 +94,7 @@ Most 802.11ac devices and newer are not currently supported.
 * Sound Blaster Audigy
 * Logitech headsets
 * Steel Series USB Audio DAC + Pro headset
-* Built in audio on NVIDIA GTX 1080ti with nvidia driver installed
+* Built-in audio on NVIDIA GTX 1080ti with nvidia driver installed
 NOTE: creative labs audio generally does not work.  Any SoundBlaster after the original Audigy series is likely not to work. 
 * Behringer U-Control UCA202 USB Audio Interface
 * FiiO E10K (OLYMPUS2) Type-C USB DAC
