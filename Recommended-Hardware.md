@@ -92,6 +92,8 @@ Most 802.11ac devices and newer are not currently supported.
 * Steel Series USB Audio DAC + Pro headset
 * Built in audio on NVIDIA GTX 1080ti with nvidia driver installed
 NOTE: creative labs audio generally does not work.  Any SoundBlaster after the original Audigy series is likely not to work. 
+* Behringer U-Control UCA202 USB Audio Interface
+* FiiO E10K (OLYMPUS2) Type-C USB DAC
 
 ## Keyboards
 * Razer BlackWidow Ultimate Stealth 2014 Edition Elite Mechanical Gaming Keyboard.
