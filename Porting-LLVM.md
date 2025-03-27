@@ -17,6 +17,7 @@ MidnightBSD (current 4.0) LLVM 18?
 [patch 8 (LLDB)](https://github.com/MidnightBSD/src/commit/9c0237527deedb9ade1fb0b29bcea9d073b1511c)
 [patch 9](https://github.com/MidnightBSD/src/commit/1db8d069fc03989d74fee35cb7f019193216ab3f)
 [patch 10](https://github.com/MidnightBSD/src/commit/ba9275eaf0db373512209a35f6c7bcf617227db7)
+...
 
 ## mports
 
