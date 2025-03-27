@@ -103,6 +103,7 @@ Most 802.11ac devices and newer are not currently supported.
 * ASRock x570 steel legend wifi ax
 * ASRock B550M Steel Legend
 * Asus PRIME Z590-P
+* [ASUS AMD AM4 ROG Strix X570-E Gaming ATX Motherboard](https://www.newegg.com/asus-rog-strix-x570-e-gaming/p/N82E16813119111?Item=N82E16813119111&_gl=1*1ie8y0z*_gcl_au*MTI1MDUxNzAyNS4xNzQxNzMyMTgx*_ga*OTgxMDEzMDgzLjE3NDE3MzIxODI.*_ga_TR46GG8HLR*MTc0MzA5MTY1OS4zLjEuMTc0MzA5MTcyMy4wLjAuMTI2Njk4MDc5Mw..)
 * [ASUS ROG STRIX Z790-H Gaming (WiFi 6E) LGA 1700(](https://www.newegg.com/asus-rog-strix-z790-h-gaming-wifi-atx-motherboard-intel-z790-lga-1700/p/N82E16813119635?Item=N82E16813119635)   (wifi not supported)
 
 ## Sound Cards and Audio devices
