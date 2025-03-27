@@ -2,6 +2,21 @@ Users often ask what hardware is recommended for MidnightBSD. Since this informa
 
 Other products may work fine, but we don't have data. 
 
+## CPUs
+(note: does not indicate integrated graphics support)
+
+ * AMD Phenom, Phenom II, FX series (bulldozer), Ryzen (zen, zen+, zen2, zen3, zen4), epyc 4004
+ * AMD Opteron CPUs
+ * Intel Core i3/i5/i7 CPUs  (sandybridge through 14th gen raptor lake refresh)
+ * Intel Core / Core 2 DUO
+ * Intel Pentium D 
+ * Intel Xeon e3/e5/e7 CPUs
+ * Intel Xeon Scalable (1st - 3rd gen)
+ 
+Untested by likely work:
+* AMD Epyc / Threadripper CPUs based on Zen 2/3/4  up to 64 cores.
+
+
 ## Disk Recommendations
 
 ### Hard Drives
