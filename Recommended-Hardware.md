@@ -1,20 +1,30 @@
-Users often ask what hardware is recommended for MidnightBSD. This changes frequently so it's difficult to give updated results.  Here is a list of hardware that's known to work or partially work on MidnightBSD.
+Users often ask what hardware is recommended for MidnightBSD. Since this information changes frequently, it's challenging to give updated results. Here is a list of hardware that works or partially works on MidnightBSD.
 
-Other products may work just fine, but we don't have data on them. 
+Other products may work fine, but we don't have data. 
 
-Disk Recommendations
-For ZFS or RAID configurations, we currently recommend Seagate IronWolf drives. If you choose to go with WD Red, be sure it's one of the CMR models. 
+## Disk Recommendations
 
-For conventional boot hard drives, Seagate, or Toshiba drives are fine. 
+### Hard Drives
 
-* SSD
+Seagate, Toshiba, or HGST drives are fine for conventional boot hard drives. 
+
+We currently recommend Seagate IronWolf or Exos drives for ZFS or RAID configurations. If you choose WD Red, be sure it's one of the CMR models. 
+
+Known working drive models
+
+* Seagate Exos X14 ST12000NM0538 12TB 3.5" LFF 6Gbps 7.2K RPM FastFormat 512e Enterprise SATA Hard Disk Drives
+* Seagate ST8000VN004 8TB IronWolf 3.5 HDD SATA 6GB
+
+### Solid State Drives
+
 * Samsung
 * Intel
 * Sandisk
 * Toshiba
 * ADATA
+* Crucial/Micron
 
-All of these work for desktop workloads well. For servers, it's better to get Samsung or Intel enterprise drives. If you must use consumer SSDs, use Intel Optane or Samsung drives if possible for these workloads. 
+All of these work well for desktop workloads. For servers, it's better to get Samsung or Intel enterprise drives. If you must use consumer SSDs, use Intel Optane or Samsung drives if possible for these workloads. 
 
 * Optane 900P / 905P
 * Samsung 970 PRO
@@ -24,12 +34,13 @@ All of these work for desktop workloads well. For servers, it's better to get Sa
 * Samsung 860 EVO
 * Samsung 860 QVO
 * SAMSUNG 830 
-* ADATA SX6000NP m.2 nvme (must be running midnightbsd 1.1 or higher)
+* ADATA SX6000NP m.2 NVMe (must be running MidnightBSD 1.1 or higher)
 * Toshiba THNSNJ128GCSU
 * Seagate Firecuda SSDs
 * Seagate IronWolf 125
 * Sandisk
 * INTEL SSDSC2KG480G8
+* Crucial CT500P3SSD8
 
 Avoid WD Black SSDs without a cache, such as the SN770 / SN770se. A number of users have reported issues with burst reads.  This is also an issue on FreeBSD with an open bug https://bugs.freebsd.org/bugzilla/show_bug.cgi?id=262969. Also, see https://github.com/openzfs/zfs/discussions/14793
 
@@ -49,7 +60,7 @@ In general, we recommend Intel networking gear.
 *  Broadcom NetExtreme II
 
 ## WiFi
-Most 802.11ac devices and newer are not supported currently.
+Most 802.11ac devices and newer are not currently supported.
 
 * Belkin F7D1101 v1 basic wireless adapter
 * TP-Link USB Wifi Adapter for PC N150 Wireless TL-WN725N
