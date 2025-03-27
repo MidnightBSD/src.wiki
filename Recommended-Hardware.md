@@ -107,6 +107,7 @@ NOTE: creative labs audio generally does not work.  Any SoundBlaster after the o
 * Logitech HD Pro Webcam C920
 
 ## Laptops
-* Lenovo Thinkpad A485 - works with a loader.conf workaround. Video is not accelerated, audio works but sound mixer is unreliable.  Display dimming is not working.  Onboard WiFi does not work. Onboard NIC does work. 
+* Lenovo Thinkpad A485—works with a loader.conf workaround. Video is not accelerated. Audio works, but the sound mixer is unreliable. Display dimming is not working. Onboard WiFi does not work. Onboard NIC does work. 
 * ASUS Laptop X200MA-US01T Intel Celeron N2815 
 * IBM Thinkpad T430
+* Toshiba AMD A4 Satellite models (needs backlight adjust fix)
