@@ -60,3 +60,7 @@ protected:
     if (this->HasFloat128)
       Builder.defineMacro("__FLOAT128__");
 ```
+
+### See Also
+
+[LLVM Hacks for building things](LLVM-hacks-for-MidnightBSD-3.x)
