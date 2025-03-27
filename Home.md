@@ -5,10 +5,15 @@ This site will provide a place to work on new docs for setting up specific softw
 
 ## Useful pages for end users
 
+### Before You Install
 
 [GPU Supported - AMD](GPU-‐-AMD)
 
 [GPU Supported - NVIDIA](GPU-‐-Nvidia)
+
+[Make install media on macOS](Creating-install-media-on-macOS-Big-Sur)
+
+### Setup post-install
 
 [NTP / System Clock / Time Zone Settings](Date-and-Time)
 
