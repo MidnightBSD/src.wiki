@@ -26,7 +26,8 @@ Known working drive models
 
 All of these work well for desktop workloads. For servers, it's better to get Samsung or Intel enterprise drives. If you must use consumer SSDs, use Intel Optane or Samsung drives if possible for these workloads. 
 
-* Optane 900P / 905P
+* Intel Optane 900P / 905P
+* Samsung 980 PRO
 * Samsung 970 PRO
 * Samsung 870 EVO
 * Samsung 750 EVO
