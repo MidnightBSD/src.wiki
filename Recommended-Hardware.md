@@ -100,6 +100,7 @@ NOTE: creative labs audio generally does not work.  Any SoundBlaster after the o
 * Logitech Keyboard K120
 * Corsair K63, K68, K70 Lux (will not work with old MidnightBSD releases older than 1.0)  In general, corsair keyboards need special patches with the USB stack to work. If you get a newer model that doesn't work, please provide USB ids and we can get them added.  WARNING: updated firmware for these models will break compatibility entirely! Do not update with icue!
 * Steel Series Apex 3 / Apex 5
+* [Glorious GMMK2](https://www.gloriousgaming.com/products/gmmk2)
 * Any standards-compliant keyboard.
 
 ## Webcam
