@@ -77,12 +77,14 @@ Most 802.11ac devices and newer are not currently supported.
 ## Motherboards
 * GIGABYTE GA-B75M-D3H LGA 1155 Intel B75 
 * ASUS Prime X370 Pro
-* ASUS TUF B350
-* ASUS TUF B450
+* ASUS TUF B350M-PLUS GAMING
+* ASUS TUF GAMING B450M-PLUS II
+* ASUS TUF Gaming B560M-PLUS WIFI (wifi not supported)
 * SUPERMICRO MBD-X9SCL-O LGA 1155 Intel C202 Micro ATX
 * ASUS AMD AM4 ROG Strix X570-E Gaming ATX Motherboard (wifi not supported)
 * ASRock z490 steel legend
 * ASRock x570 steel legend wifi ax
+* ASRock B550M Steel Legend
 * Asus PRIME Z590-P
 
 ## Sound Cards and Audio devices
