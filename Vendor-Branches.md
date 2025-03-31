@@ -15,6 +15,7 @@ bearssl | vendor/bearssl | 20230220 | Y | 4.0 | N | | contrib/bearssl
 bmake | vendor/NetBSD/bmake | 20220208 | Y| 4.0 | Y | | contrib/bmake
 capsicum-test | vendor/google/capsicum-test | eab7a83b05becf64439b4b256b3d756b353fbbbb | Y | 4.0 | N | | contrib/capsicum-test
 dialog | vendor/dialog/dist | 1.3 2021 | Y| 4.0 | N | also known as libdialog | contrib/dialog
+diffutils | vendor/diffutils/dist | ? |
 expat | vendor/expat/dist | 2.7.1 | Y | 3.0 | Y | updated to 2.6 in 3.2 current | contrib/expat
 file | vendor/file/dist | 2.43 | Y | 3.1 | N | | contrib/file
 jemalloc | vendor/jemalloc/dist | 5.2.1 | Y | 4 current | N | | contrib/jemalloc
