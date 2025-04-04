@@ -18,6 +18,7 @@ dialog | vendor/dialog/dist | 1.3 2021 | Y| 4.0 | N | also known as libdialog | 
 diffutils | vendor/diffutils/dist | 3.2 | Y | 4.0 | Y | | contrib/diff
 expat | vendor/expat/dist | 2.7.1 | Y | 3.0 | Y | updated to 2.6 in 3.2 current | contrib/expat
 file | vendor/file/dist | 2.43 | Y | 3.1 | N | | contrib/file
+googletest | vendor/google/googletest | 1.15.2 | Y | 4 current | N | | contrib/googletest
 jemalloc | vendor/jemalloc/dist | 5.2.1 | Y | 4 current | N | | contrib/jemalloc
 kyua | vendor/kyua | | Y | 4.0 | N | | contrib/kyua
 less | vendor/less/dist | 668 | Y | 3.1, 3.0 | Y | | contrib/less
