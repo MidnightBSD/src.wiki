@@ -57,8 +57,9 @@ All of these work well for desktop workloads. For servers, it's better to get Sa
 * Sandisk
 * INTEL SSDSC2KG480G8
 * Crucial CT500P3SSD8
+* 1TB Western Digital 1TB SN750 NVMe Internal Gaming SSD Solid State Drive - Gen3 PCIe, M.2 2280, 3D NAND, Up to 3,470 MB/s - WDS100T3X0C
 
-Avoid WD Black SSDs without a cache, such as the SN770 / SN770se. A number of users have reported issues with burst reads.  This is also an issue on FreeBSD with an open bug https://bugs.freebsd.org/bugzilla/show_bug.cgi?id=262969. Also, see https://github.com/openzfs/zfs/discussions/14793
+Avoid WD Black SN770 / SN770se SSDs. Several users have reported issues with burst reads.  This is also an issue on FreeBSD with an open bug https://bugs.freebsd.org/bugzilla/show_bug.cgi?id=262969. Also, see https://github.com/openzfs/zfs/discussions/14793
 
 ## Video Cards (desktop)
 
