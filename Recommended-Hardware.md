@@ -132,3 +132,12 @@ NOTE: creative labs audio generally does not work.  Any SoundBlaster after the o
 * ASUS Laptop X200MA-US01T Intel Celeron N2815 
 * IBM Thinkpad T430
 * Toshiba AMD A4 Satellite models (needs backlight adjust fix)
+
+## Servers
+* HPE gen8 - gen10: iLO works, but there are no HPE agents for *BSD.  
+* HPE DL360 gen9
+* HPE DL20 gen 9
+* HPE microserver 10 plus
+* Supermicro X10SDV-4C-TLN2F (Super Server)
+
+Legacy HP server management tools that may work on early MidnightBSD versions or with compat4x/compat5x https://people.freebsd.org/~jcagle/#health
