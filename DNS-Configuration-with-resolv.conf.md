@@ -17,11 +17,13 @@ chflags schg /etc/resolv.conf
 ## Override the dhclient config
 place the following in /etc/dhclient.conf, but change the name of the interface as appropriate.  This example uses OpenDNS with an Intel Gigabit NIC. 
 
-`interface "em0" {`
+```
+interface "em0" {
 
-    `supersede domain-name-servers 208.67.222.222,208.67.220.220;`
+    supersede domain-name-servers 208.67.222.222,208.67.220.220;
 
-`}`
+}
+```
 
 You will need to restart the dhclient for changes to take effect. 
 
