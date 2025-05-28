@@ -33,4 +33,3 @@ File name: bcm232.1.132008.Optimized.pup.fwpkg
 Size: 8.07 MB
 Uploaded: 2025-05-14 17:23
 ```
-
