@@ -23,3 +23,14 @@ dev.bnxt.1.iflib.override_ntxqs="8"
 if_bnxt_load="YES"
 ```
 
+Tested with HPE firmware
+
+```
+HPE Broadcom NetXtreme-E Firmware Package for BCM5741x adapters
+Name: HPE Broadcom NetXtreme-E Firmware Package for BCM5741x adapters
+Version: 232.1.132008
+File name: bcm232.1.132008.Optimized.pup.fwpkg
+Size: 8.07 MB
+Uploaded: 2025-05-14 17:23
+```
+
