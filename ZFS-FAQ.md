@@ -40,7 +40,7 @@ Note that any entries from sharenfs commands get placed in /etc/zfs/exports
 
 ## Setting up multiple subnets
 
-note the new lines INSIDE the quotes
+Note the new lines INSIDE the quotes
 
 ```sh
 zfs set sharenfs="-maproot=root -network 10.0.0.0/24 
@@ -58,8 +58,43 @@ Effectively, you need to replicate the partition table using gpart backup / rest
 MidnightBSD partition types are mnbsd-boot and mnbsd-zfs on GPT.  
 
 # Tuning
+
+## i386 Tuning
+
+Typically, you need to increase vm.kmem_size_max and vm.kmem_size (with vm.kmem_size_max >= vm.kmem_size) to avoid kernel panics. If you need to extend them beyond 512M, you need to recompile your kernel with increased KVA_PAGES in kernel config for vm.kmem_size beyond 1 GB:
+```
+options KVA_PAGES=512
+```
+
+By default, the kernel receives 1 GB of the 4 GB of address space available on the i386 architecture, and this is used for all of the kernel address space needs, not just the kmem map. By increasing KVA_PAGES, you can allocate a larger proportion of the 4 GB address space to the kernel (2 GB in the above example), allowing more room to increase vm.kmem_size. The trade-off is that user applications have less address space, and some programs may no longer run. If you change KVA_PAGES and the system reboots (no panic) after running for a while, this may be because the address space for userland applications is too small.
+
+Example configuration for 768MB physical RAM: 
+
+in /boot/loader.conf
+```
+vm.kmem_size="330M"
+vm.kmem_size_max="330M"
+vfs.zfs.arc_max="40M"
+vfs.zfs.vdev.cache.size="5M"
+```
+
+## amd64
+
+No tuning should be necessary when the system has more than 2GB of RAM.
+
+## General ARC advice
+
+The value for vfs.zfs.arc_max needs to be smaller than the value for vm.kmem_size.
+
+To improve the random read performance, a separate L2ARC device can be used (zpool add <pool> cache <device>). A cheap solution is to add an USB memory stick (see http://www.leidinger.net/blog/2010/02/10/making-zfs-faster/). The high performance solution is to add a SSD.
+
+Using a L2ARC device will increase the amount of memory ZFS needs to allocate, see http://www.mail-archive.com/zfs-discuss@opensolaris.org/msg34674.html for more info.
+
+
+
+
 ## Tuning for PostgreSQL
-many guides recommend 8K or 16K for recordsize with postgresql. There are some benchmarks showing better results with 16K, but most favor 8k as that aligns with default block sizes in PG. 
+Many guides recommend 8K or 16K for record size with PostgreSQL. Some benchmarks show better results with 16K, but most favor 8K, as that aligns with default block sizes in PG. 
 
 ```sh
 zfs set recordsize=8K tank/usr/local/pgsql
@@ -73,7 +108,7 @@ zfs set redundant_metadata=most  tank/usr/local/pgsql
 
 ## Tuning for large files
 
-Setting a larger recordsize can be quite beneficial for large files such as videos.  
+Setting a larger recordsize can benefit large files such as videos.  
 ```sh
 zfs set recordsize=1M tank/media/video
 ```
@@ -84,7 +119,7 @@ For Virtual machines, it's important to write data reliably to prevent damage du
 
 `zfs set sync=always tank/filesystem`
 
-A zil slog will not help much with this configuration.  Further, it's important to make sure that there is a lot of free space in your pool to improve write performance.  You're better off with a much larger, slow disk than a fast small one for writing large files like VMs. 
+A zil slog will not help much with this configuration.  Further, it's essential to make sure that there is a lot of free space in your pool to improve write performance.  You're better off with a much larger, slow disk than a fast, small one for writing large files like VMs. 
 
 See https://www.truenas.com/community/threads/the-path-to-success-for-block-storage.81165/
 
@@ -92,7 +127,7 @@ Additionally, using primarycache=metadata property can help with performance, bu
 
 ## When to use SLOG
 
-Good for frequent small file writes. 
+Suitable for frequent small file writes. 
 
 Be sure to mirror it. Don't use QLC SSDs.
 
@@ -104,13 +139,13 @@ It's usually a bad idea to use deduplication unless you have a lot of RAM or a v
 
 # ZFS send / receive
 
-To receive data as a non root user, myuser: 
+To receive data as a non-root user, myuser: 
 
 ```sh
 zfs allow myuser mount,create,receive vm/vm
 ```
 
-To send, first snapshot then send
+To send, first snapshot, then send
 
 ```sh
 zfs snapshot vm/vm/m3164b@luke
