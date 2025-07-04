@@ -52,7 +52,7 @@ unbound | vendor/unbound/dist | 1.23.0 | Y | 3.1 | Y | | contrib/unbound
 unifdef | vendor/unifdef | | Y | 4.0 | | contrib/unifdef
 wireguard-tools | vendor/wireguard-tools | v1.0.20210914 | Y | 4.0 | | contrib/wireguard-tools
 wpa | vendor/wpa/dist | 2.11 | N | 4.0 | Y | used in old releases, not 3.x. wpa+hostapd | contrib/wpa
-xz | vendor/xz/dist | 5.63 | Y | 3.1 | Y | added patch for CVE post release | contrib/xz
+xz | vendor/xz/dist | 5.81 | Y | 3.1 | Y | added patch for CVE post release | contrib/xz
 zstd | vendor/zstd | 1.5.2 | Y | 3.2 | Y | imported to sys/contrib/zstd | sys/contrib/zstd
 
 
