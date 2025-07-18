@@ -39,7 +39,7 @@ Known working drive models
 * ADATA
 * Crucial/Micron
 
-All of these work well for desktop workloads. For servers, it's better to get Samsung or Intel enterprise drives. If you must use consumer SSDs, use Intel Optane or Samsung drives if possible for these workloads. 
+All of these work well for desktop workloads. For servers, it's better to get Samsung, Micron or Solidigm/Intel enterprise drives. If you must use consumer SSDs, use Intel Optane or Samsung drives if possible for these workloads. 
 
 * Intel Optane 900P / 905P
 * Samsung 980 PRO
@@ -68,13 +68,13 @@ See [nvidia GPUs](https://github.com/MidnightBSD/src/wiki/GPU-%E2%80%90-Nvidia)
 See [AMD GPUs](https://github.com/MidnightBSD/src/wiki/GPU-%E2%80%90-AMD)
 
 ## Wired NIC
-In general, we recommend Intel networking gear.
+Generally, we recommend Intel networking equipment.
 
 * `Intel Ethernet Controller 10-Gigabit X540-AT2`
 * `Intel X550 nbase-T`
 * `Intel 1000/Pro series `
 * `Realtek 8211/8168/8411`
-*  Broadcom NetExtreme II
+*  Broadcom NetXtreme II BCM57810 10 Gigabit Ethernet
 
 ## WiFi
 Most 802.11ac devices and newer are not currently supported.
