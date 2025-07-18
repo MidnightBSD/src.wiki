@@ -10,6 +10,8 @@ HP Victus 15-fa0000 laptop: no sound, trackpad, wifi, Bluetooth, intel integrate
 
 Intel 14th gen / 13th gen / 12th gen iGPU (no acceleration), CPU works
 
+WD Black SN770 nvme SSD.  Firmware bug causes issues with ZFS file system and 4k sectors. Will crash.
+
 # MidnightBSD 3.0
 
 HP Victus 15-fa0000 laptop:  no sound, trackpad, wifi, Bluetooth, intel integrated graphics, keyboard backlight
