@@ -5,6 +5,8 @@ This is not a complete list.
 
 50 series is not supported by the driver in mports as of Feb 2025. 
 
+For low-power systems that just need basic video, we strongly recommend the GeForce GT 710 or the 1030.  
+
 | series | card | recommended driver | status |
 |--------|------|--------------------|--------|
 | 40     | 4090 | 545                | works  |
