@@ -24,6 +24,26 @@ In some cases, you can simply copy the loader.efi (after mounting it)
 mount_msdosfs /dev/nvd0p1 /mnt
 cp /boot/loader.efi /mnt/efi/boot/BOOTx64.efi
 
+# ZFS not mounting all partitions at boot
+When upgrading from 3.2.x to 4.x, sometimes zpool won't mount. 
+
+The default location of /boot/zfs/zpool.cache and /etc/zfs/zpool.cache changed.  This is often the root cause.  
+
+Compare the two files using zdb
+
+```sh
+zdb -CU /etc/zfs/zpool.cache
+zdb -CU /boot/zfs/zpool.cache
+```
+
+You can sometimes fix this by forcing the pool to use the new location:
+
+```sh
+zpool set cachefile=/etc/zfs/zpool.cache  tank
+```
+
+See also https://lists.freebsd.org/pipermail/freebsd-questions/2021-April/293823.html
+
 # NFS
 ## Setup NFS shares
 
