@@ -46,13 +46,13 @@ sendmail| vendor/sendmail/dist | 8.18.1 | Y | 3.1 | N | | contrib/sendmail
 subversion | vendor/subversion | 1.14.1 | Y | 3.0 | N | removed in 3.2 | contrib/subversion
 sqlite3 | vendor/sqlite3/dist | 3.44.0 | Y | 3.1 | N | 3.40.1 in stable/3.1, 3.44 in master | contrib/sqlite3
 terminus-font | vendor/terminus | 4.49.1 | Y | 4.0 | N | | contrib/terminus
-tzdata | vendor/tzdata/dist | 2025b | Y | 3.0 | Y | | contrib/tzdata
+tzdata | vendor/tzdata/dist | 2025c | Y | 3.0 | Y | | contrib/tzdata
 tzcode | vendor/tzcode/dist | 2024b | Y | 3.1 | Y | this is based on freebsd vendor branch up through 12.x, not tzcode upstream prior to 4 current | contrib/tzcode
 unbound | vendor/unbound/dist | 1.24.1 | Y | 3.1 | Y | | contrib/unbound
 unifdef | vendor/unifdef | | Y | 4.0 | | contrib/unifdef
 wireguard-tools | vendor/wireguard-tools | v1.0.20210914 | Y | 4.0 | | contrib/wireguard-tools
 wpa | vendor/wpa/dist | 2.11 | N | 4.0 | Y | used in old releases, not 3.x. wpa+hostapd | contrib/wpa
-xz | vendor/xz/dist | 5.81 | Y | 3.1 | Y | added patch for CVE post release | contrib/xz
+xz | vendor/xz/dist | 5.8.2 | Y | 3.1 | Y | added patch for CVE post release | contrib/xz
 zstd | vendor/zstd | 1.5.2 | Y | 3.2 | Y | imported to sys/contrib/zstd | sys/contrib/zstd
 
 
