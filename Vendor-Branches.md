@@ -16,7 +16,7 @@ bmake | vendor/NetBSD/bmake | 20220208 | Y| 4.0 | Y | | contrib/bmake
 capsicum-test | vendor/google/capsicum-test | eab7a83b05becf64439b4b256b3d756b353fbbbb | Y | 4.0 | N | | contrib/capsicum-test
 dialog | vendor/dialog/dist | 1.3 2021 | Y| 4.0 | N | also known as libdialog | contrib/dialog
 diffutils | vendor/diffutils/dist | 3.2 | Y | 4.0 | Y | | contrib/diff
-expat | vendor/expat/dist | 2.7.1 | Y | 3.0 | Y | updated to 2.6 in 3.2 current | contrib/expat
+expat | vendor/expat/dist | 2.7.3 | Y | 3.0 | Y | updated to 2.6 in 3.2 current | contrib/expat
 file | vendor/file/dist | 2.43 | Y | 3.1 | N | | contrib/file
 googletest | vendor/google/googletest | 1.15.2 | Y | 4 current | N | | contrib/googletest
 jemalloc | vendor/jemalloc/dist | 5.2.1 | Y | 4 current | N | | contrib/jemalloc
@@ -44,7 +44,7 @@ pcg-c | vendor/pcg-c | 20190718-83252d9 | Y | 4.0 | N | | sys/contrib/pcg-c
 perl | vendor/perl/dist | 5.36.1 | Y | ? | Y | removed in 3.2 from base  | contrib/perl
 sendmail| vendor/sendmail/dist | 8.18.1 | Y | 3.1 | N | | contrib/sendmail
 subversion | vendor/subversion | 1.14.1 | Y | 3.0 | N | removed in 3.2 | contrib/subversion
-sqlite3 | vendor/sqlite3/dist | 3.45.0 | Y | 3.1 | N | 3.40.1 in stable/3.1, 3.44 in master | contrib/sqlite3
+sqlite3 | vendor/sqlite3/dist | 3.46.1 | Y | 3.1 | N | 3.40.1 in stable/3.1, 3.44 in master | contrib/sqlite3
 terminus-font | vendor/terminus | 4.49.1 | Y | 4.0 | N | | contrib/terminus
 tzdata | vendor/tzdata/dist | 2025c | Y | 3.0 | Y | | contrib/tzdata
 tzcode | vendor/tzcode/dist | 2024b | Y | 3.1 | Y | this is based on freebsd vendor branch up through 12.x, not tzcode upstream prior to 4 current | contrib/tzcode
