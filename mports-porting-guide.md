@@ -142,3 +142,24 @@ Using pkg-pre-install (or pkg-pre-install.lua) and pkg-post-install (or pkg-post
 These scripts are automatically added to the packing list.
 
 These scripts are here to simplify package configuration after installation. They must not be abused to start services, stop services, or run any other commands that will modify the currently running system.
+
+## pkg-deinstall, pkg-pre-deinstall, and pkg-post-deinstall
+
+These scripts execute when a package is removed.The pkg-deinstall script is run twice by mport delete. The first time as ${SH} pkg-deinstall ${PKGNAME} DEINSTALL before the port is de-installed and the second time as ${SH} pkg-deinstall ${PKGNAME} POST-DEINSTALL after the port has been de-installed $2 can be tested to determine which mode the script is being run in. The PKG_PREFIX environment variable is set to the package installation directory.</p></div><div class="paragraph"><p>If using<span> </span><span class="filename" style="font-weight: bolder;">pkg-pre-deinstall</span><span> </span>or<span> </span><span class="filename" style="font-weight: bolder;">pkg-post-deinstall</span><span> </span>instead, the script is run only once (before or after deinstalling the package), with the single argument<span> </span><code style="font-family: &quot;dejavu sans mono&quot;, Menlo, Consolas, Monaco, &quot;Liberation Mono&quot;, &quot;Lucida Console&quot;, monospace; padding: 0.12rem 0.2rem; border-radius: 0.25rem; background-color: rgb(244, 244, 244); color: rgb(68, 68, 68);">${PKGNAME}</code>. Using<span> </span><span class="filename" style="font-weight: bolder;">pkg-pre-deinstall.lua</span><span> </span>or<span> </span><span class="filename" style="font-weight: bolder;">pkg-post-deinstall.lua</span><span> </span>will run a lua script instead of a shell script. Lua scripts run by mport provide some extensions and a few restrictions.
+
+  | Using pkg-pre-deinstall (or pkg-pre-deinstall.lua) and pkg-post-deinstall (or pkg-post-deinstall.lua) is preferred to using pkg-deinstall.
+-- | --
+
+
+</div></div>pkg-deinstall, pkg-pre-deinstall, and pkg-post-deinstall
+These scripts execute when a package is removed.
+
+The pkg-deinstall script is run twice by pkg delete. The first time as ${SH} pkg-deinstall ${PKGNAME} DEINSTALL before the port is de-installed and the second time as ${SH} pkg-deinstall ${PKGNAME} POST-DEINSTALL after the port has been de-installed. $2 can be tested to determine which mode the script is being run in. The PKG_PREFIX environment variable is set to the package installation directory.
+
+If using pkg-pre-deinstall or pkg-post-deinstall instead, the script is run only once (before or after deinstalling the package), with the single argument ${PKGNAME}. Using pkg-pre-deinstall.lua or pkg-post-deinstall.lua will run a lua script instead of a shell script. Lua scripts run by pkg provide some extensions and a few restrictions, both explained in [pkg-lua-script(5)](https://man.freebsd.org/cgi/man.cgi?query=pkg-lua-script&sektion=5&format=html).
+
+Using pkg-pre-deinstall (or pkg-pre-deinstall.lua) and pkg-post-deinstall (or pkg-post-deinstall.lua) is preferred to using pkg-deinstall.
+
+These scripts are automatically added to the packing list.
+
+These scripts are here to simplify cleanup after package deinstallation. They must not be abused to start services, stop services, or run any other commands that will modify the currently running system.
