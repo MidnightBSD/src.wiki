@@ -18,9 +18,11 @@ aged(8)  - daemon using sqlite3 to store data writable by root.
 agectl(8) returns age range over a local socket for the current user. A string of -1,-1 for nothing, 18,-1 for adults, -1,9 for younger kids, etc... 
 
 libutil includes 3 new functions to manage age
+```c
 int *agev_get_age_bracket(const char *username);
 int agev_set_age(const char *username, int age);
 int agev_set_dob(const char *username, const char *dob);
+```
 
 adduser added an age field that's optional for now.  If you don't set it, it's a more restrictive/unknown response for apps 
 
