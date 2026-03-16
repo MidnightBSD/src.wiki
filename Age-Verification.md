@@ -12,6 +12,8 @@ NY has a broad OS proposal, which could be a serious threat to computing.  We ho
 
 The CA law we've been trying to implement but things are still in flux with slight changes in IL and CO.  
 
+[Research on Age Verification laws](https://docs.google.com/document/d/1_NKq0bpN1pOrMpHePuilJY7saXqXqhss6LwPTC6nSto/edit?usp=sharing)
+
 Here's what we have:
 aged(8)  - daemon using sqlite3 to store data writable by root.  
 
