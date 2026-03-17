@@ -42,3 +42,7 @@ This is called from the install and update paths as we are installing packages. 
 We do not block deleting an app because removing one seems fine in the spirit of this law.  
 
 This is in the master branch of mport but not yet merged into the src master branch as of 3/17/2026. if mport is compiled on an older release, it does a MidnightBSD_version check to always return true since we don't have the aged(8) yet
+
+```c
+bool mport_is_age_verified(mportInstance *mport, mportPackageMeta *pack) 
+```
