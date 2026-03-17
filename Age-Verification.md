@@ -14,8 +14,11 @@ The CA law we've been trying to implement but things are still in flux with slig
 
 [Research on Age Verification laws](https://docs.google.com/document/d/1_NKq0bpN1pOrMpHePuilJY7saXqXqhss6LwPTC6nSto/edit?usp=sharing)
 
+## Core OS changes
+
 Here's what we have:
 aged(8)  - daemon using sqlite3 to store data writable by root.  
+The root user is assumed to be 18+ if not defined, as the system breaks down without assuming admin accounts are parents/adults.  It's possible to set root to a different age though.  
 
 agectl(8) returns age range over a local socket for the current user. A string of -1,-1 for nothing, 18,-1 for adults, -1,9 for younger kids, etc... 
 
@@ -30,3 +33,12 @@ adduser added an age field that's optional for now.  If you don't set it, it's a
 
 You can turn off the daemon in other jurisdictions, which means no response or -1 back from various methods.  We're considering some kind of way to mark your jurisdiction so it can apply the correct laws (or none at all if it doesn't apply to you)  
 
+## mport Package Manager
+
+Now uses the libutil function agev_get_age_bracket to do checks with a new internal function in age.c called mport_is_age_verified
+
+This is called from the install and update paths as we are installing packages.  It blocks new installs if it fails age checks for the current user.  (which is typically root anyway)  It's possible old versions were compliant with a different age bracket or weren't rated.  Hard to know in that scenario that we have to remove one so we leave it.  
+
+We do not block deleting an app because removing one seems fine in the spirit of this law.  
+
+This is in the master branch of mport but not yet merged into the src master branch as of 3/17/2026. if mport is compiled on an older release, it does a MidnightBSD_version check to always return true since we don't have the aged(8) yet
