@@ -10,7 +10,7 @@ For instructions on managing vendor branches in git, look at the git page
 software | vendor branch | current version | migrated | first os release in use | needs updating | comments | location in tree
 -- | -- | -- | -- | -- | -- | -- | --
 atf | vendor/atf/dist | 0.22 + fixes | Y | 4.0 | N | | contrib/atf
-bc | vendor/bc | 7.0.3 | Y | 4.0 | Y | | contrib/bc
+bc | vendor/bc | 7.1.0 | Y | 4.0 | N | | contrib/bc
 bearssl | vendor/bearssl | 20230220 | Y | 4.0 | N | | contrib/bearssl 
 bmake | vendor/NetBSD/bmake | 20220208 | Y| 4.0 | Y | | contrib/bmake
 capsicum-test | vendor/google/capsicum-test | eab7a83b05becf64439b4b256b3d756b353fbbbb | Y | 4.0 | N | | contrib/capsicum-test
@@ -33,7 +33,7 @@ llvm | vendor/llvm/dist | 18 | Y | 3.0 | Y | 18 in current, 13 in 3.2 | contrib/
 lutok | vendor/lutok | 0.4 | Y | 4.0 | N | | contrib/lutok
 mDNSResponder | vendor/apple/mDNSResponder | 1096.40.7 | Y | 3.1 | Y | | contrib/mDNSResponder
 mandoc | vendor/mandoc/dist | 1.14.3 | N | | Y | | contrib/mandoc
-mport | vendor/mport | 2.6.8 | Y | 3.0 | N |  | contrib/mport
+mport | vendor/mport | 2.7.9 | Y | 3.0 | N |  | contrib/mport
 ncurses | vendor/ncurses/dist | 6.2 | Y | 3.0 | Y | | contrib/ncurses 
 nvi |vendor/nvi | 2.2.1 | Y | 3.2 current | N | | contrib/nvi
 openssl | vendor/openssl | 3.0.20 | Y | 3.0 | Y | | crypto/openssl
