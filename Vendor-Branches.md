@@ -42,7 +42,7 @@ openbsm | vendor/openbsm/dist | 1.2 alpha5 | Y | 3.0 | N | | contrib/openbsm
 openzfs | vendor/openzfs | 2.1.15 | Y | 4.0 | Y | | sys/contrib/openzfs
 pcg-c | vendor/pcg-c | 20190718-83252d9 | Y | 4.0 | N | | sys/contrib/pcg-c
 perl | vendor/perl/dist | 5.36.1 | Y | ? | Y | removed in 3.2 from base  | contrib/perl
-sendmail| vendor/sendmail/dist | 8.18.1 | Y | 3.1 | N | | contrib/sendmail
+sendmail| vendor/sendmail/dist | 8.18.2 | Y | 3.1 | N | | contrib/sendmail
 subversion | vendor/subversion | 1.14.1 | Y | 3.0 | N | removed in 3.2 | contrib/subversion
 sqlite3 | vendor/sqlite3/dist | 3.53.2 | Y | 3.1 | N | 3.40.1 in stable/3.1, 3.44 in master | contrib/sqlite3
 terminus-font | vendor/terminus | 4.49.1 | Y | 4.0 | N | | contrib/terminus
