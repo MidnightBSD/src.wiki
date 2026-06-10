@@ -37,7 +37,7 @@ mport | vendor/mport | 2.7.9 | Y | 3.0 | N |  | contrib/mport
 ncurses | vendor/ncurses/dist | 6.2 | Y | 3.0 | Y | | contrib/ncurses 
 nvi |vendor/nvi | 2.2.1 | Y | 3.2 current | N | | contrib/nvi
 openssl | vendor/openssl | 3.0.20 | Y | 3.0 | Y | | crypto/openssl
-openssh | vendor/openssh | 9.9p1 | Y | 2.2 stable | Y | 3.0 on 8.8p1, 3.2 on 9.3p1, current on 9.9p2 | crypto/openssh
+openssh | vendor/openssh | 10.3p1 | N | 2.2 stable | Y | 3.0 on 8.8p1, 3.2 on 9.3p1, current on 10.3p1 | crypto/openssh
 openbsm | vendor/openbsm/dist | 1.2 alpha5 | Y | 3.0 | N | | contrib/openbsm
 openzfs | vendor/openzfs | 2.1.15 | Y | 4.0 | Y | | sys/contrib/openzfs
 pcg-c | vendor/pcg-c | 20190718-83252d9 | Y | 4.0 | N | | sys/contrib/pcg-c
