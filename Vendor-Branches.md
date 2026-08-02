@@ -47,7 +47,7 @@ subversion | vendor/subversion | 1.14.1 | Y | 3.0 | N | removed in 3.2 | contrib
 sqlite3 | vendor/sqlite3/dist | 3.53.2 | Y | 3.1 | N | 3.40.1 in stable/3.1, 3.44 in master | contrib/sqlite3
 terminus-font | vendor/terminus | 4.49.1 | Y | 4.0 | N | | contrib/terminus
 tzdata | vendor/tzdata/dist | 2026c | Y | 3.0 | N | in master, stable/4.1 and stable/4.0 | contrib/tzdata
-tzcode | vendor/tzcode/dist | 2024b | Y | 3.1 | Y | this is based on freebsd vendor branch up through 12.x, not tzcode upstream prior to 4 current | contrib/tzcode
+tzcode | vendor/tzcode/dist | 2026c | Y | 3.1 | N | now tracks tzcode upstream directly; contrib/tzcode is byte-identical to freebsd stable/14 apart from version.h. in master and stable/4.1, not stable/4.0 | contrib/tzcode
 unbound | vendor/unbound/dist | 1.25.1 | Y | 3.1 | Y | | contrib/unbound
 unifdef | vendor/unifdef | | Y | 4.0 | | contrib/unifdef
 wireguard-tools | vendor/wireguard-tools | v1.0.20210914 | Y | 4.0 | | contrib/wireguard-tools
