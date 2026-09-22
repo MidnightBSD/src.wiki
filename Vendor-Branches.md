@@ -59,7 +59,7 @@ mDNSResponder | vendor/apple/mDNSResponder | 1790.80.10 | Y | 3.1 | N | 1790.80.
 mksh | vendor/MirOS/mksh | R56 | N | 3.0 | Y | vendor branch holds R56c in per-release directories; see AI_POLICY.md, no AI assistance on this code | contrib/mksh
 mport | vendor/mport | 2.8.1 | Y | 3.0 | N | in master, stable/4.1 and stable/4.0 | contrib/mport
 mtree | vendor/NetBSD/mtree | | N | | N | synced from NetBSD/FreeBSD, last 2026-01 | contrib/mtree
-ncurses | vendor/ncurses/dist | 6.6 | Y | 3.0 | N | 6.6 in master (2026-09-22); stable/4.1 and stable/4.0 stay on 6.2; 6.3/6.4 vendor imports were never merged | contrib/ncurses 
+ncurses | vendor/ncurses/dist | 6.6 | Y | 3.0 | N | 6.6 in master and stable/4.1 (2026-09-22); stable/4.0 stays on 6.2; 6.3/6.4 vendor imports were never merged | contrib/ncurses 
 netbsd-tests | vendor/NetBSD/netbsd-tests | | N | | N | synced 2025-04 | contrib/netbsd-tests
 netpgp | vendor/netpgp | 20220219 | Y | | N | from NetBSD 9 | crypto/netpgp
 nvi |vendor/nvi | 2.2.1 | Y | 3.2 current | N | | contrib/nvi
