@@ -85,7 +85,7 @@ tzdata | vendor/tzdata/dist | 2026c | Y | 3.0 | N | in master, stable/4.1 and st
 unbound | vendor/unbound/dist | 1.25.1 | Y | 3.1 | Y | | contrib/unbound
 unifdef | vendor/unifdef | 2.12 | Y | 4.0 | N | | contrib/unifdef
 wide-dhcpv6 | vendor/wide-dhcpv6/20080615 | 20080615 | N | | N | cvs2svn-era branch | contrib/wide-dhcpv6
-wireguard-tools | vendor/wireguard-tools | v1.0.20210914 | Y | 4.0 | | contrib/wireguard-tools
+wireguard-tools | vendor/wireguard-tools | v1.0.20210914 | Y | 4.0 | N | | contrib/wireguard-tools
 wpa | vendor/wpa/dist | 2.11 | N | 4.0 | Y | used in old releases, not 3.x. wpa+hostapd | contrib/wpa
 xz | vendor/xz/dist | 5.8.3 | Y | 3.1 | N | in master, stable/4.1 and stable/4.0 | contrib/xz
 xz-embedded | vendor/xz-embedded | snapshot 2022-12-31 | Y | | N | vendor branch created 2026-09-22 from the in-tree snapshot | sys/contrib/xz-embedded
