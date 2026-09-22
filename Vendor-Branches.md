@@ -16,7 +16,7 @@ bmake | vendor/NetBSD/bmake | 20220208 | Y| 4.0 | Y | | contrib/bmake
 capsicum-test | vendor/google/capsicum-test | eab7a83b05becf64439b4b256b3d756b353fbbbb | Y | 4.0 | N | | contrib/capsicum-test
 dialog | vendor/dialog/dist | 1.3 2021 | Y| 4.0 | N | also known as libdialog | contrib/dialog
 diffutils | vendor/diffutils/dist | 3.2 | Y | 4.0 | Y | | contrib/diff
-expat | vendor/expat/dist | 2.7.3 | Y | 3.0 | Y | updated to 2.6 in 3.2 current | contrib/expat
+expat | vendor/expat/dist | 2.8.5 | Y | 3.0 | N | in master, stable/4.1 and stable/4.0 | contrib/expat
 file | vendor/file/dist | 5.46 | Y | 3.1 | N | | contrib/file
 googletest | vendor/google/googletest | 1.15.2 | Y | 4 current | N | | contrib/googletest
 jemalloc | vendor/jemalloc/dist | 5.2.1 | Y | 4 current | N | | contrib/jemalloc
