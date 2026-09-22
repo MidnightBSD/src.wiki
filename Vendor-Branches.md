@@ -77,7 +77,7 @@ serf | vendor/serf/dist | 1.3.9 | N | | N | retired: only needed by subversion, 
 spleen | vendor/spleen | 2.1.0 | Y | 4.0 | N | | contrib/spleen
 sqlite3 | vendor/sqlite3/dist | 3.53.2 | Y | 3.1 | N | in master, stable/4.1 and stable/4.0 | contrib/sqlite3
 subversion | vendor/subversion | 1.14.2 | Y | 3.0 | N | retired: removed from base in 3.2 | removed
-tcsh | vendor/tcsh/dist | 6.24.16 | Y | | N | 6.24.16 in master (2026-09-22); stable branches on 6.21.00; local patches now only glob.c and host.defs | contrib/tcsh
+tcsh | vendor/tcsh/dist | 6.24.16 | Y | | N | 6.24.16 in master and stable/4.1 (2026-09-22); stable/4.0 stays on 6.21.00; local patches now only glob.c and host.defs | contrib/tcsh
 terminus-font | vendor/terminus | 4.49.1 | Y | 4.0 | N | trimmed to licence, AUTHORS, CHANGES and BDF sources; vendor branch created 2026-09-22 and linked into master | contrib/terminus
 tnftp | vendor/NetBSD/tnftp | 20141031 | N | | Y | | contrib/tnftp
 tzcode | vendor/tzcode/dist | 2026c | Y | 3.1 | N | now tracks tzcode upstream directly; contrib/tzcode is byte-identical to freebsd stable/14 apart from version.h. in master and stable/4.1, not stable/4.0 | contrib/tzcode
