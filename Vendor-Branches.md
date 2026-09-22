@@ -15,6 +15,7 @@ atf | vendor/atf/dist | 0.22 + fixes | Y | 4.0 | N | | contrib/atf
 bc | vendor/bc | 7.1.0 | Y | 4.0 | N | | contrib/bc
 bearssl | vendor/bearssl | 20230220 | Y | 4.0 | N | | contrib/bearssl 
 bind | vendor/bind/dist | 9.9.9-P4 | N | | N | retired: replaced by unbound and ldns | removed
+blocklist | vendor/blocklist | 2026-04-09 (46419aa) | Y | | N | renamed from blacklist upstream; no releases, import HEAD; on master via PR #517 (pending); old contrib/blacklist had no vendor branch | contrib/blocklist
 bmake | vendor/NetBSD/bmake | 20220208 | Y| 4.0 | Y | | contrib/bmake
 byacc | vendor/byacc/dist | 20200330 | Y | 4.0 | N | | contrib/byacc
 bzip2 | vendor/bzip2/dist | 1.0.8 | N | | N | 1.0.8 in master, stable/4.1 and stable/4.0; the 2026-09 vendor import is not yet merged into master history | contrib/bzip2
