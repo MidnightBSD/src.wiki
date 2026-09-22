@@ -9,50 +9,87 @@ For instructions on managing vendor branches in git, look at the git page
 
 software | vendor branch | current version | migrated | first os release in use | needs updating | comments | location in tree
 -- | -- | -- | -- | -- | -- | -- | --
+apr | vendor/apache/apr | 1.4.8 | N | | N | retired: only needed by subversion, which was removed from base in 3.2 | removed
+apr-util | vendor/apache/apr-util | 1.5.2 | N | | N | retired: only needed by subversion, which was removed from base in 3.2 | removed
 atf | vendor/atf/dist | 0.22 + fixes | Y | 4.0 | N | | contrib/atf
 bc | vendor/bc | 7.1.0 | Y | 4.0 | N | | contrib/bc
 bearssl | vendor/bearssl | 20230220 | Y | 4.0 | N | | contrib/bearssl 
+bind | vendor/bind/dist | 9.9.9-P4 | N | | N | retired: replaced by unbound and ldns | removed
 bmake | vendor/NetBSD/bmake | 20220208 | Y| 4.0 | Y | | contrib/bmake
+byacc | vendor/byacc/dist | 20200330 | Y | 4.0 | N | | contrib/byacc
+bzip2 | vendor/bzip2/dist | 1.0.8 | N | | N | 1.0.8 in master, stable/4.1 and stable/4.0; the 2026-09 vendor import is not yet merged into master history | contrib/bzip2
 capsicum-test | vendor/google/capsicum-test | eab7a83b05becf64439b4b256b3d756b353fbbbb | Y | 4.0 | N | | contrib/capsicum-test
+cflow | vendor/cflow/0.0.6 | 0.0.6 | N | | N | cvs2svn-era branch | contrib/cflow
+ck | vendor/ck | 0.7.0 | Y | 4.0 | N | Concurrency Kit; vendor branch created 2026-09-22 from the in-tree snapshot | sys/contrib/ck
+cvs | vendor/cvs/dist | 1.11 | N | | N | retired: cvs removed from base | removed
+device-tree | vendor/device-tree | linux 5.9 | Y | 4.0 | Y | | sys/contrib/device-tree
 dialog | vendor/dialog/dist | 1.3 2021 | Y| 4.0 | N | also known as libdialog | contrib/dialog
-diffutils | vendor/diffutils/dist | 3.2 | Y | 4.0 | Y | | contrib/diff
+diffutils | vendor/diffutils/dist | 3.3 | Y | 4.0 | N | retired: GNU diffutils removed from base; diff(1) is now the BSD diff in contrib/libdiff synced from FreeBSD | removed
+edk2 | vendor/edk2 | snapshot 2024-11-14 | Y | 4.0 | N | headers only; vendor branch created 2026-09-22 from the in-tree snapshot | sys/contrib/edk2
+ena-com | vendor/ena-com | spec 2.0, snapshot 2024-11-17 | Y | 4.0 | N | vendor branch created 2026-09-22 from the in-tree snapshot | sys/contrib/ena-com
 expat | vendor/expat/dist | 2.8.5 | Y | 3.0 | N | in master, stable/4.1 and stable/4.0 | contrib/expat
 file | vendor/file/dist | 5.46 | Y | 3.1 | N | | contrib/file
+flex | vendor/flex/dist | 2.6.4 | Y | | N | built from usr.bin/lex | contrib/flex
+gcc | vendor/gcc/dist | 4.2.1 | N | | N | retired: base compiler is llvm | removed
 googletest | vendor/google/googletest | 1.15.2 | Y | 4 current | N | | contrib/googletest
+groff | vendor/groff/dist | 1.19.2 | N | | N | retired: replaced by mandoc | removed
+heimdal | vendor/heimdal | 1.5.2 | Y | | N | vendor branch created 2026-09-22 from the in-tree snapshot | crypto/heimdal
+jansson | vendor/jansson/dist | 2.7 | N | | N | retired: not in tree | removed
 jemalloc | vendor/jemalloc/dist | 5.2.1 | Y | 4 current | N | | contrib/jemalloc
-kyua | vendor/kyua | | Y | 4.0 | N | | contrib/kyua
-less | vendor/less/dist | 704 | Y | 3.1, 3.0 | Y | | contrib/less
+kyua | vendor/kyua | 0.14 | Y | 4.0 | N | | contrib/kyua
 ldns | vendor/ldns/dist | 1.9.2 | N | | | | contrib/ldns
+ldns-host | vendor/ldns-host/dist | | N | | N | | contrib/ldns-host
+less | vendor/less/dist | 704 | Y | 3.1, 3.0 | N | in master, stable/4.1 and stable/4.0 | contrib/less
+lib9p | vendor/lib9p | | Y | 4.0 | N | | contrib/lib9p
 libarchive | vendor/libarchive/dist | 3.8.8 | Y | 3.2 | N | | contrib/libarchive
 libcbor | vendor/libcbor | 0.11.0 | Y | 4.0 | N | | contrib/libcbor
 libevent| vendor/libevent | 2.1.12 | Y | 3.2 | N |  | contrib/libevent
+libfdt | vendor/libfdt | snapshot 2020-04-18 (FreeBSD 11-stable) | Y | | N | vendor branch created 2026-09-22 from the in-tree snapshot | sys/contrib/libfdt
 libfido2 | vendor/libfido2 | 1.14.0 | Y | 4.0 | N | | contrib/libfido2
-libpcap | ? | ? | ? | ? | ? | | contrib/libpcap
+libpcap | vendor/libpcap | 1.10.5 | Y | 4.0 | N | | contrib/libpcap
+libsodium | vendor/libsodium | 1.0.16 | Y | 4.0 | Y | vendor branch created 2026-09-22 from the in-tree snapshot | sys/contrib/libsodium
+libucl | vendor/libucl/dist | 0.8.1 | N | | Y | vendor branch is a 2018 import and does not match the tree | contrib/libucl
 libxo | vendor/Juniper/libxo | 1.6.0 | Y | | N | | contrib/libxo
-llvm | vendor/llvm/dist | 18 | Y | 3.0 | Y | 18 in current, 13 in 3.2 | contrib/llvm
+libyaml | vendor/libyaml/dist | 0.1.4 | N | | N | retired: not in tree | removed
+llvm | vendor/llvm/dist | 19.1.7 | Y | 3.0 | Y | 19.1.7 in master, stable/4.1 and stable/4.0 | contrib/llvm-project
 lutok | vendor/lutok | 0.4 | Y | 4.0 | N | | contrib/lutok
-mDNSResponder | vendor/apple/mDNSResponder | 1096.40.7 | Y | 3.1 | Y | | contrib/mDNSResponder
-mandoc | vendor/mandoc/dist | 1.14.3 | N | | Y | | contrib/mandoc
+mandoc | vendor/mandoc/dist | 1.14.6 | Y | | N | in master, stable/4.1 and stable/4.0 | contrib/mandoc
+mDNSResponder | vendor/apple/mDNSResponder | 1790.80.10 | Y | 3.1 | N | 1790.80.10 in master (adapted 2026-09); stable/4.1 and stable/4.0 still on 1096.40.7 | contrib/mDNSResponder
+mksh | vendor/MirOS/mksh | R56 | N | 3.0 | Y | vendor branch holds R56c in per-release directories; see AI_POLICY.md, no AI assistance on this code | contrib/mksh
 mport | vendor/mport | 2.8.1 | Y | 3.0 | N | in master, stable/4.1 and stable/4.0 | contrib/mport
+mtree | vendor/NetBSD/mtree | | N | | N | synced from NetBSD/FreeBSD, last 2026-01 | contrib/mtree
 ncurses | vendor/ncurses/dist | 6.2 | Y | 3.0 | Y | | contrib/ncurses 
+netbsd-tests | vendor/NetBSD/netbsd-tests | | N | | N | synced 2025-04 | contrib/netbsd-tests
+netpgp | vendor/netpgp | 20220219 | Y | | N | from NetBSD 9 | crypto/netpgp
 nvi |vendor/nvi | 2.2.1 | Y | 3.2 current | N | | contrib/nvi
-openssl | vendor/openssl | 3.0.20 | Y | 3.0 | Y | | crypto/openssl
-openssh | vendor/openssh | 10.3p1 | N | 2.2 stable | Y | 3.0 on 8.8p1, 3.2 on 9.3p1, current on 10.3p1 | crypto/openssh
+one-true-awk | vendor/one-true-awk/dist | 20210215 | N | | Y | vendor branch stale at 20121220 | contrib/one-true-awk
 openbsm | vendor/openbsm/dist | 1.2 alpha5 | Y | 3.0 | N | | contrib/openbsm
+openntpd | vendor/OpenBSD/openntpd | 7.9p1 | N | | N | 7.9p1 in master, stable/4.1 and stable/4.0; vendor import not merged into master history | contrib/openntpd
+openssh | vendor/openssh | 10.3p1 | Y | 2.2 stable | Y | 10.3p1 in master, stable/4.1 and stable/4.0 | crypto/openssh
+openssl | vendor/openssl | 3.0.22 | Y | 3.0 | Y | 3.0.22 in master and stable/4.1; stable/4.0 on 1.1.1w | crypto/openssl
 openzfs | vendor/openzfs | 2.1.15 | Y | 4.0 | Y | | sys/contrib/openzfs
 pcg-c | vendor/pcg-c | 20190718-83252d9 | Y | 4.0 | N | | sys/contrib/pcg-c
 perl | vendor/perl/dist | 5.36.1 | Y | ? | Y | removed in 3.2 from base  | contrib/perl
+pjdfstest | vendor/pjdfstest/dist | 0.1 | N | | N | | contrib/pjdfstest
+pnglite | vendor/pnglite | 20130820 | Y | 4.0 | N | used by the boot loader | contrib/pnglite
 sendmail| vendor/sendmail/dist | 8.18.2 | Y | 3.1 | N | | contrib/sendmail
-subversion | vendor/subversion | 1.14.1 | Y | 3.0 | N | removed in 3.2 | contrib/subversion
-sqlite3 | vendor/sqlite3/dist | 3.53.2 | Y | 3.1 | N | 3.40.1 in stable/3.1, 3.44 in master | contrib/sqlite3
-terminus-font | vendor/terminus | 4.49.1 | Y | 4.0 | N | | contrib/terminus
-tzdata | vendor/tzdata/dist | 2026c | Y | 3.0 | N | in master, stable/4.1 and stable/4.0 | contrib/tzdata
+serf | vendor/serf/dist | 1.3.9 | N | | N | retired: only needed by subversion, removed in 3.2; contrib/serf still present on master and stable/4.1 but unused | contrib/serf
+spleen | vendor/spleen | 2.1.0 | Y | 4.0 | N | | contrib/spleen
+sqlite3 | vendor/sqlite3/dist | 3.53.2 | Y | 3.1 | N | in master, stable/4.1 and stable/4.0 | contrib/sqlite3
+subversion | vendor/subversion | 1.14.2 | Y | 3.0 | N | retired: removed from base in 3.2 | removed
+tcsh | vendor/tcsh/dist | 6.21.00 | N | | Y | vendor branch stale at 6.20 | contrib/tcsh
+terminus-font | vendor/terminus | 4.49.1 | Y | 4.0 | N | trimmed to licence, AUTHORS, CHANGES and BDF sources; vendor branch created 2026-09-22 and linked into master | contrib/terminus
+tnftp | vendor/NetBSD/tnftp | 20141031 | N | | Y | | contrib/tnftp
 tzcode | vendor/tzcode/dist | 2026c | Y | 3.1 | N | now tracks tzcode upstream directly; contrib/tzcode is byte-identical to freebsd stable/14 apart from version.h. in master and stable/4.1, not stable/4.0 | contrib/tzcode
+tzdata | vendor/tzdata/dist | 2026c | Y | 3.0 | N | in master, stable/4.1 and stable/4.0 | contrib/tzdata
 unbound | vendor/unbound/dist | 1.25.1 | Y | 3.1 | Y | | contrib/unbound
-unifdef | vendor/unifdef | | Y | 4.0 | | contrib/unifdef
+unifdef | vendor/unifdef | 2.12 | Y | 4.0 | N | | contrib/unifdef
+wide-dhcpv6 | vendor/wide-dhcpv6/20080615 | 20080615 | N | | N | cvs2svn-era branch | contrib/wide-dhcpv6
 wireguard-tools | vendor/wireguard-tools | v1.0.20210914 | Y | 4.0 | | contrib/wireguard-tools
 wpa | vendor/wpa/dist | 2.11 | N | 4.0 | Y | used in old releases, not 3.x. wpa+hostapd | contrib/wpa
-xz | vendor/xz/dist | 5.8.2 | Y | 3.1 | Y | added patch for CVE post release | contrib/xz
+xz | vendor/xz/dist | 5.8.3 | Y | 3.1 | N | in master, stable/4.1 and stable/4.0 | contrib/xz
+xz-embedded | vendor/xz-embedded | snapshot 2022-12-31 | Y | | N | vendor branch created 2026-09-22 from the in-tree snapshot | sys/contrib/xz-embedded
+zlib | vendor/libz/dist | 1.3.1 | N | | N | vendor branch stale at 1.2.11 (2017) | sys/contrib/zlib
 zstd | vendor/zstd | 1.5.2 | Y | 3.2 | Y | imported to sys/contrib/zstd | sys/contrib/zstd
 
 
