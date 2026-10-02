@@ -67,7 +67,7 @@ one-true-awk | vendor/one-true-awk/dist | 20210215 | N | | Y | vendor branch sta
 openbsm | vendor/openbsm/dist | 1.2 alpha5 | Y | 3.0 | N | | contrib/openbsm
 openntpd | vendor/OpenBSD/openntpd | 7.9p1 | N | | N | 7.9p1 in master, stable/4.1 and stable/4.0; vendor import not merged into master history | contrib/openntpd
 openssh | vendor/openssh | 10.3p1 | Y | 2.2 stable | Y | 10.3p1 in master, stable/4.1 and stable/4.0 | crypto/openssh
-openssl | vendor/openssl | 3.0.22 | Y | 3.0 | Y | 3.0.22 in master and stable/4.1; stable/4.0 on 1.1.1w | crypto/openssl
+openssl | vendor/openssl | 3.0.22 | Y | 3.0 | Y | 3.0.22 in master and stable/4.1; stable/4.0 on 1.1.1w. After every merge also refresh the pre-generated headers in crypto/openssl/include/openssl (opensslv.h carries the version/date; the others come from *.h.in templates) - the 3.0.21 and 3.0.22 merges forgot and the library reported 3.0.20 until 2026-10-02 | crypto/openssl
 openzfs | vendor/openzfs | 2.1.15 | Y | 4.0 | Y | | sys/contrib/openzfs
 pcg-c | vendor/pcg-c | 20190718-83252d9 | Y | 4.0 | N | | sys/contrib/pcg-c
 perl | vendor/perl/dist | 5.36.1 | Y | ? | Y | removed in 3.2 from base  | contrib/perl
