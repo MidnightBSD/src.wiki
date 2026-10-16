@@ -16,8 +16,8 @@ bc | vendor/bc | 7.1.0 | Y | 4.0 | N | | contrib/bc
 bearssl | vendor/bearssl | 20230220 | Y | 4.0 | N | | contrib/bearssl 
 bind | vendor/bind/dist | 9.9.9-P4 | N | | N | retired: replaced by unbound and ldns | removed
 blocklist | vendor/blocklist | 2026-04-09 (46419aa) | Y | | N | renamed from blacklist upstream; no releases, import HEAD; in master since 2026-09-22 (PR #517); old contrib/blacklist had no vendor branch; compat blacklist names still built | contrib/blocklist
-bmake | vendor/NetBSD/bmake | 20220208 | Y| 4.0 | Y | | contrib/bmake
-byacc | vendor/byacc/dist | 20200330 | Y | 4.0 | N | | contrib/byacc
+bmake | vendor/NetBSD/bmake | 20251111 | Y | 4.0 | N | in master since 2026-10-15; local FreeBSD job-token and MidnightBSD OSNAME patches, see contrib/bmake/MIDNIGHTBSD-upgrade | contrib/bmake
+byacc | vendor/byacc/dist | 20230201 | Y | 4.0 | N | in master since 2026-10-15 | contrib/byacc
 bzip2 | vendor/bzip2/dist | 1.0.8 | N | | N | 1.0.8 in master, stable/4.1 and stable/4.0; the 2026-09 vendor import is not yet merged into master history | contrib/bzip2
 capsicum-test | vendor/google/capsicum-test | eab7a83b05becf64439b4b256b3d756b353fbbbb | Y | 4.0 | N | | contrib/capsicum-test
 cflow | vendor/cflow/0.0.6 | 0.0.6 | N | | N | cvs2svn-era branch | contrib/cflow
@@ -40,7 +40,7 @@ jemalloc | vendor/jemalloc/dist | 5.2.1 | Y | 4 current | N | | contrib/jemalloc
 kyua | vendor/kyua | 0.14 | Y | 4.0 | N | | contrib/kyua
 ldns | vendor/ldns/dist | 1.9.2 | N | | | | contrib/ldns
 ldns-host | vendor/ldns-host/dist | | N | | N | | contrib/ldns-host
-less | vendor/less/dist | 704 | Y | 3.1, 3.0 | N | in master, stable/4.1 and stable/4.0 | contrib/less
+less | vendor/less/dist | 710 | Y | 3.1, 3.0 | N | 710 in master and stable/4.1 (2026-10-15); stable/4.0 has 704; lesskey(1) removed with 710 | contrib/less
 lib9p | vendor/lib9p | | Y | 4.0 | N | | contrib/lib9p
 libarchive | vendor/libarchive/dist | 3.8.8 | Y | 3.2 | N | | contrib/libarchive
 libcbor | vendor/libcbor | 0.11.0 | Y | 4.0 | N | | contrib/libcbor
@@ -62,8 +62,8 @@ mtree | vendor/NetBSD/mtree | | N | | N | synced from NetBSD/FreeBSD, last 2026-
 ncurses | vendor/ncurses/dist | 6.6 | Y | 3.0 | N | 6.6 in master and stable/4.1 (2026-09-22); stable/4.0 stays on 6.2; 6.3/6.4 vendor imports were never merged | contrib/ncurses 
 netbsd-tests | vendor/NetBSD/netbsd-tests | | N | | N | synced 2025-04 | contrib/netbsd-tests
 netpgp | vendor/netpgp | 20220219 | Y | | N | from NetBSD 9 | crypto/netpgp
-nvi |vendor/nvi | 2.2.1 | Y | 3.2 current | N | | contrib/nvi
-one-true-awk | vendor/one-true-awk/dist | 20210215 | N | | Y | vendor branch stale at 20121220 | contrib/one-true-awk
+nvi | vendor/nvi | 2.2.1-52c07e8 | Y | 3.2 current | N | in master, stable/4.1 and stable/4.0 (2026-10-15) | contrib/nvi
+one-true-awk | vendor/one-true-awk/dist | 20250116 | Y | 4.2 | N | vendor branch refreshed 2026-10-15 (was stale at 20121220); master carries FreeBSD bsd-features patches, see contrib/one-true-awk/MIDNIGHTBSD-upgrade | contrib/one-true-awk
 openbsm | vendor/openbsm/dist | 1.2 alpha5 | Y | 3.0 | N | | contrib/openbsm
 openntpd | vendor/OpenBSD/openntpd | 7.9p1 | N | | N | 7.9p1 in master, stable/4.1 and stable/4.0; vendor import not merged into master history | contrib/openntpd
 openssh | vendor/openssh | 10.3p1 | Y | 2.2 stable | Y | 10.3p1 in master, stable/4.1 and stable/4.0 | crypto/openssh
