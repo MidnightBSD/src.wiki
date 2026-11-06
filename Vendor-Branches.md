@@ -88,7 +88,7 @@ unifdef | vendor/unifdef | 2.12 | Y | 4.0 | N | | contrib/unifdef
 wide-dhcpv6 | vendor/wide-dhcpv6/20080615 | 20080615 | N | | N | cvs2svn-era branch | contrib/wide-dhcpv6
 wireguard-tools | vendor/wireguard-tools | v1.0.20210914 | Y | 4.0 | N | | contrib/wireguard-tools
 wpa | vendor/wpa/dist | 2.11 | N | 4.0 | Y | used in old releases, not 3.x. wpa+hostapd | contrib/wpa
-xz | vendor/xz/dist | 5.8.3 | Y | 3.1 | N | in master, stable/4.1 and stable/4.0 | contrib/xz
+xz | vendor/xz/dist | 5.8.4 | Y | 3.1 | N | in master, stable/4.1 and stable/4.0 | contrib/xz
 xz-embedded | vendor/xz-embedded | snapshot 2022-12-31 | Y | | N | vendor branch created 2026-09-22 from the in-tree snapshot | sys/contrib/xz-embedded
 zlib | vendor/libz/dist | 1.3.1 | N | | N | vendor branch stale at 1.2.11 (2017) | sys/contrib/zlib
 zstd | vendor/zstd | 1.5.2 | Y | 3.2 | Y | imported to sys/contrib/zstd | sys/contrib/zstd
