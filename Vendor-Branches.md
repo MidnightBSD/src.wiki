@@ -76,7 +76,7 @@ pnglite | vendor/pnglite | 20130820 | Y | 4.0 | N | used by the boot loader | co
 sendmail| vendor/sendmail/dist | 8.18.2 | Y | 3.1 | N | | contrib/sendmail
 serf | vendor/serf/dist | 1.3.9 | N | | N | retired: only needed by subversion, removed in 3.2; contrib/serf still present on master and stable/4.1 but unused | contrib/serf
 spleen | vendor/spleen | 2.1.0 | Y | 4.0 | N | | contrib/spleen
-sqlite3 | vendor/sqlite3/dist | 3.53.2 | Y | 3.1 | N | in master, stable/4.1 and stable/4.0 | contrib/sqlite3
+sqlite3 | vendor/sqlite3/dist | 3.54.1 | Y | 3.1 | N | 3.54.1 in master and stable/4.1; stable/4.0 on 3.53.2. Public libsqlite3 with extra options (see contrib/sqlite3/MIDNIGHTBSD-upgrade) | contrib/sqlite3
 subversion | vendor/subversion | 1.14.2 | Y | 3.0 | N | retired: removed from base in 3.2 | removed
 tcsh | vendor/tcsh/dist | 6.24.16 | Y | | N | 6.24.16 in master and stable/4.1 (2026-09-22); stable/4.0 stays on 6.21.00; local patches now only glob.c and host.defs | contrib/tcsh
 terminus-font | vendor/terminus | 4.49.1 | Y | 4.0 | N | trimmed to licence, AUTHORS, CHANGES and BDF sources; vendor branch created 2026-09-22 and linked into master | contrib/terminus
