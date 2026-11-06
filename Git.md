@@ -260,6 +260,52 @@ git push --follow-tags origin vendor/foo
 cd ../src
 git subtree merge -P contrib/foo vendor/foo
 ```
+
+### Never squash a vendor merge
+
+The merge commit must keep the vendor commit as its second parent. Git uses
+that link to find the merge base the next time you merge from the vendor
+branch.
+
+If the update goes through a pull request, merge it with **Create a merge
+commit**. Never use **Squash and merge** or **Rebase and merge**, and say so in
+the PR description. A squash turns the merge into an ordinary single-parent
+commit, so the vendor commit is no longer an ancestor of master.
+
+Nothing looks wrong at first. The trouble comes with the next update:
+`git subtree merge` picks an older import as the base and reports large
+numbers of false conflicts. This happened with libarchive 3.8.8 (PR #451),
+and the 3.8.11 merge hit 54 bogus conflicts.
+
+Before pushing, check that the vendor commit is an ancestor of the branch:
+
+```shell
+git merge-base --is-ancestor vendor/foo master && echo ok
+```
+
+If an earlier import was squashed, merge using the previous vendor tree as the
+base. Build two temporary commits on top of master, one with `contrib/foo`
+replaced by the old vendor tree and one with the new tree, then three-way merge
+them:
+
+```shell
+old=$(git rev-parse vendor/foo/1.0^{tree})      # last import that was squashed
+new=$(git rev-parse vendor/foo/1.1^{tree})      # import being merged
+for v in old new; do
+    eval t=\$$v
+    GIT_INDEX_FILE=/tmp/idx.$v git read-tree master
+    GIT_INDEX_FILE=/tmp/idx.$v git rm -r -q -f --cached contrib/foo
+    GIT_INDEX_FILE=/tmp/idx.$v git read-tree --prefix=contrib/foo/ $t
+    eval c_$v=$(GIT_INDEX_FILE=/tmp/idx.$v git write-tree |
+        xargs -I{} git commit-tree {} -p master -m tmp)
+done
+git merge-tree --write-tree --merge-base=$c_old master $c_new
+```
+
+`git merge-tree` prints the merged tree and lists any conflicts. Resolve the
+conflicts, then record the result as a merge commit with master as the first
+parent and the vendor commit as the second (`git commit-tree <tree> -p master
+-p vendor/foo`). Later merges then work normally again.
  
 ### Exit the worktree
 
