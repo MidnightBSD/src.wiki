@@ -42,7 +42,7 @@ ldns | vendor/ldns/dist | 1.9.2 | N | | | | contrib/ldns
 ldns-host | vendor/ldns-host/dist | | N | | N | | contrib/ldns-host
 less | vendor/less/dist | 710 | Y | 3.1, 3.0 | N | 710 in master and stable/4.1 (2026-10-15); stable/4.0 has 704; lesskey(1) removed with 710 | contrib/less
 lib9p | vendor/lib9p | | Y | 4.0 | N | | contrib/lib9p
-libarchive | vendor/libarchive/dist | 3.8.8 | Y | 3.2 | N | | contrib/libarchive
+libarchive | vendor/libarchive/dist | 3.8.11 | Y | 3.2 | N | | contrib/libarchive
 libcbor | vendor/libcbor | 0.11.0 | Y | 4.0 | N | | contrib/libcbor
 libevent| vendor/libevent | 2.1.12 | Y | 3.2 | N |  | contrib/libevent
 libfdt | vendor/libfdt | snapshot 2020-04-18 (FreeBSD 11-stable) | Y | | N | vendor branch created 2026-09-22 from the in-tree snapshot | sys/contrib/libfdt
