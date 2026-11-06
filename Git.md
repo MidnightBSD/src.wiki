@@ -141,10 +141,15 @@ git checkout --orphan vendor/foo
 ### Commit the code
 
 ```shell
-cp -r ~/foo/* .
-git add *
+cp -R ~/foo/ .
+git add -A -f
 git commit -m "Import foo 1.0"
 ```
+
+Use `git add -A -f`, not `git add *` or plain `git add -A`. The `*` glob skips
+dot files such as `.gitignore`, and both forms skip anything matched by a
+`.gitignore` in the upstream sources. See "Ignored files in upstream sources"
+below.
 
 ### Import it into src repo
 
@@ -179,11 +184,66 @@ git push origin
 ```shell
 git worktree add ../foo vendor/foo
 cd ../foo
-rsync -va --del --exclude=".git" ~/git/foo .
-git add -A
+rsync -va --no-o --no-g --del --exclude=".git" ~/git/foo/ .
+git add -A -f
 git status
 git diff --staged
 git commit -m "Vendor import of foo 1.0"
+```
+
+Notes:
+
+* The trailing slash on `~/git/foo/` matters: without it rsync copies into
+  `./foo/foo` instead of replacing the worktree contents.
+* `--no-o --no-g` stops rsync from copying the tarball's owner onto the
+  worktree. Otherwise git may refuse the directory with a "dubious ownership"
+  error.
+* If the upstream source is a git clone, export the release tag with
+  `git --work-tree=/path/to/export checkout v1.0 -- .` rather than
+  `git archive`. `git archive` leaves out files that upstream marks
+  `export-ignore` in `.gitattributes`.
+
+### Ignored files in upstream sources
+
+Many upstream projects ship a `.gitignore`. Once it is copied into the vendor
+worktree, git applies it, and a plain `git add -A` silently skips every file it
+matches. Nothing warns you: the files just never make it into the vendor
+branch. For example, libarchive's `.gitignore` contains `*.cmake` and
+`Makefile`, so every libarchive import before 3.8.11 was missing
+`CTestConfig.cmake`, `contrib/shar/Makefile` and `examples/minitar/Makefile`.
+
+Always stage vendor imports with `-f`, which adds ignored files too:
+
+```shell
+git add -A -f
+```
+
+To see whether a `.gitignore` is hiding anything before you stage:
+
+```shell
+git status --ignored --short | grep '^!!'
+```
+
+To check afterwards that every upstream file was staged, compare the staged
+files with the upstream tree:
+
+```shell
+git ls-files | sort > /tmp/staged.txt
+(cd ~/git/foo && find . -type f ! -path './.git/*' | sed 's|^\./||' | sort) \
+    > /tmp/upstream.txt
+comm -13 /tmp/staged.txt /tmp/upstream.txt
+```
+
+`comm -13` prints files that are in upstream but not staged. The list should be
+empty, or contain only files you deliberately prune (see the package's
+`MIDNIGHTBSD-Xlist`).
+
+If upstream is a git clone and you prune nothing, comparing tree hashes is
+quicker. The two hashes should be identical:
+
+```shell
+git write-tree                                 # in the vendor worktree
+git -C ~/git/foo rev-parse 'v1.0^{tree}'       # upstream release tag
 ```
 
 ### Tag
