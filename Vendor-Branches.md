@@ -47,7 +47,7 @@ libcbor | vendor/libcbor | 0.11.0 | Y | 4.0 | N | | contrib/libcbor
 libevent| vendor/libevent | 2.1.12 | Y | 3.2 | N |  | contrib/libevent
 libfdt | vendor/libfdt | snapshot 2020-04-18 (FreeBSD 11-stable) | Y | | N | vendor branch created 2026-09-22 from the in-tree snapshot | sys/contrib/libfdt
 libfido2 | vendor/libfido2 | 1.14.0 | Y | 4.0 | N | | contrib/libfido2
-libpcap | vendor/libpcap | 1.10.5 | Y | 4.0 | N | | contrib/libpcap
+libpcap | vendor/libpcap | 1.10.6 | Y | 4.0 | N | | contrib/libpcap
 libsodium | vendor/libsodium | 1.0.16 | Y | 4.0 | Y | vendor branch created 2026-09-22 from the in-tree snapshot | sys/contrib/libsodium
 libucl | vendor/libucl/dist | 0.8.1 | N | | Y | vendor branch is a 2018 import and does not match the tree | contrib/libucl
 libxo | vendor/Juniper/libxo | 1.6.0 | Y | | N | | contrib/libxo
@@ -78,6 +78,7 @@ serf | vendor/serf/dist | 1.3.9 | N | | N | retired: only needed by subversion, 
 spleen | vendor/spleen | 2.1.0 | Y | 4.0 | N | | contrib/spleen
 sqlite3 | vendor/sqlite3/dist | 3.54.1 | Y | 3.1 | N | 3.54.1 in master and stable/4.1; stable/4.0 on 3.53.2. Public libsqlite3 with extra options (see contrib/sqlite3/MIDNIGHTBSD-upgrade) | contrib/sqlite3
 subversion | vendor/subversion | 1.14.2 | Y | 3.0 | N | retired: removed from base in 3.2 | removed
+tcpdump | vendor/tcpdump | 4.99.6 | Y | | N | vendor branch created 2026-11-06 (first commit is 4.99.5) and linked into master, stable/4.1 and stable/4.0; local patches in contrib/tcpdump/MIDNIGHTBSD-upgrade | contrib/tcpdump
 tcsh | vendor/tcsh/dist | 6.24.16 | Y | | N | 6.24.16 in master and stable/4.1 (2026-09-22); stable/4.0 stays on 6.21.00; local patches now only glob.c and host.defs | contrib/tcsh
 terminus-font | vendor/terminus | 4.49.1 | Y | 4.0 | N | trimmed to licence, AUTHORS, CHANGES and BDF sources; vendor branch created 2026-09-22 and linked into master | contrib/terminus
 tnftp | vendor/NetBSD/tnftp | 20141031 | N | | Y | | contrib/tnftp
