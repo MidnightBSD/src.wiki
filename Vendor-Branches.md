@@ -81,8 +81,8 @@ subversion | vendor/subversion | 1.14.2 | Y | 3.0 | N | retired: removed from ba
 tcsh | vendor/tcsh/dist | 6.24.16 | Y | | N | 6.24.16 in master and stable/4.1 (2026-09-22); stable/4.0 stays on 6.21.00; local patches now only glob.c and host.defs | contrib/tcsh
 terminus-font | vendor/terminus | 4.49.1 | Y | 4.0 | N | trimmed to licence, AUTHORS, CHANGES and BDF sources; vendor branch created 2026-09-22 and linked into master | contrib/terminus
 tnftp | vendor/NetBSD/tnftp | 20141031 | N | | Y | | contrib/tnftp
-tzcode | vendor/tzcode/dist | 2026c | Y | 3.1 | N | now tracks tzcode upstream directly; contrib/tzcode is byte-identical to freebsd stable/14 apart from version.h. in master and stable/4.1, not stable/4.0 | contrib/tzcode
-tzdata | vendor/tzdata/dist | 2026e | Y | 3.0 | N | in master, stable/4.1 and stable/4.0 | contrib/tzdata
+tzcode | vendor/tzcode/dist | 2026f | Y | 3.1 | N | now tracks tzcode upstream directly; 2026f in master and stable/4.1 (local patches in contrib/tzcode/MIDNIGHTBSD-upgrade); stable/4.0 stays on 2022g | contrib/tzcode
+tzdata | vendor/tzdata/dist | 2026f | Y | 3.0 | N | in master, stable/4.1 and stable/4.0 | contrib/tzdata
 unbound | vendor/unbound/dist | 1.25.1 | Y | 3.1 | Y | | contrib/unbound
 unifdef | vendor/unifdef | 2.12 | Y | 4.0 | N | | contrib/unifdef
 wide-dhcpv6 | vendor/wide-dhcpv6/20080615 | 20080615 | N | | N | cvs2svn-era branch | contrib/wide-dhcpv6
