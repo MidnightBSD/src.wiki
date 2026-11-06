@@ -52,7 +52,7 @@ libsodium | vendor/libsodium | 1.0.16 | Y | 4.0 | Y | vendor branch created 2026
 libucl | vendor/libucl/dist | 0.8.1 | N | | Y | vendor branch is a 2018 import and does not match the tree | contrib/libucl
 libxo | vendor/Juniper/libxo | 1.6.0 | Y | | N | | contrib/libxo
 libyaml | vendor/libyaml/dist | 0.1.4 | N | | N | retired: not in tree | removed
-llvm | vendor/llvm/dist | 19.1.7 | Y | 3.0 | Y | 19.1.7 in master, stable/4.1 and stable/4.0 | contrib/llvm-project
+llvm | vendor/llvm/dist | 21.1.8 | Y | 3.0 | N | 21.1.8 in master; 19.1.7 in stable/4.1 and stable/4.0 | contrib/llvm-project
 lutok | vendor/lutok | 0.4 | Y | 4.0 | N | | contrib/lutok
 mandoc | vendor/mandoc/dist | 1.14.6 | Y | | N | in master, stable/4.1 and stable/4.0 | contrib/mandoc
 mDNSResponder | vendor/apple/mDNSResponder | 1790.80.10 | Y | 3.1 | N | 1790.80.10 in master (adapted 2026-09); stable/4.1 and stable/4.0 still on 1096.40.7 | contrib/mDNSResponder
