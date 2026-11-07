@@ -81,7 +81,7 @@ subversion | vendor/subversion | 1.14.2 | Y | 3.0 | N | retired: removed from ba
 tcpdump | vendor/tcpdump | 4.99.6 | Y | | N | vendor branch created 2026-11-06 (first commit is 4.99.5) and linked into master, stable/4.1 and stable/4.0; local patches in contrib/tcpdump/MIDNIGHTBSD-upgrade | contrib/tcpdump
 tcsh | vendor/tcsh/dist | 6.24.16 | Y | | N | 6.24.16 in master and stable/4.1 (2026-09-22); stable/4.0 stays on 6.21.00; local patches now only glob.c and host.defs | contrib/tcsh
 terminus-font | vendor/terminus | 4.49.1 | Y | 4.0 | N | trimmed to licence, AUTHORS, CHANGES and BDF sources; vendor branch created 2026-09-22 and linked into master | contrib/terminus
-tnftp | vendor/NetBSD/tnftp | 20141031 | N | | Y | | contrib/tnftp
+tnftp | vendor/NetBSD/tnftp | 20260211 | Y | | N | 20260211 in master, stable/4.1 and stable/4.0 (2026-11-06); vendor branch now holds the plain tarball (old dist/ and dated directories removed); built without SSL; notes in contrib/tnftp/MIDNIGHTBSD-upgrade | contrib/tnftp
 tzcode | vendor/tzcode/dist | 2026f | Y | 3.1 | N | now tracks tzcode upstream directly; 2026f in master and stable/4.1 (local patches in contrib/tzcode/MIDNIGHTBSD-upgrade); stable/4.0 stays on 2022g | contrib/tzcode
 tzdata | vendor/tzdata/dist | 2026f | Y | 3.0 | N | in master, stable/4.1 and stable/4.0 | contrib/tzdata
 unbound | vendor/unbound/dist | 1.26.2 | Y | 3.1 | N | | contrib/unbound
