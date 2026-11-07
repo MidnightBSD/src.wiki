@@ -38,8 +38,8 @@ heimdal | vendor/heimdal | 1.5.2 | Y | | N | vendor branch created 2026-09-22 fr
 jansson | vendor/jansson/dist | 2.7 | N | | N | retired: not in tree | removed
 jemalloc | vendor/jemalloc/dist | 5.2.1 | Y | 4 current | N | | contrib/jemalloc
 kyua | vendor/kyua | 0.14 | Y | 4.0 | N | | contrib/kyua
-ldns | vendor/ldns/dist | 1.9.2 | N | | | | contrib/ldns
-ldns-host | vendor/ldns-host/dist | | N | | N | | contrib/ldns-host
+ldns | vendor/ldns/dist | 1.9.2 | Y | | N | 1.9.2 is the latest upstream release; local patches in contrib/ldns/MIDNIGHTBSD-upgrade | contrib/ldns
+ldns-host | vendor/ldns-host/dist | hg 06347b1f76fe | N | | N | tree matches FreeBSD (final upstream hg 06347b1f76fe plus a -Wuninitialized fix); vendor branch holds only the 2012 import; upstream is dead | contrib/ldns-host
 less | vendor/less/dist | 710 | Y | 3.1, 3.0 | N | 710 in master and stable/4.1 (2026-10-15); stable/4.0 has 704; lesskey(1) removed with 710 | contrib/less
 lib9p | vendor/lib9p | | Y | 4.0 | N | | contrib/lib9p
 libarchive | vendor/libarchive/dist | 3.8.11 | Y | 3.2 | N | | contrib/libarchive
@@ -66,11 +66,11 @@ nvi | vendor/nvi | 2.2.1-52c07e8 | Y | 3.2 current | N | in master, stable/4.1 a
 one-true-awk | vendor/one-true-awk/dist | 20250116 | Y | 4.2 | N | vendor branch refreshed 2026-10-15 (was stale at 20121220); master carries FreeBSD bsd-features patches, see contrib/one-true-awk/MIDNIGHTBSD-upgrade | contrib/one-true-awk
 openbsm | vendor/openbsm/dist | 1.2 alpha5 | Y | 3.0 | N | | contrib/openbsm
 openntpd | vendor/OpenBSD/openntpd | 7.9p1 | N | | N | 7.9p1 in master, stable/4.1 and stable/4.0; vendor import not merged into master history | contrib/openntpd
-openssh | vendor/openssh | 10.6p2 | Y | 2.2 stable | Y | 10.6p2 in master, stable/4.1 and stable/4.0 | crypto/openssh
+openssh | vendor/openssh | 10.6p2 | Y | 2.2 stable | N | 10.6p2 in master, stable/4.1 and stable/4.0 | crypto/openssh
 openssl | vendor/openssl | 3.5.9 | Y | 3.0 | N | master on 3.5.9 (LTS, merged 2026-10-03, shlib major 35); stable/4.1 stays on 3.0.22 (EOL upstream, local security patches); stable/4.0 on 1.1.1w. After every merge refresh the pre-generated Configure outputs in crypto/openssl (include/openssl/*.h, include/crypto/*_conf.h, providers/common/der, apps/progs.[ch], params_idx.c, exporters/*.pc) and the asm under sys/crypto/openssl; FreeBSD main at the same version is the easiest source | crypto/openssl
 openzfs | vendor/openzfs | 2.1.15 | Y | 4.0 | Y | | sys/contrib/openzfs
 pcg-c | vendor/pcg-c | 20190718-83252d9 | Y | 4.0 | N | | sys/contrib/pcg-c
-perl | vendor/perl/dist | 5.36.1 | Y | ? | Y | removed in 3.2 from base  | contrib/perl
+perl | vendor/perl/dist | 5.36.1 | Y | ? | N | retired: removed from base in 3.2 | removed
 pjdfstest | vendor/pjdfstest/dist | 0.1 | N | | N | | contrib/pjdfstest
 pnglite | vendor/pnglite | 20130820 | Y | 4.0 | N | used by the boot loader | contrib/pnglite
 sendmail| vendor/sendmail/dist | 8.18.2 | Y | 3.1 | N | | contrib/sendmail
@@ -84,7 +84,7 @@ terminus-font | vendor/terminus | 4.49.1 | Y | 4.0 | N | trimmed to licence, AUT
 tnftp | vendor/NetBSD/tnftp | 20141031 | N | | Y | | contrib/tnftp
 tzcode | vendor/tzcode/dist | 2026f | Y | 3.1 | N | now tracks tzcode upstream directly; 2026f in master and stable/4.1 (local patches in contrib/tzcode/MIDNIGHTBSD-upgrade); stable/4.0 stays on 2022g | contrib/tzcode
 tzdata | vendor/tzdata/dist | 2026f | Y | 3.0 | N | in master, stable/4.1 and stable/4.0 | contrib/tzdata
-unbound | vendor/unbound/dist | 1.26.2 | Y | 3.1 | Y | | contrib/unbound
+unbound | vendor/unbound/dist | 1.26.2 | Y | 3.1 | N | | contrib/unbound
 unifdef | vendor/unifdef | 2.12 | Y | 4.0 | N | | contrib/unifdef
 wide-dhcpv6 | vendor/wide-dhcpv6/20080615 | 20080615 | N | | N | cvs2svn-era branch | contrib/wide-dhcpv6
 wireguard-tools | vendor/wireguard-tools | v1.0.20210914 | Y | 4.0 | N | | contrib/wireguard-tools
