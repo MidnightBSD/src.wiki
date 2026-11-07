@@ -86,7 +86,7 @@ pjdfstest | vendor/pjdfstest/dist | 0.1 | N | | N | | contrib/pjdfstest
 pnglite | vendor/pnglite | 20130820 | Y | 4.0 | N | used by the boot loader | contrib/pnglite
 sendmail | vendor/sendmail/dist | 8.18.2 | Y | 3.1 | N | | contrib/sendmail
 serf | vendor/serf/dist | 1.3.9 | N | | N | retired: only needed by subversion, removed in 3.2; contrib/serf still present on master and stable/4.1 but unused | contrib/serf
-spleen | vendor/spleen | 2.1.0 | Y | 4.0 | N | | contrib/spleen
+spleen | vendor/spleen | 2.2.0 | Y | 4.0 | N | | contrib/spleen
 sqlite3 | vendor/sqlite3/dist | 3.54.1 | Y | 3.1 | N | 3.54.1 in master and stable/4.1; stable/4.0 on 3.53.2. Public libsqlite3 with extra options (see contrib/sqlite3/MIDNIGHTBSD-upgrade) | contrib/sqlite3
 subversion | vendor/subversion | 1.14.2 | Y | 3.0 | N | retired: removed from base in 3.2 | removed
 subversion (old) | vendor/apache/subversion | 1.8.17 | N | | N | retired: older branch, see vendor/subversion | removed
@@ -101,7 +101,7 @@ unifdef | vendor/unifdef | 2.12 | Y | 4.0 | N | | contrib/unifdef
 unvis | vendor/NetBSD/unvis | NetBSD unvis.c 1.13 | N | | N | unvis(1); not joined to master | contrib/unvis
 vis | vendor/NetBSD/vis | NetBSD vis.c 1.22 | N | | N | vis(1); not joined to master | contrib/vis
 wide-dhcpv6 | vendor/wide-dhcpv6/20080615 | 20080615 | N | | N | cvs2svn-era branch | contrib/wide-dhcpv6
-wireguard-tools | vendor/wireguard-tools | v1.0.20210914 | Y | 4.0 | N | | contrib/wireguard-tools
+wireguard-tools | vendor/wireguard-tools | v1.0.20260223 | Y | 4.0 | N | | contrib/wireguard-tools
 wpa | vendor/wpa/dist | 2.12 | Y | 4.0 | N | used in old releases, not 3.x. wpa+hostapd; 2.12 in master, stable/4.1 and stable/4.0 (2026-11-06) plus the w1.fi 2026-5 RADIUS fix; local patches in contrib/wpa/MIDNIGHTBSD-upgrade | contrib/wpa
 xz | vendor/xz/dist | 5.8.4 | Y | 3.1 | N | in master, stable/4.1 and stable/4.0 | contrib/xz
 xz-embedded | vendor/xz-embedded | snapshot 2022-12-31 | Y | | N | vendor branch created 2026-09-22 from the in-tree snapshot | sys/contrib/xz-embedded
