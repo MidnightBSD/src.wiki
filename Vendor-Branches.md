@@ -22,6 +22,7 @@ bzip2 | vendor/bzip2/dist | 1.0.8 | N | | N | 1.0.8 in master, stable/4.1 and st
 capsicum-test | vendor/google/capsicum-test | eab7a83b05becf64439b4b256b3d756b353fbbbb | Y | 4.0 | N | | contrib/capsicum-test
 cflow | vendor/cflow/0.0.6 | 0.0.6 | N | | N | cvs2svn-era branch | contrib/cflow
 ck | vendor/ck | 0.7.0 | Y | 4.0 | N | Concurrency Kit; vendor branch created 2026-09-22 from the in-tree snapshot | sys/contrib/ck
+clang | vendor/clang/dist | 3.3 | N | | N | retired: superseded by vendor/llvm/dist (llvm-project) | removed
 cvs | vendor/cvs/dist | 1.11 | N | | N | retired: cvs removed from base | removed
 device-tree | vendor/device-tree | linux 5.10 | Y | 4.0 | Y | | sys/contrib/device-tree
 dialog | vendor/dialog/dist | 1.3 2021 | Y| 4.0 | N | also known as libdialog | contrib/dialog
@@ -31,31 +32,41 @@ ena-com | vendor/ena-com | spec 2.0, snapshot 2024-11-17 | Y | 4.0 | N | vendor 
 expat | vendor/expat/dist | 2.10.0 | Y | 3.0 | N | in master, stable/4.1 and stable/4.0 | contrib/expat
 file | vendor/file/dist | 5.48 | Y | 3.1 | N | | contrib/file
 flex | vendor/flex/dist | 2.6.4 | Y | | N | built from usr.bin/lex | contrib/flex
+FreeBSD base | vendor/FreeBSD/dist | 9.1 (r249649) | N | | N | the FreeBSD source the tree was originally forked from (tags vendor/FreeBSD/dist/9.1, 9.r249649); reference only, not merged | whole tree
 gcc | vendor/gcc/dist | 4.2.1 | N | | N | retired: base compiler is llvm | removed
+gnu-cpio | vendor/gnu-cpio/dist | | N | | N | retired: cpio(1) is bsdcpio from libarchive | removed
+gnu-sort | vendor/gnu-sort/dist | | N | | N | retired: replaced by BSD sort(1) | removed
 googletest | vendor/google/googletest | 1.15.2 | Y | 4 current | N | | contrib/googletest
 groff | vendor/groff/dist | 1.19.2 | N | | N | retired: replaced by mandoc | removed
 heimdal | vendor/heimdal | 1.5.2 | Y | | N | vendor branch created 2026-09-22 from the in-tree snapshot | crypto/heimdal
 jansson | vendor/jansson/dist | 2.7 | N | | N | retired: not in tree | removed
 jemalloc | vendor/jemalloc/dist | 5.2.1 | Y | 4 current | N | | contrib/jemalloc
+ksh | vendor/OpenBSD/ksh | | N | | N | retired: replaced by mksh | removed
 kyua | vendor/kyua | 0.14 | Y | 4.0 | N | | contrib/kyua
 ldns | vendor/ldns/dist | 1.9.2 | Y | | N | 1.9.2 is the latest upstream release; local patches in contrib/ldns/MIDNIGHTBSD-upgrade | contrib/ldns
 ldns-host | vendor/ldns-host/dist | hg 06347b1f76fe | N | | N | tree matches FreeBSD (final upstream hg 06347b1f76fe plus a -Wuninitialized fix); vendor branch holds only the 2012 import; upstream is dead | contrib/ldns-host
 less | vendor/less/dist | 710 | Y | 3.1, 3.0 | N | 710 in master and stable/4.1 (2026-10-15); stable/4.0 has 704; lesskey(1) removed with 710 | contrib/less
 lib9p | vendor/lib9p | | Y | 4.0 | N | | contrib/lib9p
 libarchive | vendor/libarchive/dist | 3.8.11 | Y | 3.2 | N | | contrib/libarchive
+libc-pwcache | vendor/NetBSD/libc-pwcache | NetBSD pwcache.c 1.31 | N | | N | built into libc (lib/libc/gen); not joined to master by subtree merge; in-tree copy has small local changes | contrib/libc-pwcache
+libc-vis | vendor/NetBSD/libc-vis | NetBSD vis.c 1.74 (2017) | N | | N | vis(3)/unvis(3) in libc; vendor branch has more files than the pruned in-tree copy; not joined to master | contrib/libc-vis
 libcbor | vendor/libcbor | 0.11.0 | Y | 4.0 | N | | contrib/libcbor
-libevent| vendor/libevent | 2.1.12 | Y | 3.2 | N |  | contrib/libevent
+libdispatch | vendor/apple/libdispatch | | N | | N | retired: not in base | removed
+libevent | vendor/libevent | 2.1.12 | Y | 3.2 | N |  | contrib/libevent
 libfdt | vendor/libfdt | snapshot 2020-04-18 (FreeBSD 11-stable) | Y | | N | vendor branch created 2026-09-22 from the in-tree snapshot | sys/contrib/libfdt
 libfido2 | vendor/libfido2 | 1.14.0 | Y | 4.0 | N | | contrib/libfido2
 libpcap | vendor/libpcap | 1.10.6 | Y | 4.0 | N | | contrib/libpcap
+libreadline | vendor/libreadline/5.2, vendor/libreadline/5.2p13 | 5.2 | N | | N | retired: replaced by libedit | removed
 libsodium | vendor/libsodium | 1.0.22 | Y | 4.0 | N | kernel only; 1.0.22 in master and stable/4.1 (2026-11-06), stable/4.0 stays on the 1.0.16-97-g461ac93b snapshot; notes in sys/contrib/libsodium/MIDNIGHTBSD-upgrade | sys/contrib/libsodium
 libucl | vendor/libucl/dist | 0.8.1 | N | | Y | vendor branch is a 2018 import and does not match the tree | contrib/libucl
 libxo | vendor/Juniper/libxo | 1.6.0 | Y | | N | | contrib/libxo
 libyaml | vendor/libyaml/dist | 0.1.4 | N | | N | retired: not in tree | removed
+libz | vendor/libz/dist | 1.2.11 | N | | N | legacy zlib branch from the SVN era, superseded by vendor/zlib; kept for history | superseded
 llvm | vendor/llvm/dist | 21.1.8 | Y | 3.0 | N | 21.1.8 in master; 19.1.7 in stable/4.1 and stable/4.0 | contrib/llvm-project
 lutok | vendor/lutok | 0.4 | Y | 4.0 | N | | contrib/lutok
 mandoc | vendor/mandoc/dist | 1.14.6 | Y | | N | in master, stable/4.1 and stable/4.0 | contrib/mandoc
 mDNSResponder | vendor/apple/mDNSResponder | 1790.80.10 | Y | 3.1 | N | 1790.80.10 in master (adapted 2026-09); stable/4.1 and stable/4.0 still on 1096.40.7 | contrib/mDNSResponder
+mknod | vendor/NetBSD/mknod | NetBSD pack_dev.c 1.11 | N | | N | pack_dev for makefs(8) and nmtree(8); not joined to master | contrib/mknod
 mksh | vendor/MirOS/mksh | R56 | N | 3.0 | Y | vendor branch holds R56c in per-release directories; see AI_POLICY.md, no AI assistance on this code | contrib/mksh
 mport | vendor/mport | 2.8.5 | Y | 3.0 | N | 2.8.5 in master, stable/4.1 and stable/4.0 (2026-10-28) | contrib/mport
 mtree | vendor/NetBSD/mtree | | N | | N | synced from NetBSD/FreeBSD, last 2026-01 | contrib/mtree
@@ -73,11 +84,12 @@ pcg-c | vendor/pcg-c | 20190718-83252d9 | Y | 4.0 | N | | sys/contrib/pcg-c
 perl | vendor/perl/dist | 5.36.1 | Y | ? | N | retired: removed from base in 3.2 | removed
 pjdfstest | vendor/pjdfstest/dist | 0.1 | N | | N | | contrib/pjdfstest
 pnglite | vendor/pnglite | 20130820 | Y | 4.0 | N | used by the boot loader | contrib/pnglite
-sendmail| vendor/sendmail/dist | 8.18.2 | Y | 3.1 | N | | contrib/sendmail
+sendmail | vendor/sendmail/dist | 8.18.2 | Y | 3.1 | N | | contrib/sendmail
 serf | vendor/serf/dist | 1.3.9 | N | | N | retired: only needed by subversion, removed in 3.2; contrib/serf still present on master and stable/4.1 but unused | contrib/serf
 spleen | vendor/spleen | 2.1.0 | Y | 4.0 | N | | contrib/spleen
 sqlite3 | vendor/sqlite3/dist | 3.54.1 | Y | 3.1 | N | 3.54.1 in master and stable/4.1; stable/4.0 on 3.53.2. Public libsqlite3 with extra options (see contrib/sqlite3/MIDNIGHTBSD-upgrade) | contrib/sqlite3
 subversion | vendor/subversion | 1.14.2 | Y | 3.0 | N | retired: removed from base in 3.2 | removed
+subversion (old) | vendor/apache/subversion | 1.8.17 | N | | N | retired: older branch, see vendor/subversion | removed
 tcpdump | vendor/tcpdump | 4.99.6 | Y | | N | vendor branch created 2026-11-06 (first commit is 4.99.5) and linked into master, stable/4.1 and stable/4.0; local patches in contrib/tcpdump/MIDNIGHTBSD-upgrade | contrib/tcpdump
 tcsh | vendor/tcsh/dist | 6.24.16 | Y | | N | 6.24.16 in master and stable/4.1 (2026-09-22); stable/4.0 stays on 6.21.00; local patches now only glob.c and host.defs | contrib/tcsh
 terminus-font | vendor/terminus | 4.49.1 | Y | 4.0 | N | trimmed to licence, AUTHORS, CHANGES and BDF sources; vendor branch created 2026-09-22 and linked into master | contrib/terminus
@@ -86,6 +98,8 @@ tzcode | vendor/tzcode/dist | 2026f | Y | 3.1 | N | now tracks tzcode upstream d
 tzdata | vendor/tzdata/dist | 2026f | Y | 3.0 | N | in master, stable/4.1 and stable/4.0 | contrib/tzdata
 unbound | vendor/unbound/dist | 1.26.2 | Y | 3.1 | N | | contrib/unbound
 unifdef | vendor/unifdef | 2.12 | Y | 4.0 | N | | contrib/unifdef
+unvis | vendor/NetBSD/unvis | NetBSD unvis.c 1.13 | N | | N | unvis(1); not joined to master | contrib/unvis
+vis | vendor/NetBSD/vis | NetBSD vis.c 1.22 | N | | N | vis(1); not joined to master | contrib/vis
 wide-dhcpv6 | vendor/wide-dhcpv6/20080615 | 20080615 | N | | N | cvs2svn-era branch | contrib/wide-dhcpv6
 wireguard-tools | vendor/wireguard-tools | v1.0.20210914 | Y | 4.0 | N | | contrib/wireguard-tools
 wpa | vendor/wpa/dist | 2.12 | Y | 4.0 | N | used in old releases, not 3.x. wpa+hostapd; 2.12 in master, stable/4.1 and stable/4.0 (2026-11-06) plus the w1.fi 2026-5 RADIUS fix; local patches in contrib/wpa/MIDNIGHTBSD-upgrade | contrib/wpa
