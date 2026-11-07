@@ -23,7 +23,7 @@ capsicum-test | vendor/google/capsicum-test | eab7a83b05becf64439b4b256b3d756b35
 cflow | vendor/cflow/0.0.6 | 0.0.6 | N | | N | cvs2svn-era branch | contrib/cflow
 ck | vendor/ck | 0.7.0 | Y | 4.0 | N | Concurrency Kit; vendor branch created 2026-09-22 from the in-tree snapshot | sys/contrib/ck
 cvs | vendor/cvs/dist | 1.11 | N | | N | retired: cvs removed from base | removed
-device-tree | vendor/device-tree | linux 5.9 | Y | 4.0 | Y | | sys/contrib/device-tree
+device-tree | vendor/device-tree | linux 5.10 | Y | 4.0 | Y | | sys/contrib/device-tree
 dialog | vendor/dialog/dist | 1.3 2021 | Y| 4.0 | N | also known as libdialog | contrib/dialog
 diffutils | vendor/diffutils/dist | 3.3 | Y | 4.0 | N | retired: GNU diffutils removed from base; diff(1) is now the BSD diff in contrib/libdiff synced from FreeBSD | removed
 edk2 | vendor/edk2 | snapshot 2024-11-14 | Y | 4.0 | N | headers only; vendor branch created 2026-09-22 from the in-tree snapshot | sys/contrib/edk2
