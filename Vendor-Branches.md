@@ -91,7 +91,7 @@ wireguard-tools | vendor/wireguard-tools | v1.0.20210914 | Y | 4.0 | N | | contr
 wpa | vendor/wpa/dist | 2.12 | Y | 4.0 | N | used in old releases, not 3.x. wpa+hostapd; 2.12 in master, stable/4.1 and stable/4.0 (2026-11-06) plus the w1.fi 2026-5 RADIUS fix; local patches in contrib/wpa/MIDNIGHTBSD-upgrade | contrib/wpa
 xz | vendor/xz/dist | 5.8.4 | Y | 3.1 | N | in master, stable/4.1 and stable/4.0 | contrib/xz
 xz-embedded | vendor/xz-embedded | snapshot 2022-12-31 | Y | | N | vendor branch created 2026-09-22 from the in-tree snapshot | sys/contrib/xz-embedded
-zlib | vendor/libz/dist | 1.3.1 | N | | N | vendor branch stale at 1.2.11 (2017) | sys/contrib/zlib
+zlib | vendor/zlib | 1.4 | Y | | N | 1.4 in master and stable/4.1; stable/4.0 stays on 1.3.2 plus the 1.4 security fixes (2026-11-06). vendor/zlib starts at pristine 1.3.1; the old vendor/libz/dist (1.2.11) is superseded. Local patches in sys/contrib/zlib/MIDNIGHTBSD-upgrade | sys/contrib/zlib
 zstd | vendor/zstd | 1.5.2 | Y | 3.2 | Y | imported to sys/contrib/zstd | sys/contrib/zstd
 
 
