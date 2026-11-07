@@ -48,7 +48,7 @@ libevent| vendor/libevent | 2.1.12 | Y | 3.2 | N |  | contrib/libevent
 libfdt | vendor/libfdt | snapshot 2020-04-18 (FreeBSD 11-stable) | Y | | N | vendor branch created 2026-09-22 from the in-tree snapshot | sys/contrib/libfdt
 libfido2 | vendor/libfido2 | 1.14.0 | Y | 4.0 | N | | contrib/libfido2
 libpcap | vendor/libpcap | 1.10.6 | Y | 4.0 | N | | contrib/libpcap
-libsodium | vendor/libsodium | 1.0.16 | Y | 4.0 | Y | vendor branch created 2026-09-22 from the in-tree snapshot | sys/contrib/libsodium
+libsodium | vendor/libsodium | 1.0.22 | Y | 4.0 | N | kernel only; 1.0.22 in master and stable/4.1 (2026-11-06), stable/4.0 stays on the 1.0.16-97-g461ac93b snapshot; notes in sys/contrib/libsodium/MIDNIGHTBSD-upgrade | sys/contrib/libsodium
 libucl | vendor/libucl/dist | 0.8.1 | N | | Y | vendor branch is a 2018 import and does not match the tree | contrib/libucl
 libxo | vendor/Juniper/libxo | 1.6.0 | Y | | N | | contrib/libxo
 libyaml | vendor/libyaml/dist | 0.1.4 | N | | N | retired: not in tree | removed
