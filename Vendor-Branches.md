@@ -9,6 +9,7 @@ For instructions on managing vendor branches in git, look at the git page
 
 software | vendor branch | current version | migrated | first os release in use | needs updating | comments | location in tree
 -- | -- | -- | -- | -- | -- | -- | --
+acpica | vendor/acpica | 20260930 | Y | | N | vendor branch created 2026-11-07 (starts at pristine 20201113, then 20260930); master only; stable branches stay on 20201113; prepped with sys/contrib/dev/acpica/acpica_prep.sh; notes in MIDNIGHTBSD-upgrade | sys/contrib/dev/acpica
 apr | vendor/apache/apr | 1.4.8 | N | | N | retired: only needed by subversion, which was removed from base in 3.2 | removed
 apr-util | vendor/apache/apr-util | 1.5.2 | N | | N | retired: only needed by subversion, which was removed from base in 3.2 | removed
 atf | vendor/atf/dist | 0.22 + fixes | Y | 4.0 | N | | contrib/atf
