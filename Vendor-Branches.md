@@ -68,7 +68,7 @@ openbsm | vendor/openbsm/dist | 1.2 alpha5 | Y | 3.0 | N | | contrib/openbsm
 openntpd | vendor/OpenBSD/openntpd | 7.9p1 | N | | N | 7.9p1 in master, stable/4.1 and stable/4.0; vendor import not merged into master history | contrib/openntpd
 openssh | vendor/openssh | 10.6p2 | Y | 2.2 stable | N | 10.6p2 in master, stable/4.1 and stable/4.0 | crypto/openssh
 openssl | vendor/openssl | 3.5.9 | Y | 3.0 | N | master on 3.5.9 (LTS, merged 2026-10-03, shlib major 35); stable/4.1 stays on 3.0.22 (EOL upstream, local security patches); stable/4.0 on 1.1.1w. After every merge refresh the pre-generated Configure outputs in crypto/openssl (include/openssl/*.h, include/crypto/*_conf.h, providers/common/der, apps/progs.[ch], params_idx.c, exporters/*.pc) and the asm under sys/crypto/openssl; FreeBSD main at the same version is the easiest source | crypto/openssl
-openzfs | vendor/openzfs | 2.1.15 | Y | 4.0 | Y | | sys/contrib/openzfs
+openzfs | vendor/openzfs | 2.2.11 | Y | 4.0 | Y | 2.2.11 in master only (2026-11-07); stable/4.1 and stable/4.0 stay on 2.1.15. Imported from the upstream git tag tree; loader must support blake3 and vdev_zaps_v2 before zpool upgrade; notes in sys/contrib/openzfs/MIDNIGHTBSD-upgrade | sys/contrib/openzfs
 pcg-c | vendor/pcg-c | 20190718-83252d9 | Y | 4.0 | N | | sys/contrib/pcg-c
 perl | vendor/perl/dist | 5.36.1 | Y | ? | N | retired: removed from base in 3.2 | removed
 pjdfstest | vendor/pjdfstest/dist | 0.1 | N | | N | | contrib/pjdfstest
