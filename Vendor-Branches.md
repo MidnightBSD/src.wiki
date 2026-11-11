@@ -69,7 +69,7 @@ mandoc | vendor/mandoc/dist | 1.14.6 | Y | | N | in master, stable/4.1 and stabl
 mDNSResponder | vendor/apple/mDNSResponder | 1790.80.10 | Y | 3.1 | N | 1790.80.10 in master (adapted 2026-09); stable/4.1 and stable/4.0 still on 1096.40.7 | contrib/mDNSResponder
 mknod | vendor/NetBSD/mknod | NetBSD pack_dev.c 1.11 | N | | N | pack_dev for makefs(8) and nmtree(8); not joined to master | contrib/mknod
 mksh | vendor/MirOS/mksh | R56 | N | 3.0 | Y | vendor branch holds R56c in per-release directories; see AI_POLICY.md, no AI assistance on this code | contrib/mksh
-mport | vendor/mport | 2.8.5 | Y | 3.0 | N | 2.8.5 in master, stable/4.1 and stable/4.0 (2026-10-28) | contrib/mport
+mport | vendor/mport | 2.8.7 | Y | 3.0 | N | 2.8.7 in master, stable/4.1 and stable/4.0 (2026-11-11); imported from upstream main ebd4da8d55 (no upstream 2.8.7 tag); adds aarch64 and riscv64 | contrib/mport
 mtree | vendor/NetBSD/mtree | | N | | N | synced from NetBSD/FreeBSD, last 2026-01 | contrib/mtree
 ncurses | vendor/ncurses/dist | 6.6 | Y | 3.0 | N | 6.6 in master and stable/4.1 (2026-09-22); stable/4.0 stays on 6.2; 6.3/6.4 vendor imports were never merged | contrib/ncurses 
 netbsd-tests | vendor/NetBSD/netbsd-tests | | N | | N | synced 2025-04 | contrib/netbsd-tests
@@ -77,6 +77,7 @@ netpgp | vendor/netpgp | 20220219 | Y | | N | from NetBSD 9 | crypto/netpgp
 nvi | vendor/nvi | 2.2.1-52c07e8 | Y | 3.2 current | N | in master, stable/4.1 and stable/4.0 (2026-10-15) | contrib/nvi
 one-true-awk | vendor/one-true-awk/dist | 20250116 | Y | 4.2 | N | vendor branch refreshed 2026-10-15 (was stale at 20121220); master carries FreeBSD bsd-features patches, see contrib/one-true-awk/MIDNIGHTBSD-upgrade | contrib/one-true-awk
 openbsm | vendor/openbsm/dist | 1.2 alpha5 | Y | 3.0 | N | | contrib/openbsm
+opencsd | vendor/opencsd | 1.4.0 | Y | 4.2 | N | vendor branch created 2026-11-10 (0.8.2 base import, then 1.4.0); 1.4.0 in master only (PR #634); matches FreeBSD stable/14 and stable/15; arm64 only, private lib libprivateopencsd | contrib/opencsd
 openntpd | vendor/OpenBSD/openntpd | 7.9p1 | N | | N | 7.9p1 in master, stable/4.1 and stable/4.0; vendor import not merged into master history | contrib/openntpd
 openresolv | vendor/openresolv | 3.17.4 | Y | | N | vendor branch created 2026-11-07 (starts at pristine 3.9.2 from the v3.9.2 tag, then 3.17.4); master only; .gitignore pruned per contrib/openresolv/MIDNIGHTBSD-Xlist; notes in MIDNIGHTBSD-upgrade | contrib/openresolv
 openssh | vendor/openssh | 10.6p2 | Y | 2.2 stable | N | 10.6p2 in master, stable/4.1 and stable/4.0 | crypto/openssh
