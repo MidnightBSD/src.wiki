@@ -2,6 +2,8 @@
 
 AMD graphics cards require installing the graphics/gpu-firmware-kmod in mports as well the drm kmod port for your OS release and the appropriate xorg driver.  (amdgpu is for newer chips from the last decade or so) 
 
+Radeon RX 6000 series cards and Ryzen 5000 / 6000 series APUs need MidnightBSD 4.2 current with graphics/drm-515-kmod. Their firmware is part of graphics/gpu-firmware-kmod on 4.2 current. These entries have not been tested on real hardware yet.
+
 
 | Manufacturer | Marketing Name | Chip               | Status                  | Min. MidnightBSD | Comments |
 |--------------|----------------|-----------|-----------|-----------|--------------|
@@ -56,10 +58,15 @@ AMD graphics cards require installing the graphics/gpu-firmware-kmod in mports a
 | AMD   | Radeon HD 8000          | Sea Islands                 |Works               | 2.x  | use "amdgpu" kernel module                                |
 | AMD   | Radeon HD Rx 200        | Volcanic Islands            |Works               | 2.x  | use "amdgpu" kernel module                                |
 | AMD   | Radeon RX 580           | Polaris                     |Works               | 2.x  | use "amdgpu" kernel module                                |
-| AMD   | Radeon RX 6700 XT       | Navi 22 (Navy Flounder)     | Doesn't work       |       | use "amdgpu" kernel module , missing firmware (large firmware name support lacking)                 |
-| AMD   | Radeon RX 6750 XT       | Navi 22 (Navy Flounder)     | Doesn't work       |       | use "amdgpu" kernel module, missing firmware (large firmware name support lacking)                 |
-| AMD   | Radeon RX 6800 XT       | Navi 21 (sienna_cichlid)     | Doesn't work       |       | use "amdgpu" kernel module, missing firmware (large firmware name support lacking)                 |
-| AMD   | Radeon RX 6900 XT       | Navi 21 (sienna_cichlid)     | Doesn't work       |       | use "amdgpu" kernel module, missing firmware (large firmware name support lacking)                 |
-| AMD   | Radeon RX 6950 XT       | Navi 21 (sienna_cichlid)     | Doesn't work       |       | use "amdgpu" kernel module, missing firmware (large firmware name support lacking)                 |
+| AMD   | Radeon RX 6700 XT       | Navi 22 (Navy Flounder)     | Untested           | 4.2 current | use "amdgpu" kernel module from graphics/drm-515-kmod, firmware now in graphics/gpu-firmware-kmod |
+| AMD   | Radeon RX 6750 XT       | Navi 22 (Navy Flounder)     | Untested           | 4.2 current | use "amdgpu" kernel module from graphics/drm-515-kmod, firmware now in graphics/gpu-firmware-kmod |
+| AMD   | Radeon RX 6800 XT       | Navi 21 (sienna_cichlid)     | Untested           | 4.2 current | use "amdgpu" kernel module from graphics/drm-515-kmod, firmware now in graphics/gpu-firmware-kmod |
+| AMD   | Radeon RX 6900 XT       | Navi 21 (sienna_cichlid)     | Untested           | 4.2 current | use "amdgpu" kernel module from graphics/drm-515-kmod, firmware now in graphics/gpu-firmware-kmod |
+| AMD   | Radeon RX 6950 XT       | Navi 21 (sienna_cichlid)     | Untested           | 4.2 current | use "amdgpu" kernel module from graphics/drm-515-kmod, firmware now in graphics/gpu-firmware-kmod |
 | AMD   | Radeon Pro WX           | Polaris                     |Works               | 2.x      | use "amdgpu" kernel module                                |
 | AMD   | Radeon Pro WX           | Vega                        |Works               | 2.x      | use "amdgpu" kernel module                                |
+| AMD   | Radeon RX 6600 / 6600 XT / 6650 XT | Navi 23 (dimgrey_cavefish) | Untested | 4.2 current | use "amdgpu" kernel module from graphics/drm-515-kmod, firmware now in graphics/gpu-firmware-kmod |
+| AMD   | Radeon RX 6400 / 6500 XT | Navi 24 (beige_goby) | Untested | 4.2 current | use "amdgpu" kernel module from graphics/drm-515-kmod, firmware now in graphics/gpu-firmware-kmod |
+| AMD   | Ryzen 5000 series APU graphics | Cezanne (green_sardine) | Untested | 4.2 current | use "amdgpu" kernel module from graphics/drm-515-kmod, firmware now in graphics/gpu-firmware-kmod |
+| AMD   | Ryzen 6000 series APU graphics | Rembrandt (yellow_carp) | Untested | 4.2 current | use "amdgpu" kernel module from graphics/drm-515-kmod, firmware now in graphics/gpu-firmware-kmod |
+| AMD   | Steam Deck APU graphics | Van Gogh (vangogh) | Untested | 4.2 current | use "amdgpu" kernel module from graphics/drm-515-kmod, firmware now in graphics/gpu-firmware-kmod |

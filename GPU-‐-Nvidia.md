@@ -3,12 +3,19 @@ You can use the binary driver on amd64 platforms with these. This may change in 
 
 This is not a complete list.
 
-50 series is not supported by the driver in mports as of Feb 2025. 
+50 series cards need MidnightBSD 4.2 current and x11/nvidia-driver 580 from mports (as of Nov 2026). They are supported by that driver release but have not been tested by the project yet.
 
 For low-power systems that just need basic video, we strongly recommend the GeForce GT 710 or the 1030.  
 
 | series | card | recommended driver | status |
 |--------|------|--------------------|--------|
+| 50     | 5090 | 580 (MidnightBSD 4.2 current) | untested |
+| 50     | 5080 | 580 (MidnightBSD 4.2 current) | untested |
+| 50     | 5070ti | 580 (MidnightBSD 4.2 current) | untested |
+| 50     | 5070 | 580 (MidnightBSD 4.2 current) | untested |
+| 50     | 5060ti | 580 (MidnightBSD 4.2 current) | untested |
+| 50     | 5060 | 580 (MidnightBSD 4.2 current) | untested |
+| 50     | 5050 | 580 (MidnightBSD 4.2 current) | untested |
 | 40     | 4090 | 545                | works  |
 | 40     | 4080 | 545                | works  |
 | 40     | 4070ti | 545                | works  |

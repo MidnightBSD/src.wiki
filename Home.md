@@ -9,6 +9,8 @@ This site will provide a place to work on new docs for setting up specific softw
 ### Hardware
 [GPU Supported - AMD](GPU-‐-AMD)
 
+[GPU Supported - Intel](GPU-‐-Intel)
+
 [GPU Supported - NVIDIA](GPU-‐-Nvidia)
 
 [Incompatible hardware](Incompatible-Hardware)
