@@ -8,7 +8,9 @@ AMD Ryzen 7000 series APU (no acceleration), cpu works fine
 
 HP Victus 15-fa0000 laptop: no sound, trackpad, wifi, Bluetooth, intel integrated graphics, keyboard backlight
 
-Intel 14th gen / 13th gen / 12th gen iGPU (no acceleration), CPU works
+Intel 14th gen / 13th gen iGPU (no acceleration), CPU works
+
+Intel 12th gen iGPU (no acceleration) on 3.2, 4.0 and 4.1, CPU works.  It works on 4.2 current with graphics/drm-515-kmod, see [GPU Supported - Intel](GPU-‐-Intel)
 
 WD Black SN770 nvme SSD.  Firmware bug causes issues with ZFS file system and 4k sectors. Will crash.
 
