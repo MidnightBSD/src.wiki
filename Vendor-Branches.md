@@ -30,7 +30,7 @@ dialog | vendor/dialog/dist | 1.3 2021 | Y| 4.0 | N | also known as libdialog | 
 diffutils | vendor/diffutils/dist | 3.3 | Y | 4.0 | N | retired: GNU diffutils removed from base; diff(1) is now the BSD diff in contrib/libdiff synced from FreeBSD | removed
 edk2 | vendor/edk2 | snapshot 2024-11-14 | Y | 4.0 | N | headers only; vendor branch created 2026-09-22 from the in-tree snapshot | sys/contrib/edk2
 ena-com | vendor/ena-com | spec 2.0, snapshot 2024-11-17 | Y | 4.0 | N | vendor branch created 2026-09-22 from the in-tree snapshot | sys/contrib/ena-com
-expat | vendor/expat/dist | 2.10.0 | Y | 3.0 | N | in master, stable/4.1 and stable/4.0 | contrib/expat
+expat | vendor/expat/dist | 2.11.0 | Y | 3.0 | N | 2.11.0 in master, 2.10.0 in stable/4.1 and stable/4.0 | contrib/expat
 file | vendor/file/dist | 5.48 | Y | 3.1 | N | | contrib/file
 flex | vendor/flex/dist | 2.6.4 | Y | | N | built from usr.bin/lex | contrib/flex
 FreeBSD base | vendor/FreeBSD/dist | 9.1 (r249649) | N | | N | the FreeBSD source the tree was originally forked from (tags vendor/FreeBSD/dist/9.1, 9.r249649); reference only, not merged | whole tree
