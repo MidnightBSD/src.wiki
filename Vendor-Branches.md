@@ -109,7 +109,7 @@ wpa | vendor/wpa/dist | 2.12 | Y | 4.0 | N | used in old releases, not 3.x. wpa+
 xz | vendor/xz/dist | 5.8.4 | Y | 3.1 | N | in master, stable/4.1 and stable/4.0 | contrib/xz
 xz-embedded | vendor/xz-embedded | snapshot 2022-12-31 | Y | | N | vendor branch created 2026-09-22 from the in-tree snapshot | sys/contrib/xz-embedded
 zlib | vendor/zlib | 1.4 | Y | | N | 1.4 in master and stable/4.1; stable/4.0 stays on 1.3.2 plus the 1.4 security fixes (2026-11-06). vendor/zlib starts at pristine 1.3.1; the old vendor/libz/dist (1.2.11) is superseded. Local patches in sys/contrib/zlib/MIDNIGHTBSD-upgrade | sys/contrib/zlib
-zstd | vendor/zstd | 1.6.0 | Y | 3.2 | N | 1.6.0 in master (2026-11-24). Stable/4.1 has 1.5.7 (2026-11-06). Stable/4.0 has 1.5.2. The vendor branch follows sys/contrib/zstd/MIDNIGHTBSD-Xlist. See MIDNIGHTBSD-upgrade for import notes. | sys/contrib/zstd
+zstd | vendor/zstd | 1.6.0 | Y | 3.2 | N | 1.6.0 in master and stable/4.1 (2026-11-24). Stable/4.0 has 1.5.2. The vendor branch follows sys/contrib/zstd/MIDNIGHTBSD-Xlist. See MIDNIGHTBSD-upgrade for import notes. | sys/contrib/zstd
 
 
 
