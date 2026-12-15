@@ -99,7 +99,7 @@ terminus-font | vendor/terminus | 4.49.1 | Y | 4.0 | N | trimmed to licence, AUT
 tnftp | vendor/NetBSD/tnftp | 20260211 | Y | | N | 20260211 in master, stable/4.1 and stable/4.0 (2026-11-06); vendor branch now holds the plain tarball (old dist/ and dated directories removed); built without SSL; notes in contrib/tnftp/MIDNIGHTBSD-upgrade | contrib/tnftp
 tzcode | vendor/tzcode/dist | 2026f | Y | 3.1 | N | now tracks tzcode upstream directly; 2026f in master and stable/4.1 (local patches in contrib/tzcode/MIDNIGHTBSD-upgrade); stable/4.0 stays on 2022g | contrib/tzcode
 tzdata | vendor/tzdata/dist | 2026f | Y | 3.0 | N | in master, stable/4.1 and stable/4.0 | contrib/tzdata
-unbound | vendor/unbound/dist | 1.26.2 | Y | 3.1 | N | | contrib/unbound
+unbound | vendor/unbound/dist | 1.26.3 | Y | 3.1 | N | 1.26.3 in master, stable/4.1 and stable/4.0 (2026-12-14); notes in contrib/unbound/MIDNIGHTBSD-upgrade | contrib/unbound
 unifdef | vendor/unifdef | 2.12 | Y | 4.0 | N | | contrib/unifdef
 unvis | vendor/NetBSD/unvis | NetBSD unvis.c 1.13 | N | | N | unvis(1); not joined to master | contrib/unvis
 vis | vendor/NetBSD/vis | NetBSD vis.c 1.22 | N | | N | vis(1); not joined to master | contrib/vis
