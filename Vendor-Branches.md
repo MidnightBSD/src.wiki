@@ -69,7 +69,7 @@ mandoc | vendor/mandoc/dist | 1.14.6 | Y | | N | in master, stable/4.1 and stabl
 mDNSResponder | vendor/apple/mDNSResponder | 1790.80.10 | Y | 3.1 | N | 1790.80.10 in master (adapted 2026-09); stable/4.1 and stable/4.0 still on 1096.40.7 | contrib/mDNSResponder
 mknod | vendor/NetBSD/mknod | NetBSD pack_dev.c 1.11 | N | | N | pack_dev for makefs(8) and nmtree(8); not joined to master | contrib/mknod
 mksh | vendor/MirOS/mksh | R56 | N | 3.0 | Y | vendor branch holds R56c in per-release directories; see AI_POLICY.md, no AI assistance on this code | contrib/mksh
-mport | vendor/mport | 2.8.8 | Y | 3.0 | N | 2.8.8 in master, stable/4.1 and stable/4.0 (2026-11-30); upstream tag 2.8.8 (23f3d3cf42); adds static mport, mport.create, mport.delete and mport.install in /rescue (src glue in rescue/mport) | contrib/mport
+mport | vendor/mport | 2.8.10 | Y | 3.0 | N | 2.8.10 in master and stable/4.1 (2026-12-19), upstream tag 2.8.10 (e4f7387384). stable/4.0 stays on 2.8.8. | contrib/mport
 mtree | vendor/NetBSD/mtree | | N | | N | synced from NetBSD/FreeBSD, last 2026-01 | contrib/mtree
 ncurses | vendor/ncurses/dist | 6.6 | Y | 3.0 | N | 6.6 in master and stable/4.1 (2026-09-22); stable/4.0 stays on 6.2; 6.3/6.4 vendor imports were never merged | contrib/ncurses 
 netbsd-tests | vendor/NetBSD/netbsd-tests | | N | | N | synced 2025-04 | contrib/netbsd-tests
